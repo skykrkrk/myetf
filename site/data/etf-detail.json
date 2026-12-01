@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01 10:41:14",
+  "updated_at": "2026-12-02 00:50:55",
   "source": {
     "distribution_details": "SEIBro ETF payment status for distribution amount and settlement tax standard price; daily standard-price history for ex-date tax standard price"
   },
-  "total_count": 1190,
+  "total_count": 1191,
   "monthly_count": 191,
-  "dividend_available_count": 965,
+  "dividend_available_count": 966,
   "classification_rule": "최근 12개월 분배월이 8개월 이상이거나, 상장 1년 미만이며 최근 3개 분배월 간격이 월 단위인 ETF",
   "funds": [
     {
@@ -35597,6 +35597,34 @@
           "settlement_tax_standard_price": 8653.32,
           "tax_base": 0,
           "distribution_yield": 2.3587
+        }
+      ]
+    },
+    {
+      "symbol": "267490",
+      "name": "RISE 미국장기국채선물레버리지(합성 H)",
+      "dividend_12m": 94.0,
+      "annual_yield": 1.6713,
+      "distribution_yield_12m": 1.6713,
+      "yield_event_count_12m": 1,
+      "yield_event_count_attempted_12m": 1,
+      "monthly_dividend_avg": 7.8333,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "해외",
+      "dividend_status": "available",
+      "event_count_12m": 1,
+      "dividend_months_12m": 1,
+      "tax_base_event_count": 1,
+      "events": [
+        {
+          "ex_date": "2025-12-29",
+          "distribution_record_date": "2025-12-30",
+          "amount": 94.0,
+          "ex_date_tax_standard_price": 5744.82,
+          "settlement_tax_standard_price": 5744.82,
+          "tax_base": 0,
+          "distribution_yield": 1.6713
         }
       ]
     },
