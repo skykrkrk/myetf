@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 12:24:56",
+  "updated_at": "2026-12-08 17:00:12",
   "price_date": "2026-12-08",
   "price_date_note": "가격 조회일 기준. 실제 마지막 거래일과 차이가 있을 수 있음.",
   "source": {
@@ -11,42 +11,42 @@
   "funds": [
     {
       "symbol": "451060",
-      "price": 25985,
-      "market_cap": 3391.0
+      "price": 26380,
+      "market_cap": 3443.0
     },
     {
       "symbol": "0184E0",
-      "price": 9610,
-      "market_cap": 308.0
+      "price": 9660,
+      "market_cap": 309.0
     },
     {
       "symbol": "491610",
-      "price": 103210,
+      "price": 103220,
       "market_cap": 1379.0
     },
     {
       "symbol": "0182R0",
-      "price": 7370,
-      "market_cap": 2498.0
+      "price": 7535,
+      "market_cap": 2554.0
     },
     {
       "symbol": "0182S0",
-      "price": 10645,
-      "market_cap": 1985.0
+      "price": 10730,
+      "market_cap": 2001.0
     },
     {
       "symbol": "0103T0",
-      "price": 8060,
-      "market_cap": 222.0
+      "price": 8210,
+      "market_cap": 226.0
     },
     {
       "symbol": "0198D0",
-      "price": 4020,
-      "market_cap": 95.0
+      "price": 4210,
+      "market_cap": 100.0
     },
     {
       "symbol": "463290",
-      "price": 106895,
+      "price": 106885,
       "market_cap": 1135.0
     },
     {
@@ -56,38 +56,38 @@
     },
     {
       "symbol": "479080",
-      "price": 52755,
-      "market_cap": 7480.0
+      "price": 52750,
+      "market_cap": 7479.0
     },
     {
       "symbol": "0258B0",
-      "price": 9645,
-      "market_cap": 149.0
+      "price": 9725,
+      "market_cap": 151.0
     },
     {
       "symbol": "0026S0",
-      "price": 11570,
-      "market_cap": 3251.0
+      "price": 11610,
+      "market_cap": 3262.0
     },
     {
       "symbol": "0052S0",
-      "price": 10695,
-      "market_cap": 3091.0
+      "price": 10720,
+      "market_cap": 3098.0
     },
     {
       "symbol": "0069M0",
-      "price": 11595,
-      "market_cap": 1844.0
+      "price": 11655,
+      "market_cap": 1853.0
     },
     {
       "symbol": "0111P0",
-      "price": 9760,
-      "market_cap": 2928.0
+      "price": 9790,
+      "market_cap": 2937.0
     },
     {
       "symbol": "0083S0",
-      "price": 10160,
-      "market_cap": 264.0
+      "price": 10240,
+      "market_cap": 266.0
     },
     {
       "symbol": "0004G0",
@@ -96,78 +96,78 @@
     },
     {
       "symbol": "0131V0",
-      "price": 8630,
-      "market_cap": 2770.0
+      "price": 8705,
+      "market_cap": 2794.0
     },
     {
       "symbol": "0198B0",
-      "price": 5095,
-      "market_cap": 62.0
+      "price": 5220,
+      "market_cap": 64.0
     },
     {
       "symbol": "0094X0",
-      "price": 5885,
+      "price": 5905,
       "market_cap": 53.0
     },
     {
       "symbol": "0256C0",
-      "price": 7620,
-      "market_cap": 103.0
+      "price": 7720,
+      "market_cap": 104.0
     },
     {
       "symbol": "0224X0",
-      "price": 7895,
-      "market_cap": 257.0
+      "price": 7880,
+      "market_cap": 256.0
     },
     {
       "symbol": "0172V0",
-      "price": 5705,
+      "price": 5715,
       "market_cap": 454.0
     },
     {
       "symbol": "0017Y0",
-      "price": 95455,
-      "market_cap": 855.0
+      "price": 95360,
+      "market_cap": 854.0
     },
     {
       "symbol": "0052T0",
-      "price": 49360,
+      "price": 49355,
       "market_cap": 1008.0
     },
     {
       "symbol": "495330",
-      "price": 24855,
-      "market_cap": 1044.0
+      "price": 25165,
+      "market_cap": 1057.0
     },
     {
       "symbol": "0186S0",
-      "price": 7680,
-      "market_cap": 472.0
+      "price": 7755,
+      "market_cap": 477.0
     },
     {
       "symbol": "492500",
-      "price": 50060,
+      "price": 50055,
       "market_cap": 294.0
     },
     {
       "symbol": "0206G0",
-      "price": 7010,
-      "market_cap": 207.0
+      "price": 7040,
+      "market_cap": 208.0
     },
     {
       "symbol": "473440",
-      "price": 10505,
+      "price": 10510,
       "market_cap": 914.0
     },
     {
       "symbol": "105190",
-      "price": 82150,
-      "market_cap": 13842.0
+      "price": 83465,
+      "market_cap": 14064.0
     },
     {
       "symbol": "332500",
-      "price": 55300,
-      "market_cap": 1272.0
+      "price": 55950,
+      "market_cap": 1287.0
     },
     {
       "symbol": "0254W0",
@@ -181,8 +181,8 @@
     },
     {
       "symbol": "385600",
-      "price": 9910,
-      "market_cap": 149.0
+      "price": 10010,
+      "market_cap": 150.0
     },
     {
       "symbol": "475270",
@@ -196,18 +196,18 @@
     },
     {
       "symbol": "469150",
-      "price": 41755,
-      "market_cap": 8080.0
+      "price": 42680,
+      "market_cap": 8259.0
     },
     {
       "symbol": "0079X0",
-      "price": 7100,
+      "price": 7185,
       "market_cap": 43.0
     },
     {
       "symbol": "385590",
-      "price": 18335,
-      "market_cap": 422.0
+      "price": 18675,
+      "market_cap": 430.0
     },
     {
       "symbol": "226380",
@@ -216,58 +216,58 @@
     },
     {
       "symbol": "475050",
-      "price": 7535,
-      "market_cap": 1168.0
+      "price": 7645,
+      "market_cap": 1185.0
     },
     {
       "symbol": "411060",
-      "price": 22460,
-      "market_cap": 33420.0
+      "price": 22495,
+      "market_cap": 33473.0
     },
     {
       "symbol": "0221Z0",
-      "price": 8810,
-      "market_cap": 70.0
+      "price": 9295,
+      "market_cap": 74.0
     },
     {
       "symbol": "0210A0",
-      "price": 5235,
-      "market_cap": 3104.0
+      "price": 5365,
+      "market_cap": 3181.0
     },
     {
       "symbol": "0216Z0",
-      "price": 6690,
-      "market_cap": 77.0
+      "price": 6810,
+      "market_cap": 78.0
     },
     {
       "symbol": "0172Y0",
-      "price": 7230,
-      "market_cap": 54.0
+      "price": 7295,
+      "market_cap": 55.0
     },
     {
       "symbol": "0177X0",
-      "price": 8950,
-      "market_cap": 1007.0
+      "price": 9175,
+      "market_cap": 1032.0
     },
     {
       "symbol": "291130",
-      "price": 16445,
+      "price": 16435,
       "market_cap": 33.0
     },
     {
       "symbol": "256440",
-      "price": 4290,
-      "market_cap": 283.0
+      "price": 4300,
+      "market_cap": 284.0
     },
     {
       "symbol": "0194T0",
-      "price": 3870,
-      "market_cap": 219.0
+      "price": 4075,
+      "market_cap": 230.0
     },
     {
       "symbol": "0139P0",
-      "price": 12060,
-      "market_cap": 434.0
+      "price": 12080,
+      "market_cap": 435.0
     },
     {
       "symbol": "0199C0",
@@ -276,73 +276,73 @@
     },
     {
       "symbol": "225130",
-      "price": 34310,
-      "market_cap": 172.0
+      "price": 34675,
+      "market_cap": 173.0
     },
     {
       "symbol": "483340",
-      "price": 15810,
-      "market_cap": 1818.0
+      "price": 16045,
+      "market_cap": 1845.0
     },
     {
       "symbol": "365780",
-      "price": 86675,
-      "market_cap": 5609.0
+      "price": 86550,
+      "market_cap": 5601.0
     },
     {
       "symbol": "114460",
-      "price": 100865,
+      "price": 100825,
       "market_cap": 151.0
     },
     {
       "symbol": "494340",
-      "price": 13030,
-      "market_cap": 189.0
+      "price": 13175,
+      "market_cap": 191.0
     },
     {
       "symbol": "0259R0",
-      "price": 9085,
-      "market_cap": 182.0
+      "price": 9135,
+      "market_cap": 183.0
     },
     {
       "symbol": "446770",
-      "price": 54070,
-      "market_cap": 10652.0
+      "price": 54560,
+      "market_cap": 10748.0
     },
     {
       "symbol": "435040",
-      "price": 17730,
+      "price": 17810,
       "market_cap": 80.0
     },
     {
       "symbol": "497510",
-      "price": 13450,
-      "market_cap": 94.0
+      "price": 13510,
+      "market_cap": 95.0
     },
     {
       "symbol": "460960",
-      "price": 9665,
+      "price": 9675,
       "market_cap": 759.0
     },
     {
       "symbol": "414270",
-      "price": 9095,
-      "market_cap": 205.0
+      "price": 9175,
+      "market_cap": 206.0
     },
     {
       "symbol": "440640",
-      "price": 108810,
+      "price": 108815,
       "market_cap": 514.0
     },
     {
       "symbol": "190620",
-      "price": 102820,
+      "price": 102815,
       "market_cap": 3181.0
     },
     {
       "symbol": "494330",
-      "price": 29150,
-      "market_cap": 1749.0
+      "price": 29430,
+      "market_cap": 1766.0
     },
     {
       "symbol": "265690",
@@ -351,18 +351,18 @@
     },
     {
       "symbol": "152500",
-      "price": 23270,
-      "market_cap": 163.0
+      "price": 23920,
+      "market_cap": 167.0
     },
     {
       "symbol": "0153P0",
-      "price": 8810,
-      "market_cap": 115.0
+      "price": 8760,
+      "market_cap": 114.0
     },
     {
       "symbol": "483330",
-      "price": 13050,
-      "market_cap": 131.0
+      "price": 13175,
+      "market_cap": 132.0
     },
     {
       "symbol": "487340",
@@ -381,8 +381,8 @@
     },
     {
       "symbol": "452250",
-      "price": 4555,
-      "market_cap": 287.0
+      "price": 4540,
+      "market_cap": 286.0
     },
     {
       "symbol": "476760",
@@ -391,148 +391,148 @@
     },
     {
       "symbol": "453850",
-      "price": 7055,
-      "market_cap": 14343.0
+      "price": 7045,
+      "market_cap": 14322.0
     },
     {
       "symbol": "476750",
-      "price": 6865,
+      "price": 6875,
       "market_cap": 584.0
     },
     {
       "symbol": "480030",
-      "price": 8240,
-      "market_cap": 1426.0
+      "price": 8250,
+      "market_cap": 1427.0
     },
     {
       "symbol": "0279G0",
-      "price": 10425,
-      "market_cap": 156.0
+      "price": 10520,
+      "market_cap": 158.0
     },
     {
       "symbol": "0118Z0",
-      "price": 6630,
-      "market_cap": 391.0
+      "price": 6690,
+      "market_cap": 395.0
     },
     {
       "symbol": "0252V0",
-      "price": 7245,
+      "price": 7280,
       "market_cap": 58.0
     },
     {
       "symbol": "360200",
-      "price": 23910,
-      "market_cap": 37132.0
+      "price": 23995,
+      "market_cap": 37264.0
     },
     {
       "symbol": "438080",
-      "price": 13105,
-      "market_cap": 12043.0
+      "price": 13140,
+      "market_cap": 12076.0
     },
     {
       "symbol": "0155M0",
-      "price": 3680,
-      "market_cap": 167.0
+      "price": 3700,
+      "market_cap": 168.0
     },
     {
       "symbol": "309230",
-      "price": 30000,
-      "market_cap": 1068.0
+      "price": 30025,
+      "market_cap": 1069.0
     },
     {
       "symbol": "367380",
-      "price": 26650,
-      "market_cap": 31767.0
+      "price": 26800,
+      "market_cap": 31946.0
     },
     {
       "symbol": "438100",
-      "price": 13880,
-      "market_cap": 8939.0
+      "price": 13930,
+      "market_cap": 8971.0
     },
     {
       "symbol": "456880",
-      "price": 11715,
-      "market_cap": 2741.0
+      "price": 11725,
+      "market_cap": 2744.0
     },
     {
       "symbol": "440650",
-      "price": 11165,
-      "market_cap": 447.0
+      "price": 11160,
+      "market_cap": 446.0
     },
     {
       "symbol": "0127M0",
-      "price": 11465,
-      "market_cap": 1267.0
+      "price": 11610,
+      "market_cap": 1283.0
     },
     {
       "symbol": "0127P0",
-      "price": 8850,
-      "market_cap": 5403.0
+      "price": 8870,
+      "market_cap": 5415.0
     },
     {
       "symbol": "480040",
-      "price": 9605,
-      "market_cap": 1546.0
+      "price": 9715,
+      "market_cap": 1564.0
     },
     {
       "symbol": "402970",
-      "price": 15000,
-      "market_cap": 9945.0
+      "price": 15035,
+      "market_cap": 9968.0
     },
     {
       "symbol": "0046Y0",
-      "price": 11345,
-      "market_cap": 476.0
+      "price": 11400,
+      "market_cap": 479.0
     },
     {
       "symbol": "0049M0",
-      "price": 9965,
-      "market_cap": 653.0
+      "price": 9985,
+      "market_cap": 654.0
     },
     {
       "symbol": "0049K0",
-      "price": 10565,
-      "market_cap": 264.0
+      "price": 10585,
+      "market_cap": 265.0
     },
     {
       "symbol": "181480",
-      "price": 83650,
-      "market_cap": 100.0
+      "price": 83815,
+      "market_cap": 101.0
     },
     {
       "symbol": "480020",
-      "price": 7915,
-      "market_cap": 1607.0
+      "price": 7960,
+      "market_cap": 1616.0
     },
     {
       "symbol": "465580",
-      "price": 20950,
-      "market_cap": 11229.0
+      "price": 21080,
+      "market_cap": 11299.0
     },
     {
       "symbol": "465610",
-      "price": 30730,
-      "market_cap": 738.0
+      "price": 30810,
+      "market_cap": 739.0
     },
     {
       "symbol": "0180V0",
-      "price": 6150,
-      "market_cap": 1153.0
+      "price": 6195,
+      "market_cap": 1162.0
     },
     {
       "symbol": "473590",
-      "price": 15030,
-      "market_cap": 346.0
+      "price": 15240,
+      "market_cap": 351.0
     },
     {
       "symbol": "0008E0",
-      "price": 10435,
+      "price": 10415,
       "market_cap": 73.0
     },
     {
       "symbol": "391600",
-      "price": 9075,
-      "market_cap": 41.0
+      "price": 8950,
+      "market_cap": 40.0
     },
     {
       "symbol": "455660",
@@ -541,183 +541,183 @@
     },
     {
       "symbol": "0228G0",
-      "price": 7100,
-      "market_cap": 1803.0
+      "price": 7180,
+      "market_cap": 1824.0
     },
     {
       "symbol": "245710",
-      "price": 24745,
-      "market_cap": 3192.0
+      "price": 24655,
+      "market_cap": 3180.0
     },
     {
       "symbol": "131890",
-      "price": 38520,
-      "market_cap": 116.0
+      "price": 39200,
+      "market_cap": 118.0
     },
     {
       "symbol": "108450",
-      "price": 34330,
-      "market_cap": 687.0
+      "price": 34785,
+      "market_cap": 696.0
     },
     {
       "symbol": "0233A0",
-      "price": 8880,
-      "market_cap": 444.0
+      "price": 8995,
+      "market_cap": 450.0
     },
     {
       "symbol": "0194M0",
-      "price": 4950,
-      "market_cap": 184.0
+      "price": 5110,
+      "market_cap": 190.0
     },
     {
       "symbol": "316300",
-      "price": 10870,
+      "price": 10865,
       "market_cap": 54.0
     },
     {
       "symbol": "277540",
-      "price": 25100,
-      "market_cap": 201.0
+      "price": 25360,
+      "market_cap": 203.0
     },
     {
       "symbol": "483320",
-      "price": 15895,
-      "market_cap": 1876.0
+      "price": 16180,
+      "market_cap": 1909.0
     },
     {
       "symbol": "448540",
-      "price": 22915,
-      "market_cap": 1787.0
+      "price": 22985,
+      "market_cap": 1793.0
     },
     {
       "symbol": "0099L0",
-      "price": 96140,
-      "market_cap": 1634.0
+      "price": 96075,
+      "market_cap": 1633.0
     },
     {
       "symbol": "433500",
-      "price": 36650,
-      "market_cap": 1503.0
+      "price": 37115,
+      "market_cap": 1522.0
     },
     {
       "symbol": "0102X0",
-      "price": 8285,
+      "price": 8295,
       "market_cap": 50.0
     },
     {
       "symbol": "487920",
-      "price": 7775,
-      "market_cap": 74.0
+      "price": 7845,
+      "market_cap": 75.0
     },
     {
       "symbol": "487910",
-      "price": 8370,
-      "market_cap": 100.0
+      "price": 8495,
+      "market_cap": 102.0
     },
     {
       "symbol": "145670",
-      "price": 1605,
+      "price": 1584,
       "market_cap": 29.0
     },
     {
       "symbol": "497520",
-      "price": 14230,
-      "market_cap": 85.0
+      "price": 14325,
+      "market_cap": 86.0
     },
     {
       "symbol": "238720",
-      "price": 43455,
-      "market_cap": 391.0
+      "price": 43690,
+      "market_cap": 393.0
     },
     {
       "symbol": "196030",
-      "price": 80285,
-      "market_cap": 401.0
+      "price": 80825,
+      "market_cap": 404.0
     },
     {
       "symbol": "205720",
-      "price": 1504,
+      "price": 1492,
       "market_cap": 45.0
     },
     {
       "symbol": "469160",
-      "price": 18840,
-      "market_cap": 160.0
+      "price": 19220,
+      "market_cap": 163.0
     },
     {
       "symbol": "356540",
-      "price": 101035,
-      "market_cap": 11948.0
+      "price": 100940,
+      "market_cap": 11937.0
     },
     {
       "symbol": "447430",
-      "price": 15960,
-      "market_cap": 447.0
+      "price": 16025,
+      "market_cap": 449.0
     },
     {
       "symbol": "416090",
-      "price": 10000,
+      "price": 9975,
       "market_cap": 160.0
     },
     {
       "symbol": "168580",
-      "price": 28925,
-      "market_cap": 885.0
+      "price": 29160,
+      "market_cap": 892.0
     },
     {
       "symbol": "219900",
-      "price": 2865,
-      "market_cap": 43.0
+      "price": 2915,
+      "market_cap": 44.0
     },
     {
       "symbol": "272910",
-      "price": 104210,
+      "price": 104165,
       "market_cap": 773.0
     },
     {
       "symbol": "0087F0",
-      "price": 9560,
-      "market_cap": 43.0
+      "price": 9740,
+      "market_cap": 44.0
     },
     {
       "symbol": "371870",
-      "price": 5000,
+      "price": 5005,
       "market_cap": 80.0
     },
     {
       "symbol": "0209Z0",
-      "price": 5350,
-      "market_cap": 190.0
+      "price": 5480,
+      "market_cap": 195.0
     },
     {
       "symbol": "380340",
-      "price": 22700,
-      "market_cap": 272.0
+      "price": 22830,
+      "market_cap": 274.0
     },
     {
       "symbol": "496120",
-      "price": 26020,
-      "market_cap": 182.0
+      "price": 26170,
+      "market_cap": 183.0
     },
     {
       "symbol": "354500",
-      "price": 11630,
-      "market_cap": 1372.0
+      "price": 12060,
+      "market_cap": 1423.0
     },
     {
       "symbol": "305050",
-      "price": 55010,
-      "market_cap": 413.0
+      "price": 55700,
+      "market_cap": 418.0
     },
     {
       "symbol": "457480",
-      "price": 15200,
-      "market_cap": 6194.0
+      "price": 15375,
+      "market_cap": 6265.0
     },
     {
       "symbol": "469170",
-      "price": 5920,
-      "market_cap": 1157.0
+      "price": 5970,
+      "market_cap": 1167.0
     },
     {
       "symbol": "0193M0",
@@ -726,92 +726,92 @@
     },
     {
       "symbol": "466810",
-      "price": 4960,
-      "market_cap": 77.0
+      "price": 5060,
+      "market_cap": 78.0
     },
     {
       "symbol": "457930",
-      "price": 23635,
-      "market_cap": 71.0
+      "price": 24185,
+      "market_cap": 73.0
     },
     {
       "symbol": "0218K0",
-      "price": 8690,
-      "market_cap": 56.0
+      "price": 8895,
+      "market_cap": 58.0
     },
     {
       "symbol": "487750",
-      "price": 24630,
-      "market_cap": 86.0
+      "price": 25080,
+      "market_cap": 88.0
     },
     {
       "symbol": "445690",
-      "price": 24625,
-      "market_cap": 148.0
+      "price": 25180,
+      "market_cap": 151.0
     },
     {
       "symbol": "0120J0",
-      "price": 7760,
-      "market_cap": 89.0
+      "price": 7810,
+      "market_cap": 90.0
     },
     {
       "symbol": "486240",
-      "price": 21745,
-      "market_cap": 674.0
+      "price": 22415,
+      "market_cap": 695.0
     },
     {
       "symbol": "434960",
-      "price": 82940,
-      "market_cap": 332.0
+      "price": 83700,
+      "market_cap": 335.0
     },
     {
       "symbol": "0189Z0",
-      "price": 9650,
-      "market_cap": 87.0
+      "price": 9590,
+      "market_cap": 86.0
     },
     {
       "symbol": "0174J0",
-      "price": 7825,
+      "price": 7850,
       "market_cap": 35.0
     },
     {
       "symbol": "0243M0",
-      "price": 6800,
-      "market_cap": 122.0
+      "price": 6940,
+      "market_cap": 125.0
     },
     {
       "symbol": "0220B0",
-      "price": 8475,
-      "market_cap": 805.0
+      "price": 8795,
+      "market_cap": 836.0
     },
     {
       "symbol": "0098Z0",
-      "price": 69650,
-      "market_cap": 488.0
+      "price": 71220,
+      "market_cap": 499.0
     },
     {
       "symbol": "0176P0",
-      "price": 9235,
-      "market_cap": 51.0
+      "price": 9390,
+      "market_cap": 52.0
     },
     {
       "symbol": "448570",
-      "price": 23320,
-      "market_cap": 292.0
+      "price": 23510,
+      "market_cap": 294.0
     },
     {
       "symbol": "285690",
-      "price": 18145,
-      "market_cap": 64.0
+      "price": 18460,
+      "market_cap": 65.0
     },
     {
       "symbol": "0226D0",
-      "price": 8810,
+      "price": 8800,
       "market_cap": 70.0
     },
     {
       "symbol": "0255D0",
-      "price": 9225,
+      "price": 9260,
       "market_cap": 74.0
     },
     {
@@ -821,28 +821,28 @@
     },
     {
       "symbol": "293180",
-      "price": 82520,
-      "market_cap": 3383.0
+      "price": 83670,
+      "market_cap": 3430.0
     },
     {
       "symbol": "407310",
-      "price": 12250,
-      "market_cap": 49.0
+      "price": 12405,
+      "market_cap": 50.0
     },
     {
       "symbol": "332930",
-      "price": 107990,
-      "market_cap": 1404.0
+      "price": 109460,
+      "market_cap": 1423.0
     },
     {
       "symbol": "304780",
-      "price": 63860,
-      "market_cap": 287.0
+      "price": 65035,
+      "market_cap": 293.0
     },
     {
       "symbol": "306520",
-      "price": 3000,
-      "market_cap": 17.0
+      "price": 2960,
+      "market_cap": 16.0
     },
     {
       "symbol": "0123S0",
@@ -851,23 +851,23 @@
     },
     {
       "symbol": "0091M0",
-      "price": 10160,
-      "market_cap": 1308.0
+      "price": 10155,
+      "market_cap": 1307.0
     },
     {
       "symbol": "448490",
-      "price": 54910,
+      "price": 55205,
       "market_cap": 130.0
     },
     {
       "symbol": "454320",
-      "price": 31000,
-      "market_cap": 651.0
+      "price": 31395,
+      "market_cap": 659.0
     },
     {
       "symbol": "395290",
-      "price": 5495,
-      "market_cap": 346.0
+      "price": 5550,
+      "market_cap": 350.0
     },
     {
       "symbol": "395280",
@@ -876,8 +876,8 @@
     },
     {
       "symbol": "368190",
-      "price": 7015,
-      "market_cap": 217.0
+      "price": 7165,
+      "market_cap": 222.0
     },
     {
       "symbol": "402460",
@@ -886,43 +886,43 @@
     },
     {
       "symbol": "395270",
-      "price": 39930,
-      "market_cap": 24018.0
+      "price": 40875,
+      "market_cap": 24586.0
     },
     {
       "symbol": "438900",
-      "price": 10745,
+      "price": 10730,
       "market_cap": 134.0
     },
     {
       "symbol": "367740",
-      "price": 34250,
-      "market_cap": 188.0
+      "price": 35225,
+      "market_cap": 194.0
     },
     {
       "symbol": "407300",
-      "price": 8245,
-      "market_cap": 45.0
+      "price": 8560,
+      "market_cap": 47.0
     },
     {
       "symbol": "381560",
-      "price": 14015,
-      "market_cap": 140.0
+      "price": 14290,
+      "market_cap": 143.0
     },
     {
       "symbol": "441540",
-      "price": 20885,
-      "market_cap": 522.0
+      "price": 21280,
+      "market_cap": 532.0
     },
     {
       "symbol": "381570",
-      "price": 8340,
-      "market_cap": 71.0
+      "price": 8440,
+      "market_cap": 72.0
     },
     {
       "symbol": "479850",
-      "price": 15905,
-      "market_cap": 199.0
+      "price": 16090,
+      "market_cap": 201.0
     },
     {
       "symbol": "453060",
@@ -931,33 +931,33 @@
     },
     {
       "symbol": "304760",
-      "price": 36120,
-      "market_cap": 144.0
+      "price": 36215,
+      "market_cap": 145.0
     },
     {
       "symbol": "322410",
-      "price": 21200,
-      "market_cap": 360.0
+      "price": 21135,
+      "market_cap": 359.0
     },
     {
       "symbol": "0155N0",
-      "price": 7260,
-      "market_cap": 290.0
+      "price": 7440,
+      "market_cap": 298.0
     },
     {
       "symbol": "332940",
-      "price": 36220,
-      "market_cap": 833.0
+      "price": 36625,
+      "market_cap": 842.0
     },
     {
       "symbol": "322400",
-      "price": 8850,
-      "market_cap": 288.0
+      "price": 8915,
+      "market_cap": 290.0
     },
     {
       "symbol": "473640",
-      "price": 28605,
-      "market_cap": 572.0
+      "price": 28475,
+      "market_cap": 570.0
     },
     {
       "symbol": "354350",
@@ -966,17 +966,17 @@
     },
     {
       "symbol": "461340",
-      "price": 34005,
-      "market_cap": 357.0
+      "price": 34500,
+      "market_cap": 362.0
     },
     {
       "symbol": "401590",
-      "price": 10345,
+      "price": 10355,
       "market_cap": 53.0
     },
     {
       "symbol": "314700",
-      "price": 10395,
+      "price": 10355,
       "market_cap": 57.0
     },
     {
@@ -986,63 +986,63 @@
     },
     {
       "symbol": "0215T0",
-      "price": 5500,
+      "price": 5555,
       "market_cap": 50.0
     },
     {
       "symbol": "0181B0",
-      "price": 5930,
-      "market_cap": 673.0
+      "price": 6020,
+      "market_cap": 683.0
     },
     {
       "symbol": "432840",
-      "price": 17690,
-      "market_cap": 142.0
+      "price": 17840,
+      "market_cap": 143.0
     },
     {
       "symbol": "0219Z0",
-      "price": 8930,
-      "market_cap": 116.0
+      "price": 8980,
+      "market_cap": 117.0
     },
     {
       "symbol": "0227L0",
-      "price": 9945,
-      "market_cap": 139.0
+      "price": 10000,
+      "market_cap": 140.0
     },
     {
       "symbol": "498050",
-      "price": 9190,
-      "market_cap": 87.0
+      "price": 9495,
+      "market_cap": 90.0
     },
     {
       "symbol": "476260",
-      "price": 8640,
-      "market_cap": 294.0
+      "price": 8875,
+      "market_cap": 302.0
     },
     {
       "symbol": "0256E0",
-      "price": 8830,
-      "market_cap": 163.0
+      "price": 9055,
+      "market_cap": 168.0
     },
     {
       "symbol": "434730",
-      "price": 40845,
-      "market_cap": 4513.0
+      "price": 41460,
+      "market_cap": 4581.0
     },
     {
       "symbol": "0082F0",
-      "price": 9265,
+      "price": 9230,
       "market_cap": 65.0
     },
     {
       "symbol": "491820",
-      "price": 32910,
-      "market_cap": 1152.0
+      "price": 33460,
+      "market_cap": 1171.0
     },
     {
       "symbol": "461500",
-      "price": 109000,
-      "market_cap": 1264.0
+      "price": 108880,
+      "market_cap": 1263.0
     },
     {
       "symbol": "0191W0",
@@ -1051,28 +1051,28 @@
     },
     {
       "symbol": "0111J0",
-      "price": 10455,
-      "market_cap": 460.0
+      "price": 10565,
+      "market_cap": 465.0
     },
     {
       "symbol": "495750",
-      "price": 25020,
-      "market_cap": 600.0
+      "price": 25255,
+      "market_cap": 606.0
     },
     {
       "symbol": "304770",
-      "price": 11550,
-      "market_cap": 166.0
+      "price": 11960,
+      "market_cap": 172.0
     },
     {
       "symbol": "306530",
-      "price": 4280,
-      "market_cap": 27.0
+      "price": 4545,
+      "market_cap": 28.0
     },
     {
       "symbol": "375760",
-      "price": 18680,
-      "market_cap": 168.0
+      "price": 18875,
+      "market_cap": 170.0
     },
     {
       "symbol": "491700",
@@ -1096,8 +1096,8 @@
     },
     {
       "symbol": "391670",
-      "price": 20490,
-      "market_cap": 123.0
+      "price": 21255,
+      "market_cap": 128.0
     },
     {
       "symbol": "472920",
@@ -1106,23 +1106,23 @@
     },
     {
       "symbol": "472840",
-      "price": 81730,
-      "market_cap": 306.0
+      "price": 82675,
+      "market_cap": 310.0
     },
     {
       "symbol": "0005G0",
-      "price": 37525,
-      "market_cap": 1295.0
+      "price": 38120,
+      "market_cap": 1315.0
     },
     {
       "symbol": "0273G0",
-      "price": 10885,
+      "price": 10855,
       "market_cap": 250.0
     },
     {
       "symbol": "0178H0",
-      "price": 8955,
-      "market_cap": 416.0
+      "price": 8960,
+      "market_cap": 417.0
     },
     {
       "symbol": "0135Y0",
@@ -1136,68 +1136,68 @@
     },
     {
       "symbol": "0191S0",
-      "price": 11640,
-      "market_cap": 86.0
+      "price": 11990,
+      "market_cap": 89.0
     },
     {
       "symbol": "0208N0",
-      "price": 5575,
+      "price": 5640,
       "market_cap": 39.0
     },
     {
       "symbol": "0238C0",
-      "price": 8335,
+      "price": 8375,
       "market_cap": 188.0
     },
     {
       "symbol": "0260F0",
-      "price": 10030,
-      "market_cap": 231.0
+      "price": 10090,
+      "market_cap": 232.0
     },
     {
       "symbol": "483570",
-      "price": 13360,
-      "market_cap": 214.0
+      "price": 13565,
+      "market_cap": 217.0
     },
     {
       "symbol": "069660",
-      "price": 81720,
-      "market_cap": 5720.0
+      "price": 82815,
+      "market_cap": 5797.0
     },
     {
       "symbol": "294400",
-      "price": 108010,
-      "market_cap": 13231.0
+      "price": 109400,
+      "market_cap": 13402.0
     },
     {
       "symbol": "253250",
-      "price": 51500,
-      "market_cap": 103.0
+      "price": 53105,
+      "market_cap": 106.0
     },
     {
       "symbol": "253240",
-      "price": 1627,
-      "market_cap": 19.0
+      "price": 1604,
+      "market_cap": 18.0
     },
     {
       "symbol": "253230",
-      "price": 106,
+      "price": 104,
       "market_cap": 30.0
     },
     {
       "symbol": "458210",
-      "price": 111545,
+      "price": 111555,
       "market_cap": 2000.0
     },
     {
       "symbol": "100910",
-      "price": 13010,
-      "market_cap": 312.0
+      "price": 13250,
+      "market_cap": 318.0
     },
     {
       "symbol": "0194R0",
-      "price": 3750,
-      "market_cap": 44.0
+      "price": 3950,
+      "market_cap": 46.0
     },
     {
       "symbol": "435530",
@@ -1206,62 +1206,62 @@
     },
     {
       "symbol": "435540",
-      "price": 15810,
-      "market_cap": 79.0
+      "price": 15915,
+      "market_cap": 80.0
     },
     {
       "symbol": "435550",
-      "price": 16070,
-      "market_cap": 112.0
+      "price": 16125,
+      "market_cap": 113.0
     },
     {
       "symbol": "148070",
-      "price": 109885,
-      "market_cap": 3856.0
+      "price": 109795,
+      "market_cap": 3853.0
     },
     {
       "symbol": "167860",
-      "price": 101330,
-      "market_cap": 284.0
+      "price": 100975,
+      "market_cap": 283.0
     },
     {
       "symbol": "471460",
-      "price": 50515,
+      "price": 50440,
       "market_cap": 232.0
     },
     {
       "symbol": "114470",
-      "price": 108300,
+      "price": 108290,
       "market_cap": 509.0
     },
     {
       "symbol": "473490",
-      "price": 23320,
-      "market_cap": 326.0
+      "price": 23480,
+      "market_cap": 329.0
     },
     {
       "symbol": "0247S0",
-      "price": 5870,
-      "market_cap": 226.0
+      "price": 5955,
+      "market_cap": 229.0
     },
     {
       "symbol": "489860",
-      "price": 12570,
+      "price": 12550,
       "market_cap": 113.0
     },
     {
       "symbol": "130730",
-      "price": 103875,
+      "price": 103870,
       "market_cap": 727.0
     },
     {
       "symbol": "419890",
-      "price": 108670,
+      "price": 108675,
       "market_cap": 652.0
     },
     {
       "symbol": "411860",
-      "price": 15230,
+      "price": 15175,
       "market_cap": 46.0
     },
     {
@@ -1271,58 +1271,58 @@
     },
     {
       "symbol": "430500",
-      "price": 118375,
+      "price": 118210,
       "market_cap": 118.0
     },
     {
       "symbol": "0190M0",
-      "price": 5085,
-      "market_cap": 135.0
+      "price": 5115,
+      "market_cap": 136.0
     },
     {
       "symbol": "0224D0",
-      "price": 6980,
+      "price": 7040,
       "market_cap": 63.0
     },
     {
       "symbol": "449770",
-      "price": 18865,
-      "market_cap": 736.0
+      "price": 18970,
+      "market_cap": 740.0
     },
     {
       "symbol": "0127V0",
-      "price": 9480,
+      "price": 9530,
       "market_cap": 119.0
     },
     {
       "symbol": "0137W0",
-      "price": 9250,
+      "price": 9265,
       "market_cap": 241.0
     },
     {
       "symbol": "0127T0",
-      "price": 10135,
+      "price": 10145,
       "market_cap": 122.0
     },
     {
       "symbol": "449780",
-      "price": 17410,
-      "market_cap": 331.0
+      "price": 17495,
+      "market_cap": 332.0
     },
     {
       "symbol": "0137V0",
-      "price": 9320,
-      "market_cap": 932.0
+      "price": 9365,
+      "market_cap": 937.0
     },
     {
       "symbol": "0107F0",
-      "price": 9790,
+      "price": 9780,
       "market_cap": 245.0
     },
     {
       "symbol": "453080",
-      "price": 20490,
-      "market_cap": 881.0
+      "price": 20550,
+      "market_cap": 884.0
     },
     {
       "symbol": "460270",
@@ -1331,32 +1331,32 @@
     },
     {
       "symbol": "138230",
-      "price": 15550,
-      "market_cap": 225.0
+      "price": 15580,
+      "market_cap": 226.0
     },
     {
       "symbol": "225800",
-      "price": 13695,
-      "market_cap": 70.0
+      "price": 13825,
+      "market_cap": 71.0
     },
     {
       "symbol": "139660",
-      "price": 8815,
+      "price": 8805,
       "market_cap": 68.0
     },
     {
       "symbol": "230480",
-      "price": 5060,
-      "market_cap": 92.0
+      "price": 5050,
+      "market_cap": 91.0
     },
     {
       "symbol": "0084E0",
-      "price": 8995,
-      "market_cap": 175.0
+      "price": 9037,
+      "market_cap": 176.0
     },
     {
       "symbol": "373790",
-      "price": 15635,
+      "price": 15705,
       "market_cap": 44.0
     },
     {
@@ -1366,73 +1366,73 @@
     },
     {
       "symbol": "459790",
-      "price": 16285,
-      "market_cap": 236.0
+      "price": 16715,
+      "market_cap": 242.0
     },
     {
       "symbol": "0174R0",
-      "price": 9825,
+      "price": 9910,
       "market_cap": 84.0
     },
     {
       "symbol": "498270",
-      "price": 11995,
-      "market_cap": 1823.0
+      "price": 12140,
+      "market_cap": 1845.0
     },
     {
       "symbol": "0207Z0",
-      "price": 5350,
+      "price": 5365,
       "market_cap": 110.0
     },
     {
       "symbol": "0216K0",
-      "price": 7965,
+      "price": 7980,
       "market_cap": 80.0
     },
     {
       "symbol": "474800",
-      "price": 14670,
+      "price": 14680,
       "market_cap": 301.0
     },
     {
       "symbol": "0084D0",
-      "price": 10215,
+      "price": 10235,
       "market_cap": 82.0
     },
     {
       "symbol": "104520",
-      "price": 12630,
-      "market_cap": 126.0
+      "price": 12700,
+      "market_cap": 127.0
     },
     {
       "symbol": "0234N0",
-      "price": 7675,
-      "market_cap": 633.0
+      "price": 7820,
+      "market_cap": 645.0
     },
     {
       "symbol": "0183V0",
-      "price": 9810,
-      "market_cap": 2541.0
+      "price": 9960,
+      "market_cap": 2580.0
     },
     {
       "symbol": "0194N0",
-      "price": 4960,
+      "price": 5030,
       "market_cap": 35.0
     },
     {
       "symbol": "0015E0",
-      "price": 9332,
+      "price": 9315,
       "market_cap": 47.0
     },
     {
       "symbol": "483020",
-      "price": 9750,
-      "market_cap": 63.0
+      "price": 9950,
+      "market_cap": 65.0
     },
     {
       "symbol": "200250",
-      "price": 22570,
-      "market_cap": 1783.0
+      "price": 22820,
+      "market_cap": 1803.0
     },
     {
       "symbol": "454780",
@@ -1441,47 +1441,47 @@
     },
     {
       "symbol": "104530",
-      "price": 15845,
-      "market_cap": 325.0
+      "price": 15880,
+      "market_cap": 326.0
     },
     {
       "symbol": "496090",
-      "price": 25000,
-      "market_cap": 813.0
+      "price": 25230,
+      "market_cap": 820.0
     },
     {
       "symbol": "469790",
-      "price": 32295,
-      "market_cap": 226.0
+      "price": 32755,
+      "market_cap": 229.0
     },
     {
       "symbol": "316670",
-      "price": 5770,
-      "market_cap": 448.0
+      "price": 5950,
+      "market_cap": 462.0
     },
     {
       "symbol": "291630",
-      "price": 2135,
-      "market_cap": 49.0
+      "price": 2285,
+      "market_cap": 52.0
     },
     {
       "symbol": "291620",
-      "price": 4840,
-      "market_cap": 18.0
+      "price": 4675,
+      "market_cap": 17.0
     },
     {
       "symbol": "0198A0",
-      "price": 6115,
-      "market_cap": 1186.0
+      "price": 6275,
+      "market_cap": 1217.0
     },
     {
       "symbol": "153270",
-      "price": 63060,
-      "market_cap": 227.0
+      "price": 63555,
+      "market_cap": 229.0
     },
     {
       "symbol": "122260",
-      "price": 105095,
+      "price": 105075,
       "market_cap": 326.0
     },
     {
@@ -1496,78 +1496,78 @@
     },
     {
       "symbol": "0220A0",
-      "price": 7995,
-      "market_cap": 96.0
+      "price": 8050,
+      "market_cap": 97.0
     },
     {
       "symbol": "069500",
-      "price": 81975,
-      "market_cap": 209323.0
+      "price": 83250,
+      "market_cap": 212579.0
     },
     {
       "symbol": "226980",
-      "price": 19395,
-      "market_cap": 155.0
+      "price": 19480,
+      "market_cap": 156.0
     },
     {
       "symbol": "337160",
-      "price": 36720,
-      "market_cap": 1285.0
+      "price": 37345,
+      "market_cap": 1307.0
     },
     {
       "symbol": "363580",
-      "price": 40805,
-      "market_cap": 1714.0
+      "price": 41475,
+      "market_cap": 1742.0
     },
     {
       "symbol": "278530",
-      "price": 29750,
-      "market_cap": 59262.0
+      "price": 30205,
+      "market_cap": 60168.0
     },
     {
       "symbol": "337150",
-      "price": 20685,
-      "market_cap": 124.0
+      "price": 20970,
+      "market_cap": 126.0
     },
     {
       "symbol": "223190",
-      "price": 23240,
-      "market_cap": 232.0
+      "price": 23260,
+      "market_cap": 233.0
     },
     {
       "symbol": "252650",
-      "price": 16490,
-      "market_cap": 115.0
+      "price": 16540,
+      "market_cap": 116.0
     },
     {
       "symbol": "360140",
-      "price": 20265,
-      "market_cap": 446.0
+      "price": 19855,
+      "market_cap": 437.0
     },
     {
       "symbol": "284430",
-      "price": 17785,
-      "market_cap": 16633.0
+      "price": 17935,
+      "market_cap": 16773.0
     },
     {
       "symbol": "252670",
-      "price": 107,
-      "market_cap": 10275.0
+      "price": 103,
+      "market_cap": 9891.0
     },
     {
       "symbol": "494890",
-      "price": 23550,
-      "market_cap": 7112.0
+      "price": 23900,
+      "market_cap": 7218.0
     },
     {
       "symbol": "0219E0",
-      "price": 5850,
-      "market_cap": 10899.0
+      "price": 5945,
+      "market_cap": 11076.0
     },
     {
       "symbol": "498400",
-      "price": 14800,
-      "market_cap": 50646.0
+      "price": 15015,
+      "market_cap": 51381.0
     },
     {
       "symbol": "473290",
@@ -1576,33 +1576,33 @@
     },
     {
       "symbol": "0254C0",
-      "price": 100610,
-      "market_cap": 8095.0
+      "price": 100620,
+      "market_cap": 8096.0
     },
     {
       "symbol": "0007F0",
-      "price": 10292,
-      "market_cap": 8869.0
+      "price": 10290,
+      "market_cap": 8867.0
     },
     {
       "symbol": "0119H0",
-      "price": 10065,
-      "market_cap": 5475.0
+      "price": 10075,
+      "market_cap": 5481.0
     },
     {
       "symbol": "305720",
-      "price": 12810,
-      "market_cap": 15628.0
+      "price": 13090,
+      "market_cap": 15970.0
     },
     {
       "symbol": "462330",
-      "price": 704,
-      "market_cap": 6293.0
+      "price": 729,
+      "market_cap": 6517.0
     },
     {
       "symbol": "461950",
-      "price": 4410,
-      "market_cap": 1667.0
+      "price": 4515,
+      "market_cap": 1707.0
     },
     {
       "symbol": "457690",
@@ -1611,28 +1611,28 @@
     },
     {
       "symbol": "271060",
-      "price": 7805,
-      "market_cap": 213.0
+      "price": 7825,
+      "market_cap": 214.0
     },
     {
       "symbol": "457700",
-      "price": 10185,
+      "price": 10180,
       "market_cap": 134.0
     },
     {
       "symbol": "395160",
-      "price": 28125,
-      "market_cap": 28744.0
+      "price": 28810,
+      "market_cap": 29444.0
     },
     {
       "symbol": "471990",
-      "price": 18440,
-      "market_cap": 4297.0
+      "price": 18905,
+      "market_cap": 4405.0
     },
     {
       "symbol": "487240",
-      "price": 27370,
-      "market_cap": 24387.0
+      "price": 27925,
+      "market_cap": 24881.0
     },
     {
       "symbol": "481050",
@@ -1641,138 +1641,138 @@
     },
     {
       "symbol": "459580",
-      "price": 1073887,
+      "price": 1073890,
       "market_cap": 62695.0
     },
     {
       "symbol": "439860",
-      "price": 115700,
-      "market_cap": 4229.0
+      "price": 115660,
+      "market_cap": 4227.0
     },
     {
       "symbol": "266370",
-      "price": 51000,
-      "market_cap": 740.0
+      "price": 52260,
+      "market_cap": 758.0
     },
     {
       "symbol": "368680",
-      "price": 7060,
-      "market_cap": 56.0
+      "price": 7220,
+      "market_cap": 58.0
     },
     {
       "symbol": "423160",
-      "price": 110735,
-      "market_cap": 37818.0
+      "price": 110740,
+      "market_cap": 37820.0
     },
     {
       "symbol": "292190",
-      "price": 36280,
-      "market_cap": 544.0
+      "price": 36995,
+      "market_cap": 555.0
     },
     {
       "symbol": "306950",
-      "price": 40605,
-      "market_cap": 325.0
+      "price": 41450,
+      "market_cap": 332.0
     },
     {
       "symbol": "229720",
-      "price": 28080,
-      "market_cap": 140.0
+      "price": 28440,
+      "market_cap": 142.0
     },
     {
       "symbol": "266360",
-      "price": 8885,
+      "price": 8890,
       "market_cap": 320.0
     },
     {
       "symbol": "291890",
-      "price": 10720,
+      "price": 10740,
       "market_cap": 54.0
     },
     {
       "symbol": "289040",
-      "price": 25975,
-      "market_cap": 156.0
+      "price": 26130,
+      "market_cap": 157.0
     },
     {
       "symbol": "156080",
-      "price": 38970,
-      "market_cap": 234.0
+      "price": 39240,
+      "market_cap": 235.0
     },
     {
       "symbol": "278540",
-      "price": 28935,
-      "market_cap": 17708.0
+      "price": 29285,
+      "market_cap": 17922.0
     },
     {
       "symbol": "251350",
-      "price": 35025,
-      "market_cap": 4553.0
+      "price": 35245,
+      "market_cap": 4582.0
     },
     {
       "symbol": "269420",
-      "price": 21575,
+      "price": 21605,
       "market_cap": 225.0
     },
     {
       "symbol": "0193T0",
-      "price": 4480,
-      "market_cap": 10284.0
+      "price": 4765,
+      "market_cap": 10938.0
     },
     {
       "symbol": "433970",
-      "price": 13220,
+      "price": 13225,
       "market_cap": 906.0
     },
     {
       "symbol": "433980",
-      "price": 14640,
-      "market_cap": 1867.0
+      "price": 14635,
+      "market_cap": 1866.0
     },
     {
       "symbol": "434060",
-      "price": 15120,
-      "market_cap": 5783.0
+      "price": 15150,
+      "market_cap": 5795.0
     },
     {
       "symbol": "0082V0",
-      "price": 10125,
-      "market_cap": 1752.0
+      "price": 10145,
+      "market_cap": 1755.0
     },
     {
       "symbol": "329650",
-      "price": 13840,
-      "market_cap": 2214.0
+      "price": 13845,
+      "market_cap": 2215.0
     },
     {
       "symbol": "329660",
-      "price": 17070,
-      "market_cap": 802.0
+      "price": 17040,
+      "market_cap": 801.0
     },
     {
       "symbol": "329670",
-      "price": 20425,
-      "market_cap": 817.0
+      "price": 20460,
+      "market_cap": 818.0
     },
     {
       "symbol": "395170",
-      "price": 12385,
-      "market_cap": 235.0
+      "price": 12470,
+      "market_cap": 237.0
     },
     {
       "symbol": "315930",
-      "price": 62015,
-      "market_cap": 7380.0
+      "price": 62480,
+      "market_cap": 7435.0
     },
     {
       "symbol": "261220",
-      "price": 24325,
+      "price": 24340,
       "market_cap": 389.0
     },
     {
       "symbol": "271050",
-      "price": 1866,
-      "market_cap": 1892.0
+      "price": 1865,
+      "market_cap": 1891.0
     },
     {
       "symbol": "468370",
@@ -1781,43 +1781,43 @@
     },
     {
       "symbol": "468630",
-      "price": 10120,
+      "price": 10130,
       "market_cap": 305.0
     },
     {
       "symbol": "468380",
-      "price": 9980,
-      "market_cap": 869.0
+      "price": 9990,
+      "market_cap": 870.0
     },
     {
       "symbol": "275290",
-      "price": 26950,
-      "market_cap": 243.0
+      "price": 27485,
+      "market_cap": 247.0
     },
     {
       "symbol": "117700",
-      "price": 5985,
-      "market_cap": 1849.0
+      "price": 6085,
+      "market_cap": 1880.0
     },
     {
       "symbol": "300950",
-      "price": 4985,
-      "market_cap": 204.0
+      "price": 4995,
+      "market_cap": 205.0
     },
     {
       "symbol": "266390",
-      "price": 14285,
-      "market_cap": 86.0
+      "price": 14475,
+      "market_cap": 87.0
     },
     {
       "symbol": "279530",
-      "price": 16320,
-      "market_cap": 3917.0
+      "price": 16390,
+      "market_cap": 3934.0
     },
     {
       "symbol": "132030",
-      "price": 21075,
-      "market_cap": 3035.0
+      "price": 21080,
+      "market_cap": 3036.0
     },
     {
       "symbol": "280940",
@@ -1826,33 +1826,33 @@
     },
     {
       "symbol": "138910",
-      "price": 8360,
+      "price": 8350,
       "market_cap": 242.0
     },
     {
       "symbol": "471230",
-      "price": 109030,
-      "market_cap": 5366.0
+      "price": 108930,
+      "market_cap": 5362.0
     },
     {
       "symbol": "439870",
-      "price": 97890,
-      "market_cap": 2512.0
+      "price": 97740,
+      "market_cap": 2508.0
     },
     {
       "symbol": "114260",
-      "price": 62870,
-      "market_cap": 4861.0
+      "price": 62815,
+      "market_cap": 4857.0
     },
     {
       "symbol": "152380",
-      "price": 68375,
-      "market_cap": 226.0
+      "price": 68195,
+      "market_cap": 225.0
     },
     {
       "symbol": "176950",
-      "price": 58040,
-      "market_cap": 662.0
+      "price": 58180,
+      "market_cap": 663.0
     },
     {
       "symbol": "292770",
@@ -1866,38 +1866,38 @@
     },
     {
       "symbol": "476070",
-      "price": 11250,
+      "price": 11230,
       "market_cap": 281.0
     },
     {
       "symbol": "0064K0",
-      "price": 10430,
-      "market_cap": 1381.0
+      "price": 10460,
+      "market_cap": 1385.0
     },
     {
       "symbol": "0089D0",
-      "price": 12220,
-      "market_cap": 2175.0
+      "price": 12200,
+      "market_cap": 2172.0
     },
     {
       "symbol": "498410",
-      "price": 10315,
-      "market_cap": 8386.0
+      "price": 10275,
+      "market_cap": 8354.0
     },
     {
       "symbol": "0162M0",
-      "price": 10210,
-      "market_cap": 3580.0
+      "price": 10215,
+      "market_cap": 3581.0
     },
     {
       "symbol": "102960",
-      "price": 9845,
-      "market_cap": 98.0
+      "price": 10020,
+      "market_cap": 100.0
     },
     {
       "symbol": "404260",
-      "price": 19225,
-      "market_cap": 154.0
+      "price": 19500,
+      "market_cap": 156.0
     },
     {
       "symbol": "273140",
@@ -1906,7 +1906,7 @@
     },
     {
       "symbol": "153130",
-      "price": 113415,
+      "price": 113410,
       "market_cap": 7991.0
     },
     {
@@ -1916,18 +1916,18 @@
     },
     {
       "symbol": "487950",
-      "price": 10045,
-      "market_cap": 151.0
+      "price": 10000,
+      "market_cap": 150.0
     },
     {
       "symbol": "122630",
-      "price": 56385,
-      "market_cap": 38708.0
+      "price": 58190,
+      "market_cap": 39947.0
     },
     {
       "symbol": "445290",
-      "price": 27305,
-      "market_cap": 9488.0
+      "price": 28030,
+      "market_cap": 9740.0
     },
     {
       "symbol": "488770",
@@ -1936,33 +1936,33 @@
     },
     {
       "symbol": "337120",
-      "price": 26445,
-      "market_cap": 159.0
+      "price": 27100,
+      "market_cap": 163.0
     },
     {
       "symbol": "401470",
-      "price": 8925,
-      "market_cap": 500.0
+      "price": 8970,
+      "market_cap": 502.0
     },
     {
       "symbol": "244620",
-      "price": 16245,
-      "market_cap": 114.0
+      "price": 16365,
+      "market_cap": 115.0
     },
     {
       "symbol": "275280",
-      "price": 31750,
-      "market_cap": 286.0
+      "price": 32125,
+      "market_cap": 289.0
     },
     {
       "symbol": "308620",
-      "price": 10905,
-      "market_cap": 1025.0
+      "price": 10910,
+      "market_cap": 1026.0
     },
     {
       "symbol": "0091C0",
-      "price": 9400,
-      "market_cap": 2053.0
+      "price": 9385,
+      "market_cap": 2050.0
     },
     {
       "symbol": "484790",
@@ -1971,103 +1971,103 @@
     },
     {
       "symbol": "304660",
-      "price": 7220,
-      "market_cap": 1235.0
+      "price": 7215,
+      "market_cap": 1234.0
     },
     {
       "symbol": "304670",
-      "price": 12490,
+      "price": 12510,
       "market_cap": 75.0
     },
     {
       "symbol": "481060",
-      "price": 7185,
-      "market_cap": 6962.0
+      "price": 7170,
+      "market_cap": 6948.0
     },
     {
       "symbol": "0173Y0",
-      "price": 7345,
-      "market_cap": 2560.0
+      "price": 7490,
+      "market_cap": 2610.0
     },
     {
       "symbol": "0238F0",
-      "price": 6245,
-      "market_cap": 240.0
+      "price": 6290,
+      "market_cap": 242.0
     },
     {
       "symbol": "0151S0",
-      "price": 9760,
-      "market_cap": 1357.0
+      "price": 9905,
+      "market_cap": 1377.0
     },
     {
       "symbol": "0041D0",
-      "price": 12520,
-      "market_cap": 495.0
+      "price": 12570,
+      "market_cap": 497.0
     },
     {
       "symbol": "0241D0",
-      "price": 8000,
-      "market_cap": 328.0
+      "price": 8070,
+      "market_cap": 331.0
     },
     {
       "symbol": "487230",
-      "price": 13985,
-      "market_cap": 9796.0
+      "price": 14160,
+      "market_cap": 9919.0
     },
     {
       "symbol": "485540",
-      "price": 12225,
-      "market_cap": 2537.0
+      "price": 12290,
+      "market_cap": 2550.0
     },
     {
       "symbol": "483280",
-      "price": 9080,
-      "market_cap": 3532.0
+      "price": 9120,
+      "market_cap": 3548.0
     },
     {
       "symbol": "0225V0",
-      "price": 7040,
-      "market_cap": 236.0
+      "price": 7135,
+      "market_cap": 239.0
     },
     {
       "symbol": "428560",
-      "price": 17050,
+      "price": 17045,
       "market_cap": 128.0
     },
     {
       "symbol": "379800",
-      "price": 21445,
-      "market_cap": 101596.0
+      "price": 21520,
+      "market_cap": 101951.0
     },
     {
       "symbol": "449180",
-      "price": 16090,
-      "market_cap": 10917.0
+      "price": 16140,
+      "market_cap": 10951.0
     },
     {
       "symbol": "453660",
-      "price": 16655,
+      "price": 16750,
       "market_cap": 117.0
     },
     {
       "symbol": "453650",
-      "price": 18110,
-      "market_cap": 453.0
+      "price": 18235,
+      "market_cap": 456.0
     },
     {
       "symbol": "0005A0",
-      "price": 8010,
-      "market_cap": 1842.0
+      "price": 8040,
+      "market_cap": 1849.0
     },
     {
       "symbol": "276970",
-      "price": 8315,
+      "price": 8310,
       "market_cap": 391.0
     },
     {
       "symbol": "0026E0",
-      "price": 10975,
-      "market_cap": 203.0
+      "price": 11015,
+      "market_cap": 204.0
     },
     {
       "symbol": "0068M0",
@@ -2076,73 +2076,73 @@
     },
     {
       "symbol": "0089C0",
-      "price": 9970,
-      "market_cap": 234.0
+      "price": 10000,
+      "market_cap": 235.0
     },
     {
       "symbol": "200030",
-      "price": 37800,
-      "market_cap": 426.0
+      "price": 38085,
+      "market_cap": 429.0
     },
     {
       "symbol": "219480",
-      "price": 31070,
-      "market_cap": 1414.0
+      "price": 31155,
+      "market_cap": 1418.0
     },
     {
       "symbol": "0041E0",
-      "price": 13600,
-      "market_cap": 1224.0
+      "price": 13620,
+      "market_cap": 1226.0
     },
     {
       "symbol": "218420",
-      "price": 19105,
-      "market_cap": 469.0
+      "price": 19145,
+      "market_cap": 470.0
     },
     {
       "symbol": "463640",
-      "price": 13400,
-      "market_cap": 101.0
+      "price": 13580,
+      "market_cap": 102.0
     },
     {
       "symbol": "463690",
-      "price": 16705,
+      "price": 16715,
       "market_cap": 92.0
     },
     {
       "symbol": "463680",
-      "price": 18075,
-      "market_cap": 1048.0
+      "price": 18045,
+      "market_cap": 1047.0
     },
     {
       "symbol": "453630",
-      "price": 12840,
-      "market_cap": 173.0
+      "price": 12885,
+      "market_cap": 174.0
     },
     {
       "symbol": "453640",
-      "price": 14675,
-      "market_cap": 704.0
+      "price": 14690,
+      "market_cap": 705.0
     },
     {
       "symbol": "185680",
-      "price": 45100,
-      "market_cap": 240.0
+      "price": 45405,
+      "market_cap": 242.0
     },
     {
       "symbol": "0028X0",
-      "price": 11040,
-      "market_cap": 127.0
+      "price": 11140,
+      "market_cap": 128.0
     },
     {
       "symbol": "379810",
-      "price": 23150,
-      "market_cap": 91304.0
+      "price": 23275,
+      "market_cap": 91797.0
     },
     {
       "symbol": "449190",
-      "price": 19905,
-      "market_cap": 5374.0
+      "price": 19995,
+      "market_cap": 5399.0
     },
     {
       "symbol": "494300",
@@ -2151,42 +2151,42 @@
     },
     {
       "symbol": "409820",
-      "price": 15470,
-      "market_cap": 1980.0
+      "price": 15610,
+      "market_cap": 1998.0
     },
     {
       "symbol": "0261H0",
-      "price": 9655,
-      "market_cap": 1400.0
+      "price": 9690,
+      "market_cap": 1405.0
     },
     {
       "symbol": "304940",
-      "price": 29055,
-      "market_cap": 988.0
+      "price": 29175,
+      "market_cap": 992.0
     },
     {
       "symbol": "409810",
-      "price": 6095,
+      "price": 6075,
       "market_cap": 128.0
     },
     {
       "symbol": "411420",
-      "price": 21370,
-      "market_cap": 1026.0
+      "price": 21535,
+      "market_cap": 1034.0
     },
     {
       "symbol": "455030",
-      "price": 11285,
-      "market_cap": 5231.0
+      "price": 11320,
+      "market_cap": 5247.0
     },
     {
       "symbol": "261240",
-      "price": 13730,
-      "market_cap": 593.0
+      "price": 13755,
+      "market_cap": 594.0
     },
     {
       "symbol": "261250",
-      "price": 14620,
+      "price": 14640,
       "market_cap": 278.0
     },
     {
@@ -2196,88 +2196,88 @@
     },
     {
       "symbol": "261260",
-      "price": 5830,
-      "market_cap": 1917.0
+      "price": 5825,
+      "market_cap": 1916.0
     },
     {
       "symbol": "0144M0",
-      "price": 4400,
-      "market_cap": 132.0
+      "price": 4430,
+      "market_cap": 133.0
     },
     {
       "symbol": "280930",
-      "price": 15320,
-      "market_cap": 199.0
+      "price": 15350,
+      "market_cap": 200.0
     },
     {
       "symbol": "0048J0",
-      "price": 13115,
-      "market_cap": 10566.0
+      "price": 13130,
+      "market_cap": 10578.0
     },
     {
       "symbol": "390390",
-      "price": 38285,
-      "market_cap": 9342.0
+      "price": 38745,
+      "market_cap": 9454.0
     },
     {
       "symbol": "489250",
-      "price": 12710,
-      "market_cap": 6291.0
+      "price": 12740,
+      "market_cap": 6306.0
     },
     {
       "symbol": "0254S0",
-      "price": 10085,
-      "market_cap": 968.0
+      "price": 10115,
+      "market_cap": 971.0
     },
     {
       "symbol": "483290",
-      "price": 9930,
-      "market_cap": 1768.0
+      "price": 9965,
+      "market_cap": 1774.0
     },
     {
       "symbol": "441640",
-      "price": 11270,
-      "market_cap": 15958.0
+      "price": 11300,
+      "market_cap": 16001.0
     },
     {
       "symbol": "352560",
-      "price": 12095,
-      "market_cap": 496.0
+      "price": 12145,
+      "market_cap": 498.0
     },
     {
       "symbol": "314250",
-      "price": 54625,
-      "market_cap": 5741.0
+      "price": 54915,
+      "market_cap": 5772.0
     },
     {
       "symbol": "473460",
-      "price": 18290,
-      "market_cap": 1353.0
+      "price": 18460,
+      "market_cap": 1366.0
     },
     {
       "symbol": "0144L0",
-      "price": 8160,
-      "market_cap": 2978.0
+      "price": 8200,
+      "market_cap": 2993.0
     },
     {
       "symbol": "390400",
-      "price": 5365,
+      "price": 5345,
       "market_cap": 43.0
     },
     {
       "symbol": "0167Z0",
-      "price": 5355,
-      "market_cap": 2568.0
+      "price": 5400,
+      "market_cap": 2589.0
     },
     {
       "symbol": "0132H0",
-      "price": 4640,
-      "market_cap": 285.0
+      "price": 4695,
+      "market_cap": 289.0
     },
     {
       "symbol": "437080",
-      "price": 94540,
-      "market_cap": 2088.0
+      "price": 94445,
+      "market_cap": 2086.0
     },
     {
       "symbol": "419420",
@@ -2286,563 +2286,563 @@
     },
     {
       "symbol": "491090",
-      "price": 14585,
-      "market_cap": 211.0
+      "price": 14640,
+      "market_cap": 212.0
     },
     {
       "symbol": "0038A0",
-      "price": 12155,
-      "market_cap": 2206.0
+      "price": 12250,
+      "market_cap": 2223.0
     },
     {
       "symbol": "244580",
-      "price": 7660,
-      "market_cap": 2071.0
+      "price": 7995,
+      "market_cap": 2162.0
     },
     {
       "symbol": "091160",
-      "price": 89935,
-      "market_cap": 37233.0
+      "price": 92000,
+      "market_cap": 38088.0
     },
     {
       "symbol": "494310",
-      "price": 31885,
-      "market_cap": 5835.0
+      "price": 33350,
+      "market_cap": 6103.0
     },
     {
       "symbol": "0190G0",
-      "price": 6050,
-      "market_cap": 1101.0
+      "price": 6180,
+      "market_cap": 1125.0
     },
     {
       "symbol": "0080G0",
-      "price": 7095,
-      "market_cap": 2455.0
+      "price": 7215,
+      "market_cap": 2496.0
     },
     {
       "symbol": "0100K0",
-      "price": 2655,
-      "market_cap": 236.0
+      "price": 2755,
+      "market_cap": 245.0
     },
     {
       "symbol": "325020",
-      "price": 25830,
-      "market_cap": 775.0
+      "price": 25865,
+      "market_cap": 776.0
     },
     {
       "symbol": "244670",
-      "price": 10885,
+      "price": 10970,
       "market_cap": 44.0
     },
     {
       "symbol": "140700",
-      "price": 18245,
-      "market_cap": 474.0
+      "price": 18345,
+      "market_cap": 477.0
     },
     {
       "symbol": "102780",
-      "price": 21170,
-      "market_cap": 24600.0
+      "price": 21530,
+      "market_cap": 25018.0
     },
     {
       "symbol": "213610",
-      "price": 19970,
-      "market_cap": 1877.0
+      "price": 20210,
+      "market_cap": 1900.0
     },
     {
       "symbol": "0177N0",
-      "price": 12245,
-      "market_cap": 13016.0
+      "price": 12365,
+      "market_cap": 13144.0
     },
     {
       "symbol": "0193W0",
-      "price": 5350,
-      "market_cap": 6312.0
+      "price": 5510,
+      "market_cap": 6500.0
     },
     {
       "symbol": "448330",
-      "price": 15875,
-      "market_cap": 11795.0
+      "price": 15900,
+      "market_cap": 11814.0
     },
     {
       "symbol": "325010",
-      "price": 32555,
-      "market_cap": 1009.0
+      "price": 33240,
+      "market_cap": 1030.0
     },
     {
       "symbol": "385510",
-      "price": 31110,
-      "market_cap": 2629.0
+      "price": 31960,
+      "market_cap": 2701.0
     },
     {
       "symbol": "446690",
-      "price": 39450,
-      "market_cap": 197.0
+      "price": 40000,
+      "market_cap": 200.0
     },
     {
       "symbol": "437070",
-      "price": 54955,
-      "market_cap": 190.0
+      "price": 55145,
+      "market_cap": 191.0
     },
     {
       "symbol": "117460",
-      "price": 11060,
-      "market_cap": 240.0
+      "price": 11245,
+      "market_cap": 244.0
     },
     {
       "symbol": "275300",
-      "price": 22955,
-      "market_cap": 390.0
+      "price": 23200,
+      "market_cap": 394.0
     },
     {
       "symbol": "140710",
-      "price": 6965,
-      "market_cap": 139.0
+      "price": 7010,
+      "market_cap": 140.0
     },
     {
       "symbol": "0098F0",
-      "price": 10405,
-      "market_cap": 1618.0
+      "price": 10630,
+      "market_cap": 1653.0
     },
     {
       "symbol": "395150",
-      "price": 1817,
+      "price": 1815,
       "market_cap": 89.0
     },
     {
       "symbol": "456250",
-      "price": 7310,
+      "price": 7320,
       "market_cap": 84.0
     },
     {
       "symbol": "400570",
-      "price": 11325,
+      "price": 11320,
       "market_cap": 114.0
     },
     {
       "symbol": "144600",
-      "price": 7325,
-      "market_cap": 5281.0
+      "price": 7315,
+      "market_cap": 5274.0
     },
     {
       "symbol": "091170",
-      "price": 15030,
-      "market_cap": 2660.0
+      "price": 14900,
+      "market_cap": 2637.0
     },
     {
       "symbol": "453810",
-      "price": 12305,
-      "market_cap": 3476.0
+      "price": 12455,
+      "market_cap": 3519.0
     },
     {
       "symbol": "453820",
-      "price": 12470,
-      "market_cap": 162.0
+      "price": 12735,
+      "market_cap": 166.0
     },
     {
       "symbol": "0000H0",
-      "price": 10000,
-      "market_cap": 115.0
+      "price": 10120,
+      "market_cap": 116.0
     },
     {
       "symbol": "477730",
-      "price": 7385,
-      "market_cap": 218.0
+      "price": 7530,
+      "market_cap": 222.0
     },
     {
       "symbol": "114800",
-      "price": 1261,
-      "market_cap": 8813.0
+      "price": 1239,
+      "market_cap": 8659.0
     },
     {
       "symbol": "101280",
-      "price": 27270,
-      "market_cap": 447.0
+      "price": 27350,
+      "market_cap": 449.0
     },
     {
       "symbol": "352540",
-      "price": 10110,
+      "price": 10125,
       "market_cap": 344.0
     },
     {
       "symbol": "091180",
-      "price": 22500,
-      "market_cap": 3060.0
+      "price": 22595,
+      "market_cap": 3073.0
     },
     {
       "symbol": "385520",
-      "price": 13405,
-      "market_cap": 275.0
+      "price": 13505,
+      "market_cap": 277.0
     },
     {
       "symbol": "363570",
-      "price": 92415,
-      "market_cap": 1902.0
+      "price": 92250,
+      "market_cap": 1899.0
     },
     {
       "symbol": "0209D0",
-      "price": 7575,
-      "market_cap": 2485.0
+      "price": 7820,
+      "market_cap": 2565.0
     },
     {
       "symbol": "0115D0",
-      "price": 4960,
-      "market_cap": 1337.0
+      "price": 5085,
+      "market_cap": 1370.0
     },
     {
       "symbol": "273130",
-      "price": 113855,
-      "market_cap": 32405.0
+      "price": 113785,
+      "market_cap": 32385.0
     },
     {
       "symbol": "0153K0",
-      "price": 11075,
-      "market_cap": 2038.0
+      "price": 11015,
+      "market_cap": 2027.0
     },
     {
       "symbol": "102970",
-      "price": 15350,
-      "market_cap": 5518.0
+      "price": 15570,
+      "market_cap": 5597.0
     },
     {
       "symbol": "419430",
-      "price": 5975,
-      "market_cap": 167.0
+      "price": 6020,
+      "market_cap": 169.0
     },
     {
       "symbol": "169950",
-      "price": 20715,
-      "market_cap": 166.0
+      "price": 21005,
+      "market_cap": 168.0
     },
     {
       "symbol": "0162L0",
-      "price": 8645,
-      "market_cap": 631.0
+      "price": 8845,
+      "market_cap": 646.0
     },
     {
       "symbol": "428510",
-      "price": 15835,
-      "market_cap": 245.0
+      "price": 15935,
+      "market_cap": 247.0
     },
     {
       "symbol": "283580",
-      "price": 12725,
-      "market_cap": 2049.0
+      "price": 12785,
+      "market_cap": 2058.0
     },
     {
       "symbol": "099140",
-      "price": 18105,
-      "market_cap": 281.0
+      "price": 18180,
+      "market_cap": 282.0
     },
     {
       "symbol": "204450",
-      "price": 1830,
+      "price": 1835,
       "market_cap": 174.0
     },
     {
       "symbol": "415340",
-      "price": 11085,
-      "market_cap": 229.0
+      "price": 11265,
+      "market_cap": 233.0
     },
     {
       "symbol": "256750",
-      "price": 9925,
-      "market_cap": 304.0
+      "price": 10005,
+      "market_cap": 306.0
     },
     {
       "symbol": "0065G0",
-      "price": 6925,
-      "market_cap": 118.0
+      "price": 6975,
+      "market_cap": 119.0
     },
     {
       "symbol": "372330",
-      "price": 5075,
-      "market_cap": 815.0
+      "price": 5100,
+      "market_cap": 819.0
     },
     {
       "symbol": "0048K0",
-      "price": 7050,
-      "market_cap": 1195.0
+      "price": 7125,
+      "market_cap": 1208.0
     },
     {
       "symbol": "117680",
-      "price": 11100,
-      "market_cap": 241.0
+      "price": 11230,
+      "market_cap": 244.0
     },
     {
       "symbol": "279540",
-      "price": 17630,
-      "market_cap": 106.0
+      "price": 17895,
+      "market_cap": 107.0
     },
     {
       "symbol": "445150",
-      "price": 22115,
-      "market_cap": 365.0
+      "price": 22330,
+      "market_cap": 368.0
     },
     {
       "symbol": "0231Z0",
-      "price": 8260,
-      "market_cap": 149.0
+      "price": 8345,
+      "market_cap": 150.0
     },
     {
       "symbol": "211900",
-      "price": 25690,
-      "market_cap": 861.0
+      "price": 25620,
+      "market_cap": 858.0
     },
     {
       "symbol": "237370",
-      "price": 15317,
-      "market_cap": 1593.0
+      "price": 15340,
+      "market_cap": 1595.0
     },
     {
       "symbol": "495850",
-      "price": 24895,
-      "market_cap": 4855.0
+      "price": 25240,
+      "market_cap": 4922.0
     },
     {
       "symbol": "0115E0",
-      "price": 12010,
-      "market_cap": 486.0
+      "price": 12215,
+      "market_cap": 495.0
     },
     {
       "symbol": "373490",
-      "price": 19750,
-      "market_cap": 109.0
+      "price": 20430,
+      "market_cap": 112.0
     },
     {
       "symbol": "229200",
-      "price": 11500,
-      "market_cap": 47035.0
+      "price": 11925,
+      "market_cap": 48773.0
     },
     {
       "symbol": "233740",
-      "price": 4220,
-      "market_cap": 31063.0
+      "price": 4520,
+      "market_cap": 33272.0
     },
     {
       "symbol": "360150",
-      "price": 3365,
-      "market_cap": 138.0
+      "price": 3435,
+      "market_cap": 141.0
     },
     {
       "symbol": "251340",
-      "price": 2725,
-      "market_cap": 1927.0
+      "price": 2625,
+      "market_cap": 1856.0
     },
     {
       "symbol": "461450",
-      "price": 12115,
-      "market_cap": 170.0
+      "price": 12545,
+      "market_cap": 176.0
     },
     {
       "symbol": "226490",
-      "price": 54300,
-      "market_cap": 11104.0
+      "price": 55090,
+      "market_cap": 11266.0
     },
     {
       "symbol": "237350",
-      "price": 65400,
-      "market_cap": 7488.0
+      "price": 66370,
+      "market_cap": 7599.0
     },
     {
       "symbol": "359210",
-      "price": 27450,
-      "market_cap": 714.0
+      "price": 27910,
+      "market_cap": 726.0
     },
     {
       "symbol": "337140",
-      "price": 27595,
-      "market_cap": 524.0
+      "price": 28000,
+      "market_cap": 532.0
     },
     {
       "symbol": "138920",
-      "price": 12270,
-      "market_cap": 61.0
+      "price": 12305,
+      "market_cap": 62.0
     },
     {
       "symbol": "375770",
-      "price": 18910,
-      "market_cap": 321.0
+      "price": 19190,
+      "market_cap": 326.0
     },
     {
       "symbol": "459560",
-      "price": 18680,
-      "market_cap": 290.0
+      "price": 19020,
+      "market_cap": 295.0
     },
     {
       "symbol": "475080",
-      "price": 7595,
-      "market_cap": 2689.0
+      "price": 7590,
+      "market_cap": 2687.0
     },
     {
       "symbol": "266410",
-      "price": 9000,
+      "price": 9020,
       "market_cap": 108.0
     },
     {
       "symbol": "298770",
-      "price": 59125,
-      "market_cap": 615.0
+      "price": 59255,
+      "market_cap": 616.0
     },
     {
       "symbol": "476800",
-      "price": 3815,
-      "market_cap": 4595.0
+      "price": 3790,
+      "market_cap": 4565.0
     },
     {
       "symbol": "450190",
-      "price": 35530,
-      "market_cap": 213.0
+      "price": 37020,
+      "market_cap": 222.0
     },
     {
       "symbol": "450180",
-      "price": 8245,
+      "price": 8370,
       "market_cap": 54.0
     },
     {
       "symbol": "266420",
-      "price": 15280,
-      "market_cap": 642.0
+      "price": 15800,
+      "market_cap": 664.0
     },
     {
       "symbol": "364690",
-      "price": 28545,
-      "market_cap": 171.0
+      "price": 29330,
+      "market_cap": 176.0
     },
     {
       "symbol": "0204D0",
-      "price": 4860,
-      "market_cap": 1667.0
+      "price": 4900,
+      "market_cap": 1681.0
     },
     {
       "symbol": "487130",
-      "price": 21390,
-      "market_cap": 278.0
+      "price": 21750,
+      "market_cap": 283.0
     },
     {
       "symbol": "0074K0",
-      "price": 12850,
-      "market_cap": 906.0
+      "price": 13140,
+      "market_cap": 926.0
     },
     {
       "symbol": "0222D0",
-      "price": 9160,
-      "market_cap": 692.0
+      "price": 9175,
+      "market_cap": 693.0
     },
     {
       "symbol": "0219B0",
-      "price": 10090,
-      "market_cap": 91.0
+      "price": 10460,
+      "market_cap": 94.0
     },
     {
       "symbol": "471040",
-      "price": 20150,
-      "market_cap": 1763.0
+      "price": 20395,
+      "market_cap": 1785.0
     },
     {
       "symbol": "0174B0",
-      "price": 9625,
-      "market_cap": 650.0
+      "price": 9755,
+      "market_cap": 658.0
     },
     {
       "symbol": "0132D0",
-      "price": 8455,
+      "price": 8500,
       "market_cap": 47.0
     },
     {
       "symbol": "0020H0",
-      "price": 15285,
-      "market_cap": 336.0
+      "price": 15580,
+      "market_cap": 343.0
     },
     {
       "symbol": "475070",
-      "price": 22285,
-      "market_cap": 234.0
+      "price": 22600,
+      "market_cap": 237.0
     },
     {
       "symbol": "0015B0",
-      "price": 13370,
-      "market_cap": 4833.0
+      "price": 13465,
+      "market_cap": 4868.0
     },
     {
       "symbol": "0104H0",
-      "price": 10210,
-      "market_cap": 1189.0
+      "price": 10280,
+      "market_cap": 1198.0
     },
     {
       "symbol": "0186L0",
-      "price": 6750,
+      "price": 6775,
       "market_cap": 159.0
     },
     {
       "symbol": "0113G0",
-      "price": 11860,
+      "price": 11875,
       "market_cap": 107.0
     },
     {
       "symbol": "497780",
-      "price": 9595,
+      "price": 9625,
       "market_cap": 178.0
     },
     {
       "symbol": "490330",
-      "price": 14065,
+      "price": 14095,
       "market_cap": 42.0
     },
     {
       "symbol": "462900",
-      "price": 11885,
-      "market_cap": 3209.0
+      "price": 12490,
+      "market_cap": 3372.0
     },
     {
       "symbol": "482030",
-      "price": 7650,
-      "market_cap": 80.0
+      "price": 7775,
+      "market_cap": 82.0
     },
     {
       "symbol": "476850",
-      "price": 16780,
-      "market_cap": 898.0
+      "price": 16975,
+      "market_cap": 908.0
     },
     {
       "symbol": "0051A0",
-      "price": 16600,
-      "market_cap": 108.0
+      "price": 16750,
+      "market_cap": 109.0
     },
     {
       "symbol": "0150K0",
-      "price": 8965,
-      "market_cap": 247.0
+      "price": 9195,
+      "market_cap": 253.0
     },
     {
       "symbol": "0154H0",
-      "price": 8010,
+      "price": 8030,
       "market_cap": 40.0
     },
     {
       "symbol": "0252P0",
-      "price": 9780,
+      "price": 9815,
       "market_cap": 93.0
     },
     {
       "symbol": "495230",
-      "price": 23970,
-      "market_cap": 1798.0
+      "price": 24265,
+      "market_cap": 1820.0
     },
     {
       "symbol": "0163Y0",
-      "price": 7535,
-      "market_cap": 3881.0
+      "price": 7760,
+      "market_cap": 3996.0
     },
     {
       "symbol": "0193G0",
-      "price": 6190,
-      "market_cap": 913.0
+      "price": 6265,
+      "market_cap": 924.0
     },
     {
       "symbol": "0093D0",
-      "price": 13685,
-      "market_cap": 151.0
+      "price": 13785,
+      "market_cap": 152.0
     },
     {
       "symbol": "0232A0",
@@ -2851,78 +2851,78 @@
     },
     {
       "symbol": "0214M0",
-      "price": 9335,
-      "market_cap": 79.0
+      "price": 9865,
+      "market_cap": 84.0
     },
     {
       "symbol": "488290",
-      "price": 30200,
-      "market_cap": 106.0
+      "price": 30965,
+      "market_cap": 108.0
     },
     {
       "symbol": "0258N0",
-      "price": 100380,
+      "price": 100365,
       "market_cap": 1154.0
     },
     {
       "symbol": "438740",
-      "price": 27330,
-      "market_cap": 82.0
+      "price": 27815,
+      "market_cap": 83.0
     },
     {
       "symbol": "0191B0",
-      "price": 22560,
-      "market_cap": 45.0
+      "price": 23640,
+      "market_cap": 47.0
     },
     {
       "symbol": "403790",
-      "price": 45210,
-      "market_cap": 1322.0
+      "price": 45405,
+      "market_cap": 1328.0
     },
     {
       "symbol": "152100",
-      "price": 82765,
-      "market_cap": 11753.0
+      "price": 84065,
+      "market_cap": 11937.0
     },
     {
       "symbol": "491220",
-      "price": 97765,
-      "market_cap": 440.0
+      "price": 99015,
+      "market_cap": 446.0
     },
     {
       "symbol": "253150",
-      "price": 104300,
-      "market_cap": 261.0
+      "price": 107520,
+      "market_cap": 269.0
     },
     {
       "symbol": "253160",
-      "price": 215,
-      "market_cap": 21.0
+      "price": 209,
+      "market_cap": 20.0
     },
     {
       "symbol": "0203D0",
-      "price": 7765,
+      "price": 7820,
       "market_cap": 109.0
     },
     {
       "symbol": "0210E0",
-      "price": 5165,
-      "market_cap": 702.0
+      "price": 5250,
+      "market_cap": 714.0
     },
     {
       "symbol": "0239Z0",
-      "price": 7905,
-      "market_cap": 482.0
+      "price": 8170,
+      "market_cap": 498.0
     },
     {
       "symbol": "395750",
-      "price": 15595,
-      "market_cap": 62.0
+      "price": 15860,
+      "market_cap": 63.0
     },
     {
       "symbol": "395760",
-      "price": 16415,
-      "market_cap": 90.0
+      "price": 16725,
+      "market_cap": 92.0
     },
     {
       "symbol": "453010",
@@ -2931,63 +2931,63 @@
     },
     {
       "symbol": "429740",
-      "price": 5245,
+      "price": 5235,
       "market_cap": 47.0
     },
     {
       "symbol": "449450",
-      "price": 34570,
-      "market_cap": 6351.0
+      "price": 35100,
+      "market_cap": 6448.0
     },
     {
       "symbol": "0104G0",
-      "price": 2315,
-      "market_cap": 63.0
+      "price": 2370,
+      "market_cap": 64.0
     },
     {
       "symbol": "0090B0",
-      "price": 5695,
-      "market_cap": 103.0
+      "price": 5835,
+      "market_cap": 105.0
     },
     {
       "symbol": "0166S0",
-      "price": 7830,
-      "market_cap": 333.0
+      "price": 7975,
+      "market_cap": 339.0
     },
     {
       "symbol": "269530",
-      "price": 19280,
+      "price": 19415,
       "market_cap": 116.0
     },
     {
       "symbol": "0226A0",
-      "price": 8480,
-      "market_cap": 331.0
+      "price": 8585,
+      "market_cap": 335.0
     },
     {
       "symbol": "433880",
-      "price": 16620,
-      "market_cap": 615.0
+      "price": 16655,
+      "market_cap": 616.0
     },
     {
       "symbol": "251590",
-      "price": 16895,
+      "price": 16945,
       "market_cap": 110.0
     },
     {
       "symbol": "161510",
-      "price": 22475,
-      "market_cap": 22426.0
+      "price": 22470,
+      "market_cap": 22421.0
     },
     {
       "symbol": "0018C0",
-      "price": 9310,
-      "market_cap": 731.0
+      "price": 9305,
+      "market_cap": 730.0
     },
     {
       "symbol": "489030",
-      "price": 5390,
-      "market_cap": 2552.0
+      "price": 5375,
+      "market_cap": 2545.0
     },
     {
       "symbol": "251600",
@@ -2996,38 +2996,38 @@
     },
     {
       "symbol": "461460",
-      "price": 53920,
-      "market_cap": 945.0
+      "price": 53850,
+      "market_cap": 943.0
     },
     {
       "symbol": "451600",
-      "price": 94345,
-      "market_cap": 206.0
+      "price": 94225,
+      "market_cap": 205.0
     },
     {
       "symbol": "491230",
-      "price": 52985,
+      "price": 52990,
       "market_cap": 1296.0
     },
     {
       "symbol": "289670",
-      "price": 54905,
+      "price": 54900,
       "market_cap": 70.0
     },
     {
       "symbol": "298340",
-      "price": 57490,
+      "price": 57510,
       "market_cap": 780.0
     },
     {
       "symbol": "0270V0",
-      "price": 11160,
-      "market_cap": 134.0
+      "price": 11305,
+      "market_cap": 136.0
     },
     {
       "symbol": "442580",
-      "price": 67965,
-      "market_cap": 10718.0
+      "price": 68905,
+      "market_cap": 10866.0
     },
     {
       "symbol": "189400",
@@ -3036,293 +3036,293 @@
     },
     {
       "symbol": "496770",
-      "price": 16240,
-      "market_cap": 292.0
+      "price": 16170,
+      "market_cap": 291.0
     },
     {
       "symbol": "419650",
-      "price": 3800,
+      "price": 3795,
       "market_cap": 129.0
     },
     {
       "symbol": "0007G0",
-      "price": 9875,
-      "market_cap": 168.0
+      "price": 9850,
+      "market_cap": 167.0
     },
     {
       "symbol": "0166T0",
-      "price": 9510,
+      "price": 9530,
       "market_cap": 48.0
     },
     {
       "symbol": "0035T0",
-      "price": 16500,
-      "market_cap": 776.0
+      "price": 16660,
+      "market_cap": 783.0
     },
     {
       "symbol": "415920",
-      "price": 4205,
-      "market_cap": 208.0
+      "price": 4255,
+      "market_cap": 211.0
     },
     {
       "symbol": "0138Y0",
-      "price": 9020,
-      "market_cap": 983.0
+      "price": 9005,
+      "market_cap": 982.0
     },
     {
       "symbol": "278620",
-      "price": 120410,
+      "price": 120425,
       "market_cap": 701.0
     },
     {
       "symbol": "477050",
-      "price": 54040,
+      "price": 54045,
       "market_cap": 8102.0
     },
     {
       "symbol": "0050E0",
-      "price": 7675,
+      "price": 7725,
       "market_cap": 35.0
     },
     {
       "symbol": "429760",
-      "price": 17585,
-      "market_cap": 932.0
+      "price": 17640,
+      "market_cap": 935.0
     },
     {
       "symbol": "269540",
-      "price": 28210,
-      "market_cap": 818.0
+      "price": 28280,
+      "market_cap": 820.0
     },
     {
       "symbol": "0057H0",
-      "price": 10805,
-      "market_cap": 1329.0
+      "price": 10825,
+      "market_cap": 1331.0
     },
     {
       "symbol": "494410",
-      "price": 12137,
-      "market_cap": 316.0
+      "price": 12190,
+      "market_cap": 317.0
     },
     {
       "symbol": "0153X0",
-      "price": 10710,
+      "price": 10730,
       "market_cap": 182.0
     },
     {
       "symbol": "0089B0",
-      "price": 10195,
-      "market_cap": 316.0
+      "price": 10225,
+      "market_cap": 317.0
     },
     {
       "symbol": "287180",
-      "price": 43955,
+      "price": 44035,
       "market_cap": 396.0
     },
     {
       "symbol": "213630",
-      "price": 20595,
+      "price": 20520,
       "market_cap": 189.0
     },
     {
       "symbol": "332610",
-      "price": 119450,
+      "price": 119575,
       "market_cap": 115.0
     },
     {
       "symbol": "456200",
-      "price": 57660,
-      "market_cap": 63.0
+      "price": 57840,
+      "market_cap": 64.0
     },
     {
       "symbol": "0078V0",
-      "price": 6510,
+      "price": 6545,
       "market_cap": 33.0
     },
     {
       "symbol": "494420",
-      "price": 8375,
-      "market_cap": 159.0
+      "price": 8420,
+      "market_cap": 160.0
     },
     {
       "symbol": "0023B0",
-      "price": 11680,
-      "market_cap": 263.0
+      "price": 11790,
+      "market_cap": 265.0
     },
     {
       "symbol": "332620",
-      "price": 82485,
-      "market_cap": 154.0
+      "price": 82715,
+      "market_cap": 155.0
     },
     {
       "symbol": "464470",
-      "price": 45090,
+      "price": 45055,
       "market_cap": 385.0
     },
     {
       "symbol": "461900",
-      "price": 18875,
-      "market_cap": 151.0
+      "price": 19070,
+      "market_cap": 153.0
     },
     {
       "symbol": "461910",
-      "price": 25120,
-      "market_cap": 126.0
+      "price": 25480,
+      "market_cap": 127.0
     },
     {
       "symbol": "0193K0",
-      "price": 5570,
+      "price": 5560,
       "market_cap": 63.0
     },
     {
       "symbol": "0193L0",
-      "price": 13110,
-      "market_cap": 176.0
+      "price": 12780,
+      "market_cap": 171.0
     },
     {
       "symbol": "195970",
-      "price": 15615,
-      "market_cap": 228.0
+      "price": 15675,
+      "market_cap": 229.0
     },
     {
       "symbol": "238670",
-      "price": 13245,
+      "price": 13250,
       "market_cap": 53.0
     },
     {
       "symbol": "195980",
-      "price": 13325,
-      "market_cap": 818.0
+      "price": 13300,
+      "market_cap": 817.0
     },
     {
       "symbol": "256450",
-      "price": 9525,
-      "market_cap": 48.0
+      "price": 9730,
+      "market_cap": 49.0
     },
     {
       "symbol": "447660",
-      "price": 14060,
-      "market_cap": 260.0
+      "price": 14020,
+      "market_cap": 259.0
     },
     {
       "symbol": "239660",
-      "price": 123060,
-      "market_cap": 222.0
+      "price": 123015,
+      "market_cap": 221.0
     },
     {
       "symbol": "421320",
-      "price": 24630,
-      "market_cap": 2032.0
+      "price": 25435,
+      "market_cap": 2098.0
     },
     {
       "symbol": "0184N0",
-      "price": 7400,
-      "market_cap": 78.0
+      "price": 7350,
+      "market_cap": 77.0
     },
     {
       "symbol": "464920",
-      "price": 19280,
-      "market_cap": 231.0
+      "price": 19670,
+      "market_cap": 236.0
     },
     {
       "symbol": "489000",
-      "price": 8725,
+      "price": 8730,
       "market_cap": 192.0
     },
     {
       "symbol": "0098N0",
-      "price": 12075,
-      "market_cap": 743.0
+      "price": 12070,
+      "market_cap": 742.0
     },
     {
       "symbol": "451000",
-      "price": 111395,
-      "market_cap": 5814.0
+      "price": 111300,
+      "market_cap": 5809.0
     },
     {
       "symbol": "280920",
-      "price": 17635,
-      "market_cap": 88.0
+      "price": 17920,
+      "market_cap": 90.0
     },
     {
       "symbol": "0184L0",
-      "price": 101990,
-      "market_cap": 1410.0
+      "price": 101975,
+      "market_cap": 1409.0
     },
     {
       "symbol": "266550",
-      "price": 16960,
-      "market_cap": 42.0
+      "price": 17075,
+      "market_cap": 43.0
     },
     {
       "symbol": "0047N0",
-      "price": 6510,
+      "price": 6550,
       "market_cap": 49.0
     },
     {
       "symbol": "0128D0",
-      "price": 4960,
+      "price": 4945,
       "market_cap": 35.0
     },
     {
       "symbol": "0239Y0",
-      "price": 6930,
-      "market_cap": 100.0
+      "price": 7015,
+      "market_cap": 102.0
     },
     {
       "symbol": "495040",
-      "price": 24895,
-      "market_cap": 647.0
+      "price": 25010,
+      "market_cap": 650.0
     },
     {
       "symbol": "301400",
-      "price": 11680,
-      "market_cap": 76.0
+      "price": 12040,
+      "market_cap": 78.0
     },
     {
       "symbol": "0166N0",
-      "price": 6530,
-      "market_cap": 206.0
+      "price": 6670,
+      "market_cap": 210.0
     },
     {
       "symbol": "227830",
-      "price": 54455,
-      "market_cap": 136.0
+      "price": 55405,
+      "market_cap": 139.0
     },
     {
       "symbol": "122090",
-      "price": 60810,
-      "market_cap": 1295.0
+      "price": 61785,
+      "market_cap": 1316.0
     },
     {
       "symbol": "328370",
-      "price": 29795,
-      "market_cap": 1058.0
+      "price": 30035,
+      "market_cap": 1066.0
     },
     {
       "symbol": "457990",
-      "price": 28120,
-      "market_cap": 1701.0
+      "price": 28800,
+      "market_cap": 1742.0
     },
     {
       "symbol": "0132K0",
-      "price": 7580,
-      "market_cap": 1046.0
+      "price": 7595,
+      "market_cap": 1048.0
     },
     {
       "symbol": "0000J0",
-      "price": 20125,
-      "market_cap": 845.0
+      "price": 20410,
+      "market_cap": 857.0
     },
     {
       "symbol": "148020",
-      "price": 82170,
-      "market_cap": 33608.0
+      "price": 83440,
+      "market_cap": 34127.0
     },
     {
       "symbol": "361580",
-      "price": 46665,
-      "market_cap": 3780.0
+      "price": 47345,
+      "market_cap": 3835.0
     },
     {
       "symbol": "290080",
@@ -3331,78 +3331,78 @@
     },
     {
       "symbol": "284980",
-      "price": 20365,
+      "price": 20320,
       "market_cap": 163.0
     },
     {
       "symbol": "252400",
-      "price": 52380,
-      "market_cap": 314.0
+      "price": 53870,
+      "market_cap": 323.0
     },
     {
       "symbol": "252410",
-      "price": 1639,
+      "price": 1615,
       "market_cap": 34.0
     },
     {
       "symbol": "252420",
-      "price": 113,
-      "market_cap": 59.0
+      "price": 110,
+      "market_cap": 58.0
     },
     {
       "symbol": "475720",
-      "price": 8925,
-      "market_cap": 6609.0
+      "price": 9015,
+      "market_cap": 6676.0
     },
     {
       "symbol": "183700",
-      "price": 85625,
-      "market_cap": 360.0
+      "price": 85980,
+      "market_cap": 361.0
     },
     {
       "symbol": "0269M0",
-      "price": 50120,
+      "price": 50125,
       "market_cap": 1203.0
     },
     {
       "symbol": "465330",
-      "price": 9655,
-      "market_cap": 587.0
+      "price": 9835,
+      "market_cap": 597.0
     },
     {
       "symbol": "465350",
-      "price": 17300,
-      "market_cap": 346.0
+      "price": 16995,
+      "market_cap": 340.0
     },
     {
       "symbol": "422420",
-      "price": 5510,
-      "market_cap": 2193.0
+      "price": 5700,
+      "market_cap": 2269.0
     },
     {
       "symbol": "105780",
-      "price": 12810,
-      "market_cap": 256.0
+      "price": 12950,
+      "market_cap": 259.0
     },
     {
       "symbol": "469070",
-      "price": 10225,
-      "market_cap": 3430.0
+      "price": 10585,
+      "market_cap": 3551.0
     },
     {
       "symbol": "0093A0",
-      "price": 23530,
-      "market_cap": 1294.0
+      "price": 23900,
+      "market_cap": 1315.0
     },
     {
       "symbol": "0101N0",
-      "price": 15835,
-      "market_cap": 4917.0
+      "price": 16240,
+      "market_cap": 5043.0
     },
     {
       "symbol": "427120",
-      "price": 5375,
-      "market_cap": 35.0
+      "price": 5450,
+      "market_cap": 36.0
     },
     {
       "symbol": "477080",
@@ -3411,127 +3411,127 @@
     },
     {
       "symbol": "290130",
-      "price": 35525,
-      "market_cap": 5009.0
+      "price": 35980,
+      "market_cap": 5073.0
     },
     {
       "symbol": "326240",
-      "price": 33195,
-      "market_cap": 797.0
+      "price": 33610,
+      "market_cap": 807.0
     },
     {
       "symbol": "385560",
-      "price": 58410,
-      "market_cap": 4120.0
+      "price": 58295,
+      "market_cap": 4112.0
     },
     {
       "symbol": "479520",
-      "price": 107240,
-      "market_cap": 9927.0
+      "price": 107230,
+      "market_cap": 9926.0
     },
     {
       "symbol": "270800",
-      "price": 15530,
-      "market_cap": 85.0
+      "price": 15745,
+      "market_cap": 87.0
     },
     {
       "symbol": "292050",
-      "price": 37365,
-      "market_cap": 131.0
+      "price": 37720,
+      "market_cap": 132.0
     },
     {
       "symbol": "388280",
-      "price": 6860,
-      "market_cap": 224.0
+      "price": 6960,
+      "market_cap": 227.0
     },
     {
       "symbol": "0192L0",
-      "price": 3980,
-      "market_cap": 169.0
+      "price": 4175,
+      "market_cap": 177.0
     },
     {
       "symbol": "442550",
-      "price": 14040,
+      "price": 14055,
       "market_cap": 232.0
     },
     {
       "symbol": "442560",
-      "price": 15070,
-      "market_cap": 565.0
+      "price": 15135,
+      "market_cap": 568.0
     },
     {
       "symbol": "442570",
-      "price": 15760,
-      "market_cap": 3325.0
+      "price": 15800,
+      "market_cap": 3334.0
     },
     {
       "symbol": "234310",
-      "price": 23000,
-      "market_cap": 115.0
+      "price": 23165,
+      "market_cap": 116.0
     },
     {
       "symbol": "241390",
-      "price": 14585,
-      "market_cap": 321.0
+      "price": 14500,
+      "market_cap": 319.0
     },
     {
       "symbol": "300640",
-      "price": 5995,
-      "market_cap": 183.0
+      "price": 6030,
+      "market_cap": 184.0
     },
     {
       "symbol": "266160",
-      "price": 26350,
-      "market_cap": 1792.0
+      "price": 26550,
+      "market_cap": 1805.0
     },
     {
       "symbol": "481430",
-      "price": 103020,
-      "market_cap": 470.0
+      "price": 102875,
+      "market_cap": 469.0
     },
     {
       "symbol": "114100",
-      "price": 106775,
-      "market_cap": 939.0
+      "price": 106745,
+      "market_cap": 938.0
     },
     {
       "symbol": "282000",
-      "price": 114400,
+      "price": 114455,
       "market_cap": 216.0
     },
     {
       "symbol": "451670",
-      "price": 15235,
+      "price": 15275,
       "market_cap": 76.0
     },
     {
       "symbol": "295000",
-      "price": 54030,
+      "price": 53985,
       "market_cap": 54.0
     },
     {
       "symbol": "295020",
-      "price": 58240,
-      "market_cap": 615.0
+      "price": 58345,
+      "market_cap": 616.0
     },
     {
       "symbol": "432600",
-      "price": 56230,
+      "price": 56200,
       "market_cap": 56.0
     },
     {
       "symbol": "0233N0",
-      "price": 6470,
-      "market_cap": 91.0
+      "price": 6585,
+      "market_cap": 92.0
     },
     {
       "symbol": "0114X0",
-      "price": 7510,
+      "price": 7590,
       "market_cap": 49.0
     },
     {
       "symbol": "437370",
-      "price": 9685,
+      "price": 9760,
       "market_cap": 63.0
     },
     {
@@ -3541,62 +3541,62 @@
     },
     {
       "symbol": "475380",
-      "price": 9652,
+      "price": 9670,
       "market_cap": 256.0
     },
     {
       "symbol": "476310",
-      "price": 9915,
+      "price": 9925,
       "market_cap": 55.0
     },
     {
       "symbol": "417450",
-      "price": 12250,
-      "market_cap": 104.0
+      "price": 12395,
+      "market_cap": 105.0
     },
     {
       "symbol": "442320",
-      "price": 25435,
-      "market_cap": 1620.0
+      "price": 25660,
+      "market_cap": 1635.0
     },
     {
       "symbol": "461490",
-      "price": 14145,
-      "market_cap": 2617.0
+      "price": 14150,
+      "market_cap": 2618.0
     },
     {
       "symbol": "459750",
-      "price": 15865,
+      "price": 15850,
       "market_cap": 246.0
     },
     {
       "symbol": "399580",
-      "price": 7490,
+      "price": 7495,
       "market_cap": 82.0
     },
     {
       "symbol": "276650",
-      "price": 39250,
-      "market_cap": 294.0
+      "price": 39400,
+      "market_cap": 296.0
     },
     {
       "symbol": "336160",
-      "price": 101335,
+      "price": 101285,
       "market_cap": 491.0
     },
     {
       "symbol": "326230",
-      "price": 10035,
+      "price": 10060,
       "market_cap": 54.0
     },
     {
       "symbol": "367760",
-      "price": 42005,
-      "market_cap": 4600.0
+      "price": 42950,
+      "market_cap": 4703.0
     },
     {
       "symbol": "272560",
-      "price": 115920,
+      "price": 115915,
       "market_cap": 1822.0
     },
     {
@@ -3606,83 +3606,83 @@
     },
     {
       "symbol": "196230",
-      "price": 117760,
-      "market_cap": 2192.0
+      "price": 117755,
+      "market_cap": 2191.0
     },
     {
       "symbol": "0061Z0",
-      "price": 51445,
-      "market_cap": 6363.0
+      "price": 51435,
+      "market_cap": 6361.0
     },
     {
       "symbol": "315960",
-      "price": 60745,
-      "market_cap": 3888.0
+      "price": 61225,
+      "market_cap": 3918.0
     },
     {
       "symbol": "0138D0",
-      "price": 8975,
-      "market_cap": 49.0
+      "price": 9035,
+      "market_cap": 50.0
     },
     {
       "symbol": "455890",
-      "price": 56012,
-      "market_cap": 33743.0
+      "price": 56015,
+      "market_cap": 33745.0
     },
     {
       "symbol": "401170",
-      "price": 9440,
-      "market_cap": 351.0
+      "price": 9525,
+      "market_cap": 354.0
     },
     {
       "symbol": "481340",
-      "price": 8045,
-      "market_cap": 298.0
+      "price": 8040,
+      "market_cap": 297.0
     },
     {
       "symbol": "472870",
-      "price": 6355,
-      "market_cap": 1541.0
+      "price": 6365,
+      "market_cap": 1544.0
     },
     {
       "symbol": "472830",
-      "price": 7390,
+      "price": 7395,
       "market_cap": 410.0
     },
     {
       "symbol": "485690",
-      "price": 15930,
-      "market_cap": 597.0
+      "price": 16005,
+      "market_cap": 600.0
     },
     {
       "symbol": "490590",
-      "price": 9705,
-      "market_cap": 5605.0
+      "price": 9810,
+      "market_cap": 5665.0
     },
     {
       "symbol": "0176E0",
-      "price": 7695,
+      "price": 7700,
       "market_cap": 531.0
     },
     {
       "symbol": "0127R0",
-      "price": 9240,
-      "market_cap": 129.0
+      "price": 9420,
+      "market_cap": 132.0
     },
     {
       "symbol": "495940",
-      "price": 14490,
-      "market_cap": 435.0
+      "price": 14620,
+      "market_cap": 439.0
     },
     {
       "symbol": "379780",
-      "price": 20670,
-      "market_cap": 14820.0
+      "price": 20750,
+      "market_cap": 14878.0
     },
     {
       "symbol": "453330",
-      "price": 17040,
-      "market_cap": 801.0
+      "price": 17085,
+      "market_cap": 803.0
     },
     {
       "symbol": "0138T0",
@@ -3691,87 +3691,87 @@
     },
     {
       "symbol": "0005C0",
-      "price": 9905,
-      "market_cap": 64.0
+      "price": 9950,
+      "market_cap": 65.0
     },
     {
       "symbol": "460660",
-      "price": 11720,
+      "price": 11730,
       "market_cap": 182.0
     },
     {
       "symbol": "219390",
-      "price": 7395,
-      "market_cap": 148.0
+      "price": 7335,
+      "market_cap": 147.0
     },
     {
       "symbol": "0115C0",
-      "price": 11075,
-      "market_cap": 299.0
+      "price": 11130,
+      "market_cap": 301.0
     },
     {
       "symbol": "354240",
-      "price": 9530,
+      "price": 9565,
       "market_cap": 110.0
     },
     {
       "symbol": "368590",
-      "price": 25850,
-      "market_cap": 14631.0
+      "price": 25985,
+      "market_cap": 14708.0
     },
     {
       "symbol": "437350",
-      "price": 11640,
+      "price": 11650,
       "market_cap": 256.0
     },
     {
       "symbol": "455960",
-      "price": 11685,
-      "market_cap": 650.0
+      "price": 11700,
+      "market_cap": 651.0
     },
     {
       "symbol": "469530",
-      "price": 9890,
+      "price": 9880,
       "market_cap": 63.0
     },
     {
       "symbol": "469060",
-      "price": 25380,
-      "market_cap": 584.0
+      "price": 25690,
+      "market_cap": 591.0
     },
     {
       "symbol": "469050",
-      "price": 23900,
-      "market_cap": 263.0
+      "price": 24230,
+      "market_cap": 267.0
     },
     {
       "symbol": "491630",
-      "price": 6130,
+      "price": 6045,
       "market_cap": 35.0
     },
     {
       "symbol": "490600",
-      "price": 8650,
-      "market_cap": 1553.0
+      "price": 8665,
+      "market_cap": 1555.0
     },
     {
       "symbol": "0018Z0",
-      "price": 14975,
-      "market_cap": 157.0
+      "price": 15080,
+      "market_cap": 158.0
     },
     {
       "symbol": "0218J0",
-      "price": 8605,
-      "market_cap": 460.0
+      "price": 8635,
+      "market_cap": 462.0
     },
     {
       "symbol": "0227K0",
-      "price": 6840,
-      "market_cap": 68.0
+      "price": 6885,
+      "market_cap": 69.0
     },
     {
       "symbol": "0013P0",
-      "price": 10085,
+      "price": 10100,
       "market_cap": 111.0
     },
     {
@@ -3781,7 +3781,7 @@
     },
     {
       "symbol": "267490",
-      "price": 4850,
+      "price": 4855,
       "market_cap": 34.0
     },
     {
@@ -3791,218 +3791,218 @@
     },
     {
       "symbol": "0036Z0",
-      "price": 12065,
+      "price": 12055,
       "market_cap": 66.0
     },
     {
       "symbol": "0269N0",
-      "price": 9130,
+      "price": 9170,
       "market_cap": 183.0
     },
     {
       "symbol": "491620",
-      "price": 8615,
-      "market_cap": 5109.0
+      "price": 8650,
+      "market_cap": 5129.0
     },
     {
       "symbol": "0036R0",
-      "price": 16475,
-      "market_cap": 898.0
+      "price": 16540,
+      "market_cap": 901.0
     },
     {
       "symbol": "0000Z0",
-      "price": 7800,
-      "market_cap": 441.0
+      "price": 8140,
+      "market_cap": 460.0
     },
     {
       "symbol": "0254H0",
-      "price": 6575,
-      "market_cap": 132.0
+      "price": 6630,
+      "market_cap": 133.0
     },
     {
       "symbol": "446700",
-      "price": 8705,
-      "market_cap": 92.0
+      "price": 8865,
+      "market_cap": 94.0
     },
     {
       "symbol": "475350",
-      "price": 14235,
-      "market_cap": 740.0
+      "price": 14250,
+      "market_cap": 741.0
     },
     {
       "symbol": "388420",
-      "price": 18960,
-      "market_cap": 1608.0
+      "price": 19235,
+      "market_cap": 1631.0
     },
     {
       "symbol": "0240J0",
-      "price": 8015,
-      "market_cap": 112.0
+      "price": 8130,
+      "market_cap": 114.0
     },
     {
       "symbol": "448630",
-      "price": 14325,
-      "market_cap": 3008.0
+      "price": 14355,
+      "market_cap": 3015.0
     },
     {
       "symbol": "0162Z0",
-      "price": 11565,
-      "market_cap": 34059.0
+      "price": 11685,
+      "market_cap": 34412.0
     },
     {
       "symbol": "0192M0",
-      "price": 5040,
-      "market_cap": 121.0
+      "price": 5165,
+      "market_cap": 124.0
     },
     {
       "symbol": "367770",
-      "price": 16400,
-      "market_cap": 812.0
+      "price": 16560,
+      "market_cap": 820.0
     },
     {
       "symbol": "140570",
-      "price": 21555,
-      "market_cap": 86.0
+      "price": 21660,
+      "market_cap": 87.0
     },
     {
       "symbol": "0093B0",
-      "price": 10230,
-      "market_cap": 82.0
+      "price": 10390,
+      "market_cap": 83.0
     },
     {
       "symbol": "140580",
-      "price": 21820,
+      "price": 21835,
       "market_cap": 109.0
     },
     {
       "symbol": "379790",
-      "price": 16930,
-      "market_cap": 203.0
+      "price": 16835,
+      "market_cap": 202.0
     },
     {
       "symbol": "498610",
-      "price": 8385,
-      "market_cap": 50.0
+      "price": 8465,
+      "market_cap": 51.0
     },
     {
       "symbol": "488480",
-      "price": 11030,
+      "price": 11120,
       "market_cap": 61.0
     },
     {
       "symbol": "385540",
-      "price": 106855,
-      "market_cap": 21957.0
+      "price": 106745,
+      "market_cap": 21934.0
     },
     {
       "symbol": "183710",
-      "price": 75450,
-      "market_cap": 151.0
+      "price": 76505,
+      "market_cap": 153.0
     },
     {
       "symbol": "310080",
-      "price": 7990,
+      "price": 8040,
       "market_cap": 84.0
     },
     {
       "symbol": "463300",
-      "price": 11120,
+      "price": 11115,
       "market_cap": 178.0
     },
     {
       "symbol": "174360",
-      "price": 19375,
-      "market_cap": 271.0
+      "price": 19455,
+      "market_cap": 272.0
     },
     {
       "symbol": "136340",
-      "price": 105175,
-      "market_cap": 3121.0
+      "price": 105115,
+      "market_cap": 3119.0
     },
     {
       "symbol": "281990",
-      "price": 17025,
+      "price": 16925,
       "market_cap": 85.0
     },
     {
       "symbol": "272570",
-      "price": 110610,
+      "price": 110525,
       "market_cap": 108.0
     },
     {
       "symbol": "0164G0",
-      "price": 8700,
-      "market_cap": 170.0
+      "price": 8795,
+      "market_cap": 172.0
     },
     {
       "symbol": "250730",
-      "price": 9000,
-      "market_cap": 153.0
+      "price": 9040,
+      "market_cap": 154.0
     },
     {
       "symbol": "291680",
-      "price": 8600,
+      "price": 8500,
       "market_cap": 43.0
     },
     {
       "symbol": "0094L0",
-      "price": 5415,
+      "price": 5425,
       "market_cap": 76.0
     },
     {
       "symbol": "371150",
-      "price": 4975,
+      "price": 4980,
       "market_cap": 65.0
     },
     {
       "symbol": "498860",
-      "price": 14815,
+      "price": 14805,
       "market_cap": 289.0
     },
     {
       "symbol": "495050",
-      "price": 25150,
-      "market_cap": 7306.0
+      "price": 25390,
+      "market_cap": 7376.0
     },
     {
       "symbol": "0094M0",
-      "price": 12640,
-      "market_cap": 5195.0
+      "price": 12785,
+      "market_cap": 5255.0
     },
     {
       "symbol": "0151P0",
-      "price": 9650,
-      "market_cap": 912.0
+      "price": 9850,
+      "market_cap": 931.0
     },
     {
       "symbol": "270810",
-      "price": 11460,
-      "market_cap": 2727.0
+      "price": 11860,
+      "market_cap": 2823.0
     },
     {
       "symbol": "278240",
-      "price": 4750,
-      "market_cap": 360.0
+      "price": 5085,
+      "market_cap": 385.0
     },
     {
       "symbol": "275750",
-      "price": 2735,
-      "market_cap": 26.0
+      "price": 2650,
+      "market_cap": 25.0
     },
     {
       "symbol": "0223A0",
-      "price": 6985,
-      "market_cap": 335.0
+      "price": 7105,
+      "market_cap": 341.0
     },
     {
       "symbol": "302450",
-      "price": 54650,
-      "market_cap": 2814.0
+      "price": 55135,
+      "market_cap": 2839.0
     },
     {
       "symbol": "0047P0",
-      "price": 12975,
-      "market_cap": 201.0
+      "price": 13020,
+      "market_cap": 202.0
     },
     {
       "symbol": "0013R0",
@@ -4011,113 +4011,113 @@
     },
     {
       "symbol": "449580",
-      "price": 16255,
+      "price": 16290,
       "market_cap": 179.0
     },
     {
       "symbol": "334690",
-      "price": 4280,
+      "price": 4270,
       "market_cap": 30.0
     },
     {
       "symbol": "334700",
-      "price": 4290,
+      "price": 4280,
       "market_cap": 28.0
     },
     {
       "symbol": "0047R0",
-      "price": 13500,
-      "market_cap": 223.0
+      "price": 13595,
+      "market_cap": 224.0
     },
     {
       "symbol": "253280",
-      "price": 11610,
-      "market_cap": 64.0
+      "price": 11845,
+      "market_cap": 65.0
     },
     {
       "symbol": "253290",
-      "price": 11390,
-      "market_cap": 205.0
+      "price": 11440,
+      "market_cap": 206.0
     },
     {
       "symbol": "0190C0",
-      "price": 6485,
-      "market_cap": 3713.0
+      "price": 6590,
+      "market_cap": 3773.0
     },
     {
       "symbol": "411540",
-      "price": 12505,
-      "market_cap": 150.0
+      "price": 12700,
+      "market_cap": 152.0
     },
     {
       "symbol": "295040",
-      "price": 30800,
-      "market_cap": 7946.0
+      "price": 31265,
+      "market_cap": 8066.0
     },
     {
       "symbol": "0262Y0",
-      "price": 9485,
-      "market_cap": 465.0
+      "price": 9575,
+      "market_cap": 469.0
     },
     {
       "symbol": "0167B0",
-      "price": 8535,
-      "market_cap": 5061.0
+      "price": 8650,
+      "market_cap": 5129.0
     },
     {
       "symbol": "0092C0",
-      "price": 50830,
-      "market_cap": 2241.0
+      "price": 50825,
+      "market_cap": 2240.0
     },
     {
       "symbol": "455860",
-      "price": 4030,
-      "market_cap": 1005.0
+      "price": 4150,
+      "market_cap": 1035.0
     },
     {
       "symbol": "0167A0",
-      "price": 12485,
-      "market_cap": 38254.0
+      "price": 12805,
+      "market_cap": 39235.0
     },
     {
       "symbol": "455850",
-      "price": 18365,
-      "market_cap": 9577.0
+      "price": 18820,
+      "market_cap": 9815.0
     },
     {
       "symbol": "497880",
-      "price": 50072,
+      "price": 50070,
       "market_cap": 3308.0
     },
     {
       "symbol": "363510",
-      "price": 112925,
+      "price": 112940,
       "market_cap": 125.0
     },
     {
       "symbol": "292500",
-      "price": 36690,
-      "market_cap": 183.0
+      "price": 37925,
+      "market_cap": 190.0
     },
     {
       "symbol": "404650",
-      "price": 18620,
-      "market_cap": 130.0
+      "price": 19455,
+      "market_cap": 136.0
     },
     {
       "symbol": "490480",
-      "price": 19185,
-      "market_cap": 499.0
+      "price": 19500,
+      "market_cap": 507.0
     },
     {
       "symbol": "0197W0",
-      "price": 3770,
-      "market_cap": 203.0
+      "price": 4025,
+      "market_cap": 216.0
     },
     {
       "symbol": "0197X0",
-      "price": 7765,
-      "market_cap": 1619.0
+      "price": 7300,
+      "market_cap": 1522.0
     },
     {
       "symbol": "438570",
@@ -4126,43 +4126,43 @@
     },
     {
       "symbol": "474390",
-      "price": 45275,
+      "price": 45160,
       "market_cap": 53.0
     },
     {
       "symbol": "438560",
-      "price": 102210,
+      "price": 102170,
       "market_cap": 1447.0
     },
     {
       "symbol": "0066W0",
-      "price": 10570,
-      "market_cap": 814.0
+      "price": 10580,
+      "market_cap": 815.0
     },
     {
       "symbol": "0022T0",
-      "price": 10685,
-      "market_cap": 609.0
+      "price": 10710,
+      "market_cap": 610.0
     },
     {
       "symbol": "423170",
-      "price": 41395,
-      "market_cap": 1805.0
+      "price": 41920,
+      "market_cap": 1828.0
     },
     {
       "symbol": "0246X0",
-      "price": 6400,
-      "market_cap": 640.0
+      "price": 6535,
+      "market_cap": 654.0
     },
     {
       "symbol": "400590",
-      "price": 12990,
+      "price": 13005,
       "market_cap": 65.0
     },
     {
       "symbol": "484880",
-      "price": 20465,
-      "market_cap": 3203.0
+      "price": 20405,
+      "market_cap": 3193.0
     },
     {
       "symbol": "484890",
@@ -4171,8 +4171,8 @@
     },
     {
       "symbol": "461600",
-      "price": 8260,
-      "market_cap": 219.0
+      "price": 8245,
+      "market_cap": 218.0
     },
     {
       "symbol": "473330",
@@ -4181,118 +4181,118 @@
     },
     {
       "symbol": "494210",
-      "price": 9330,
+      "price": 9370,
       "market_cap": 75.0
     },
     {
       "symbol": "479620",
-      "price": 17865,
-      "market_cap": 590.0
+      "price": 18115,
+      "market_cap": 598.0
     },
     {
       "symbol": "481180",
-      "price": 14220,
-      "market_cap": 1123.0
+      "price": 14300,
+      "market_cap": 1130.0
     },
     {
       "symbol": "486450",
-      "price": 14630,
-      "market_cap": 1617.0
+      "price": 14705,
+      "market_cap": 1625.0
     },
     {
       "symbol": "433330",
-      "price": 19760,
-      "market_cap": 2786.0
+      "price": 19820,
+      "market_cap": 2795.0
     },
     {
       "symbol": "399110",
-      "price": 18235,
-      "market_cap": 1058.0
+      "price": 18160,
+      "market_cap": 1053.0
     },
     {
       "symbol": "0080X0",
-      "price": 10105,
-      "market_cap": 728.0
+      "price": 10130,
+      "market_cap": 729.0
     },
     {
       "symbol": "499150",
-      "price": 9540,
+      "price": 9580,
       "market_cap": 38.0
     },
     {
       "symbol": "447620",
-      "price": 14585,
-      "market_cap": 1196.0
+      "price": 14610,
+      "market_cap": 1198.0
     },
     {
       "symbol": "476030",
-      "price": 14690,
-      "market_cap": 1212.0
+      "price": 14765,
+      "market_cap": 1218.0
     },
     {
       "symbol": "0118S0",
-      "price": 7870,
-      "market_cap": 366.0
+      "price": 7925,
+      "market_cap": 369.0
     },
     {
       "symbol": "446720",
-      "price": 13515,
-      "market_cap": 10596.0
+      "price": 13510,
+      "market_cap": 10592.0
     },
     {
       "symbol": "452360",
-      "price": 13780,
-      "market_cap": 2329.0
+      "price": 13750,
+      "market_cap": 2324.0
     },
     {
       "symbol": "493420",
-      "price": 12540,
+      "price": 12525,
       "market_cap": 276.0
     },
     {
       "symbol": "490490",
-      "price": 10705,
-      "market_cap": 4753.0
+      "price": 10715,
+      "market_cap": 4757.0
     },
     {
       "symbol": "0023A0",
-      "price": 17960,
-      "market_cap": 3412.0
+      "price": 18200,
+      "market_cap": 3458.0
     },
     {
       "symbol": "0181L0",
-      "price": 5215,
-      "market_cap": 462.0
+      "price": 5265,
+      "market_cap": 466.0
     },
     {
       "symbol": "0051G0",
-      "price": 8575,
-      "market_cap": 1038.0
+      "price": 8660,
+      "market_cap": 1048.0
     },
     {
       "symbol": "481190",
-      "price": 14135,
-      "market_cap": 2438.0
+      "price": 14225,
+      "market_cap": 2454.0
     },
     {
       "symbol": "475300",
-      "price": 15615,
-      "market_cap": 2389.0
+      "price": 16000,
+      "market_cap": 2448.0
     },
     {
       "symbol": "475310",
-      "price": 19600,
-      "market_cap": 1372.0
+      "price": 20105,
+      "market_cap": 1407.0
     },
     {
       "symbol": "0152E0",
-      "price": 9755,
-      "market_cap": 219.0
+      "price": 9765,
+      "market_cap": 220.0
     },
     {
       "symbol": "0207G0",
-      "price": 7320,
-      "market_cap": 560.0
+      "price": 7565,
+      "market_cap": 579.0
     },
     {
       "symbol": "400580",
@@ -4301,57 +4301,57 @@
     },
     {
       "symbol": "464610",
-      "price": 6100,
-      "market_cap": 85.0
+      "price": 6250,
+      "market_cap": 88.0
     },
     {
       "symbol": "466930",
-      "price": 18695,
-      "market_cap": 1327.0
+      "price": 18960,
+      "market_cap": 1346.0
     },
     {
       "symbol": "464600",
-      "price": 19300,
-      "market_cap": 174.0
+      "price": 19575,
+      "market_cap": 176.0
     },
     {
       "symbol": "0005D0",
-      "price": 14170,
-      "market_cap": 1622.0
+      "price": 14745,
+      "market_cap": 1688.0
     },
     {
       "symbol": "466920",
-      "price": 18200,
-      "market_cap": 8700.0
+      "price": 18710,
+      "market_cap": 8943.0
     },
     {
       "symbol": "0080Y0",
-      "price": 3465,
-      "market_cap": 527.0
+      "price": 3630,
+      "market_cap": 552.0
     },
     {
       "symbol": "0141S0",
-      "price": 6030,
-      "market_cap": 356.0
+      "price": 6170,
+      "market_cap": 364.0
     },
     {
       "symbol": "436140",
-      "price": 110200,
-      "market_cap": 11888.0
+      "price": 110110,
+      "market_cap": 11879.0
     },
     {
       "symbol": "0141T0",
-      "price": 51140,
-      "market_cap": 384.0
+      "price": 51115,
+      "market_cap": 383.0
     },
     {
       "symbol": "0016X0",
-      "price": 52205,
+      "price": 52195,
       "market_cap": 3609.0
     },
     {
       "symbol": "220130",
-      "price": 5725,
+      "price": 5795,
       "market_cap": 46.0
     },
     {
@@ -4361,53 +4361,53 @@
     },
     {
       "symbol": "415760",
-      "price": 10330,
-      "market_cap": 145.0
+      "price": 10485,
+      "market_cap": 147.0
     },
     {
       "symbol": "413220",
-      "price": 3395,
+      "price": 3420,
       "market_cap": 41.0
     },
     {
       "symbol": "469830",
-      "price": 54922,
+      "price": 54925,
       "market_cap": 10577.0
     },
     {
       "symbol": "0105E0",
-      "price": 11645,
-      "market_cap": 5083.0
+      "price": 11660,
+      "market_cap": 5090.0
     },
     {
       "symbol": "444200",
-      "price": 34010,
-      "market_cap": 3707.0
+      "price": 34410,
+      "market_cap": 3751.0
     },
     {
       "symbol": "495550",
-      "price": 25670,
-      "market_cap": 1438.0
+      "price": 25925,
+      "market_cap": 1452.0
     },
     {
       "symbol": "450910",
-      "price": 11300,
-      "market_cap": 373.0
+      "price": 11705,
+      "market_cap": 386.0
     },
     {
       "symbol": "0192T0",
-      "price": 5445,
-      "market_cap": 256.0
+      "price": 5610,
+      "market_cap": 264.0
     },
     {
       "symbol": "0192S0",
-      "price": 8315,
-      "market_cap": 225.0
+      "price": 8390,
+      "market_cap": 227.0
     },
     {
       "symbol": "0040X0",
-      "price": 8665,
-      "market_cap": 1581.0
+      "price": 8695,
+      "market_cap": 1587.0
     },
     {
       "symbol": "0040Y0",
@@ -4416,13 +4416,13 @@
     },
     {
       "symbol": "0105D0",
-      "price": 8730,
-      "market_cap": 157.0
+      "price": 8810,
+      "market_cap": 159.0
     },
     {
       "symbol": "0092B0",
-      "price": 10495,
-      "market_cap": 829.0
+      "price": 10665,
+      "market_cap": 843.0
     },
     {
       "symbol": "429980",
@@ -4431,172 +4431,172 @@
     },
     {
       "symbol": "0008T0",
-      "price": 15080,
-      "market_cap": 905.0
+      "price": 15230,
+      "market_cap": 914.0
     },
     {
       "symbol": "0139F0",
-      "price": 100635,
-      "market_cap": 10977.0
+      "price": 100640,
+      "market_cap": 10978.0
     },
     {
       "symbol": "102110",
-      "price": 81735,
-      "market_cap": 85331.0
+      "price": 82985,
+      "market_cap": 86636.0
     },
     {
       "symbol": "139260",
-      "price": 99950,
-      "market_cap": 17371.0
+      "price": 102105,
+      "market_cap": 17746.0
     },
     {
       "symbol": "139220",
-      "price": 7030,
-      "market_cap": 1164.0
+      "price": 7130,
+      "market_cap": 1181.0
     },
     {
       "symbol": "139290",
-      "price": 21715,
-      "market_cap": 56.0
+      "price": 21865,
+      "market_cap": 57.0
     },
     {
       "symbol": "139270",
-      "price": 15360,
-      "market_cap": 255.0
+      "price": 15320,
+      "market_cap": 254.0
     },
     {
       "symbol": "227550",
-      "price": 10150,
-      "market_cap": 28.0
+      "price": 10280,
+      "market_cap": 29.0
     },
     {
       "symbol": "227560",
-      "price": 11680,
+      "price": 11710,
       "market_cap": 28.0
     },
     {
       "symbol": "139250",
-      "price": 15035,
-      "market_cap": 186.0
+      "price": 15130,
+      "market_cap": 188.0
     },
     {
       "symbol": "139230",
-      "price": 8520,
-      "market_cap": 1619.0
+      "price": 8665,
+      "market_cap": 1646.0
     },
     {
       "symbol": "139240",
-      "price": 9565,
+      "price": 9605,
       "market_cap": 67.0
     },
     {
       "symbol": "227540",
-      "price": 19620,
-      "market_cap": 294.0
+      "price": 19895,
+      "market_cap": 298.0
     },
     {
       "symbol": "243880",
-      "price": 148500,
-      "market_cap": 1968.0
+      "price": 155000,
+      "market_cap": 2054.0
     },
     {
       "symbol": "310960",
-      "price": 48090,
-      "market_cap": 2645.0
+      "price": 48660,
+      "market_cap": 2676.0
     },
     {
       "symbol": "252000",
-      "price": 17245,
+      "price": 17290,
       "market_cap": 69.0
     },
     {
       "symbol": "267770",
-      "price": 43115,
-      "market_cap": 1035.0
+      "price": 44430,
+      "market_cap": 1066.0
     },
     {
       "symbol": "252710",
-      "price": 117,
-      "market_cap": 401.0
+      "price": 112,
+      "market_cap": 384.0
     },
     {
       "symbol": "243890",
-      "price": 5450,
+      "price": 5545,
       "market_cap": 33.0
     },
     {
       "symbol": "315270",
-      "price": 16820,
+      "price": 16755,
       "market_cap": 34.0
     },
     {
       "symbol": "289480",
-      "price": 10825,
-      "market_cap": 271.0
+      "price": 10930,
+      "market_cap": 273.0
     },
     {
       "symbol": "166400",
-      "price": 19780,
-      "market_cap": 99.0
+      "price": 19920,
+      "market_cap": 100.0
     },
     {
       "symbol": "0262B0",
-      "price": 9170,
-      "market_cap": 5236.0
+      "price": 9305,
+      "market_cap": 5313.0
     },
     {
       "symbol": "0104N0",
-      "price": 15625,
-      "market_cap": 1641.0
+      "price": 15800,
+      "market_cap": 1659.0
     },
     {
       "symbol": "480260",
-      "price": 52410,
+      "price": 52405,
       "market_cap": 3722.0
     },
     {
       "symbol": "0094K0",
-      "price": 98220,
-      "market_cap": 3003.0
+      "price": 98210,
+      "market_cap": 3002.0
     },
     {
       "symbol": "364980",
-      "price": 8915,
-      "market_cap": 6454.0
+      "price": 9045,
+      "market_cap": 6549.0
     },
     {
       "symbol": "412570",
-      "price": 828,
-      "market_cap": 1480.0
+      "price": 860,
+      "market_cap": 1537.0
     },
     {
       "symbol": "462010",
-      "price": 4345,
-      "market_cap": 4860.0
+      "price": 4445,
+      "market_cap": 4972.0
     },
     {
       "symbol": "305540",
-      "price": 16075,
-      "market_cap": 8094.0
+      "price": 16395,
+      "market_cap": 8255.0
     },
     {
       "symbol": "471760",
-      "price": 9715,
-      "market_cap": 1943.0
+      "price": 9940,
+      "market_cap": 1988.0
     },
     {
       "symbol": "365040",
-      "price": 27830,
-      "market_cap": 584.0
+      "price": 28035,
+      "market_cap": 589.0
     },
     {
       "symbol": "364960",
-      "price": 5620,
-      "market_cap": 643.0
+      "price": 5680,
+      "market_cap": 650.0
     },
     {
       "symbol": "412560",
-      "price": 1246,
+      "price": 1270,
       "market_cap": 9.0
     },
     {
@@ -4606,253 +4606,253 @@
     },
     {
       "symbol": "357870",
-      "price": 58290,
-      "market_cap": 37629.0
+      "price": 58295,
+      "market_cap": 37632.0
     },
     {
       "symbol": "499660",
-      "price": 1001175,
+      "price": 1001170,
       "market_cap": 4424.0
     },
     {
       "symbol": "400970",
-      "price": 6540,
-      "market_cap": 324.0
+      "price": 6580,
+      "market_cap": 326.0
     },
     {
       "symbol": "377990",
-      "price": 17590,
-      "market_cap": 853.0
+      "price": 17990,
+      "market_cap": 873.0
     },
     {
       "symbol": "417630",
-      "price": 15410,
-      "market_cap": 154.0
+      "price": 15565,
+      "market_cap": 156.0
     },
     {
       "symbol": "449170",
-      "price": 110695,
-      "market_cap": 22702.0
+      "price": 110700,
+      "market_cap": 22703.0
     },
     {
       "symbol": "292160",
-      "price": 36580,
-      "market_cap": 183.0
+      "price": 37100,
+      "market_cap": 186.0
     },
     {
       "symbol": "0072R0",
-      "price": 10725,
-      "market_cap": 10071.0
+      "price": 10745,
+      "market_cap": 10090.0
     },
     {
       "symbol": "404540",
-      "price": 19195,
+      "price": 19415,
       "market_cap": 58.0
     },
     {
       "symbol": "228820",
-      "price": 14195,
-      "market_cap": 142.0
+      "price": 14250,
+      "market_cap": 143.0
     },
     {
       "symbol": "300610",
-      "price": 5100,
-      "market_cap": 110.0
+      "price": 5165,
+      "market_cap": 111.0
     },
     {
       "symbol": "463250",
-      "price": 23400,
-      "market_cap": 3475.0
+      "price": 23710,
+      "market_cap": 3521.0
     },
     {
       "symbol": "138530",
-      "price": 10890,
-      "market_cap": 651.0
+      "price": 10965,
+      "market_cap": 656.0
     },
     {
       "symbol": "445910",
-      "price": 21200,
-      "market_cap": 180.0
+      "price": 21500,
+      "market_cap": 183.0
     },
     {
       "symbol": "289260",
-      "price": 22945,
-      "market_cap": 131.0
+      "price": 23155,
+      "market_cap": 132.0
     },
     {
       "symbol": "289250",
-      "price": 26575,
-      "market_cap": 144.0
+      "price": 27005,
+      "market_cap": 146.0
     },
     {
       "symbol": "310970",
-      "price": 36540,
-      "market_cap": 27953.0
+      "price": 36725,
+      "market_cap": 28095.0
     },
     {
       "symbol": "269370",
-      "price": 16620,
+      "price": 16560,
       "market_cap": 116.0
     },
     {
       "symbol": "248270",
-      "price": 27550,
+      "price": 27575,
       "market_cap": 320.0
     },
     {
       "symbol": "0195S0",
-      "price": 3810,
-      "market_cap": 6143.0
+      "price": 4035,
+      "market_cap": 6505.0
     },
     {
       "symbol": "0025N0",
-      "price": 11020,
-      "market_cap": 7317.0
+      "price": 11055,
+      "market_cap": 7341.0
     },
     {
       "symbol": "453950",
-      "price": 24770,
-      "market_cap": 495.0
+      "price": 24980,
+      "market_cap": 500.0
     },
     {
       "symbol": "364990",
-      "price": 4210,
-      "market_cap": 187.0
+      "price": 4225,
+      "market_cap": 188.0
     },
     {
       "symbol": "139280",
-      "price": 12115,
-      "market_cap": 378.0
+      "price": 12160,
+      "market_cap": 379.0
     },
     {
       "symbol": "237440",
-      "price": 10085,
+      "price": 10075,
       "market_cap": 101.0
     },
     {
       "symbol": "319640",
-      "price": 22040,
+      "price": 22025,
       "market_cap": 749.0
     },
     {
       "symbol": "0190Y0",
-      "price": 6355,
-      "market_cap": 524.0
+      "price": 6375,
+      "market_cap": 526.0
     },
     {
       "symbol": "160580",
-      "price": 13155,
-      "market_cap": 1194.0
+      "price": 13150,
+      "market_cap": 1193.0
     },
     {
       "symbol": "451530",
-      "price": 40915,
-      "market_cap": 1180.0
+      "price": 40810,
+      "market_cap": 1177.0
     },
     {
       "symbol": "114820",
-      "price": 103990,
+      "price": 103940,
       "market_cap": 1158.0
     },
     {
       "symbol": "275980",
-      "price": 22140,
-      "market_cap": 536.0
+      "price": 22085,
+      "market_cap": 534.0
     },
     {
       "symbol": "464310",
-      "price": 11040,
-      "market_cap": 856.0
+      "price": 11190,
+      "market_cap": 867.0
     },
     {
       "symbol": "418670",
-      "price": 22150,
-      "market_cap": 1134.0
+      "price": 22425,
+      "market_cap": 1148.0
     },
     {
       "symbol": "466950",
-      "price": 22235,
-      "market_cap": 4151.0
+      "price": 22415,
+      "market_cap": 4185.0
     },
     {
       "symbol": "491010",
-      "price": 17350,
-      "market_cap": 4086.0
+      "price": 17525,
+      "market_cap": 4127.0
     },
     {
       "symbol": "412770",
-      "price": 9630,
-      "market_cap": 541.0
+      "price": 9680,
+      "market_cap": 544.0
     },
     {
       "symbol": "0271B0",
-      "price": 11350,
-      "market_cap": 568.0
+      "price": 11405,
+      "market_cap": 570.0
     },
     {
       "symbol": "0255E0",
-      "price": 6900,
-      "market_cap": 735.0
+      "price": 7005,
+      "market_cap": 746.0
     },
     {
       "symbol": "394670",
-      "price": 7940,
-      "market_cap": 1153.0
+      "price": 7975,
+      "market_cap": 1158.0
     },
     {
       "symbol": "440340",
-      "price": 11080,
-      "market_cap": 249.0
+      "price": 11035,
+      "market_cap": 248.0
     },
     {
       "symbol": "476690",
-      "price": 10730,
-      "market_cap": 306.0
+      "price": 10785,
+      "market_cap": 307.0
     },
     {
       "symbol": "480310",
-      "price": 15925,
-      "market_cap": 398.0
+      "price": 16000,
+      "market_cap": 400.0
     },
     {
       "symbol": "387270",
-      "price": 19235,
-      "market_cap": 214.0
+      "price": 19335,
+      "market_cap": 215.0
     },
     {
       "symbol": "276000",
-      "price": 19305,
+      "price": 19375,
       "market_cap": 174.0
     },
     {
       "symbol": "394660",
-      "price": 11445,
-      "market_cap": 746.0
+      "price": 11515,
+      "market_cap": 751.0
     },
     {
       "symbol": "371450",
-      "price": 12250,
-      "market_cap": 176.0
+      "price": 12305,
+      "market_cap": 177.0
     },
     {
       "symbol": "464930",
-      "price": 18075,
-      "market_cap": 895.0
+      "price": 18190,
+      "market_cap": 900.0
     },
     {
       "symbol": "139320",
-      "price": 15210,
+      "price": 15235,
       "market_cap": 335.0
     },
     {
       "symbol": "0168K0",
-      "price": 5330,
-      "market_cap": 1079.0
+      "price": 5580,
+      "market_cap": 1130.0
     },
     {
       "symbol": "137610",
-      "price": 5155,
-      "market_cap": 113.0
+      "price": 5185,
+      "market_cap": 114.0
     },
     {
       "symbol": "182490",
@@ -4861,48 +4861,48 @@
     },
     {
       "symbol": "272580",
-      "price": 56360,
-      "market_cap": 7382.0
+      "price": 56365,
+      "market_cap": 7383.0
     },
     {
       "symbol": "157450",
-      "price": 110752,
+      "price": 110755,
       "market_cap": 12790.0
     },
     {
       "symbol": "105010",
-      "price": 5235,
+      "price": 5245,
       "market_cap": 73.0
     },
     {
       "symbol": "123320",
-      "price": 56940,
-      "market_cap": 1708.0
+      "price": 58760,
+      "market_cap": 1763.0
     },
     {
       "symbol": "174350",
-      "price": 20265,
+      "price": 20200,
       "market_cap": 73.0
     },
     {
       "symbol": "329200",
-      "price": 3715,
-      "market_cap": 14947.0
+      "price": 3690,
+      "market_cap": 14847.0
     },
     {
       "symbol": "0086C0",
-      "price": 9485,
+      "price": 9480,
       "market_cap": 166.0
     },
     {
       "symbol": "0086B0",
-      "price": 8765,
-      "market_cap": 386.0
+      "price": 8740,
+      "market_cap": 385.0
     },
     {
       "symbol": "341850",
-      "price": 4345,
-      "market_cap": 87.0
+      "price": 4320,
+      "market_cap": 86.0
     },
     {
       "symbol": "0043B0",
@@ -4911,153 +4911,153 @@
     },
     {
       "symbol": "147970",
-      "price": 62925,
-      "market_cap": 201.0
+      "price": 63620,
+      "market_cap": 204.0
     },
     {
       "symbol": "458250",
-      "price": 33910,
-      "market_cap": 3472.0
+      "price": 33795,
+      "market_cap": 3461.0
     },
     {
       "symbol": "476550",
-      "price": 6490,
-      "market_cap": 7259.0
+      "price": 6485,
+      "market_cap": 7253.0
     },
     {
       "symbol": "0273T0",
-      "price": 9855,
-      "market_cap": 2020.0
+      "price": 9905,
+      "market_cap": 2031.0
     },
     {
       "symbol": "0142D0",
-      "price": 5250,
-      "market_cap": 549.0
+      "price": 5355,
+      "market_cap": 560.0
     },
     {
       "symbol": "491830",
-      "price": 15050,
-      "market_cap": 278.0
+      "price": 15090,
+      "market_cap": 279.0
     },
     {
       "symbol": "490090",
-      "price": 13110,
-      "market_cap": 1750.0
+      "price": 13205,
+      "market_cap": 1763.0
     },
     {
       "symbol": "493810",
-      "price": 9040,
-      "market_cap": 1930.0
+      "price": 9100,
+      "market_cap": 1943.0
     },
     {
       "symbol": "0102A0",
-      "price": 7490,
-      "market_cap": 595.0
+      "price": 7560,
+      "market_cap": 601.0
     },
     {
       "symbol": "0123G0",
-      "price": 3850,
-      "market_cap": 809.0
+      "price": 3890,
+      "market_cap": 817.0
     },
     {
       "symbol": "182480",
-      "price": 13400,
-      "market_cap": 978.0
+      "price": 13415,
+      "market_cap": 979.0
     },
     {
       "symbol": "360750",
-      "price": 23655,
-      "market_cap": 202179.0
+      "price": 23740,
+      "market_cap": 202906.0
     },
     {
       "symbol": "448290",
-      "price": 16660,
-      "market_cap": 5523.0
+      "price": 16705,
+      "market_cap": 5538.0
     },
     {
       "symbol": "488500",
-      "price": 12050,
-      "market_cap": 1115.0
+      "price": 12100,
+      "market_cap": 1119.0
     },
     {
       "symbol": "225040",
-      "price": 58330,
-      "market_cap": 525.0
+      "price": 58645,
+      "market_cap": 528.0
     },
     {
       "symbol": "0238P0",
-      "price": 9525,
+      "price": 9520,
       "market_cap": 557.0
     },
     {
       "symbol": "429000",
-      "price": 13500,
-      "market_cap": 2059.0
+      "price": 13510,
+      "market_cap": 2060.0
     },
     {
       "symbol": "143850",
-      "price": 72110,
-      "market_cap": 847.0
+      "price": 72350,
+      "market_cap": 850.0
     },
     {
       "symbol": "225030",
-      "price": 2395,
+      "price": 2385,
       "market_cap": 42.0
     },
     {
       "symbol": "482730",
-      "price": 10310,
-      "market_cap": 6537.0
+      "price": 10345,
+      "market_cap": 6559.0
     },
     {
       "symbol": "133690",
-      "price": 154980,
-      "market_cap": 109695.0
+      "price": 155795,
+      "market_cap": 110272.0
     },
     {
       "symbol": "448300",
-      "price": 20505,
-      "market_cap": 4173.0
+      "price": 20600,
+      "market_cap": 4192.0
     },
     {
       "symbol": "418660",
-      "price": 28595,
-      "market_cap": 6491.0
+      "price": 28935,
+      "market_cap": 6568.0
     },
     {
       "symbol": "435420",
-      "price": 13205,
-      "market_cap": 5104.0
+      "price": 13220,
+      "market_cap": 5110.0
     },
     {
       "symbol": "441680",
-      "price": 9250,
-      "market_cap": 2437.0
+      "price": 9275,
+      "market_cap": 2444.0
     },
     {
       "symbol": "486290",
-      "price": 8675,
-      "market_cap": 24385.0
+      "price": 8725,
+      "market_cap": 24526.0
     },
     {
       "symbol": "429010",
-      "price": 17845,
+      "price": 17770,
       "market_cap": 89.0
     },
     {
       "symbol": "203780",
-      "price": 36750,
+      "price": 36760,
       "market_cap": 1110.0
     },
     {
       "symbol": "245340",
-      "price": 32300,
-      "market_cap": 1337.0
+      "price": 32395,
+      "market_cap": 1341.0
     },
     {
       "symbol": "456610",
-      "price": 57835,
-      "market_cap": 7210.0
+      "price": 57890,
+      "market_cap": 7217.0
     },
     {
       "symbol": "329750",
@@ -5066,238 +5066,238 @@
     },
     {
       "symbol": "261110",
-      "price": 14650,
+      "price": 14690,
       "market_cap": 73.0
     },
     {
       "symbol": "261120",
-      "price": 5795,
-      "market_cap": 232.0
+      "price": 5815,
+      "market_cap": 233.0
     },
     {
       "symbol": "494840",
-      "price": 12205,
+      "price": 12225,
       "market_cap": 397.0
     },
     {
       "symbol": "458730",
-      "price": 14755,
-      "market_cap": 46161.0
+      "price": 14765,
+      "market_cap": 46192.0
     },
     {
       "symbol": "0008S0",
-      "price": 9580,
-      "market_cap": 3118.0
+      "price": 9575,
+      "market_cap": 3117.0
     },
     {
       "symbol": "458750",
-      "price": 12740,
-      "market_cap": 694.0
+      "price": 12710,
+      "market_cap": 693.0
     },
     {
       "symbol": "458760",
-      "price": 10645,
-      "market_cap": 6696.0
+      "price": 10665,
+      "market_cap": 6708.0
     },
     {
       "symbol": "0015K0",
-      "price": 6930,
+      "price": 6955,
       "market_cap": 50.0
     },
     {
       "symbol": "0183J0",
-      "price": 5520,
-      "market_cap": 8341.0
+      "price": 5580,
+      "market_cap": 8431.0
     },
     {
       "symbol": "305080",
-      "price": 11470,
-      "market_cap": 2523.0
+      "price": 11475,
+      "market_cap": 2525.0
     },
     {
       "symbol": "0046A0",
-      "price": 9120,
-      "market_cap": 4591.0
+      "price": 9130,
+      "market_cap": 4596.0
     },
     {
       "symbol": "465670",
-      "price": 16215,
-      "market_cap": 211.0
+      "price": 16315,
+      "market_cap": 212.0
     },
     {
       "symbol": "0223R0",
-      "price": 7025,
-      "market_cap": 209.0
+      "price": 7090,
+      "market_cap": 211.0
     },
     {
       "symbol": "381170",
-      "price": 25980,
-      "market_cap": 32319.0
+      "price": 26135,
+      "market_cap": 32512.0
     },
     {
       "symbol": "472160",
-      "price": 16535,
-      "market_cap": 1529.0
+      "price": 16605,
+      "market_cap": 1536.0
     },
     {
       "symbol": "472170",
-      "price": 12910,
-      "market_cap": 3182.0
+      "price": 12940,
+      "market_cap": 3190.0
     },
     {
       "symbol": "474220",
-      "price": 12405,
-      "market_cap": 3480.0
+      "price": 12460,
+      "market_cap": 3495.0
     },
     {
       "symbol": "458260",
-      "price": 44940,
+      "price": 44950,
       "market_cap": 2008.0
     },
     {
       "symbol": "497570",
-      "price": 15395,
-      "market_cap": 6781.0
+      "price": 15620,
+      "market_cap": 6881.0
     },
     {
       "symbol": "381180",
-      "price": 31125,
-      "market_cap": 43528.0
+      "price": 31540,
+      "market_cap": 44109.0
     },
     {
       "symbol": "423920",
-      "price": 38530,
-      "market_cap": 2917.0
+      "price": 39255,
+      "market_cap": 2972.0
     },
     {
       "symbol": "228810",
-      "price": 3335,
-      "market_cap": 800.0
+      "price": 3375,
+      "market_cap": 810.0
     },
     {
       "symbol": "364970",
-      "price": 6480,
-      "market_cap": 2472.0
+      "price": 6650,
+      "market_cap": 2537.0
     },
     {
       "symbol": "091230",
-      "price": 94710,
-      "market_cap": 9225.0
+      "price": 96950,
+      "market_cap": 9443.0
     },
     {
       "symbol": "396500",
-      "price": 26070,
-      "market_cap": 66922.0
+      "price": 26600,
+      "market_cap": 68282.0
     },
     {
       "symbol": "488080",
-      "price": 14990,
-      "market_cap": 4205.0
+      "price": 15680,
+      "market_cap": 4398.0
     },
     {
       "symbol": "0177R0",
-      "price": 7605,
-      "market_cap": 5924.0
+      "price": 7800,
+      "market_cap": 6076.0
     },
     {
       "symbol": "211560",
-      "price": 32125,
-      "market_cap": 636.0
+      "price": 32245,
+      "market_cap": 638.0
     },
     {
       "symbol": "472150",
-      "price": 14400,
-      "market_cap": 23841.0
+      "price": 14595,
+      "market_cap": 24163.0
     },
     {
       "symbol": "138520",
-      "price": 31580,
-      "market_cap": 1175.0
+      "price": 32000,
+      "market_cap": 1190.0
     },
     {
       "symbol": "0233J0",
-      "price": 8800,
-      "market_cap": 1760.0
+      "price": 8870,
+      "market_cap": 1774.0
     },
     {
       "symbol": "0195R0",
-      "price": 4865,
-      "market_cap": 3686.0
+      "price": 5000,
+      "market_cap": 3789.0
     },
     {
       "symbol": "157490",
-      "price": 7820,
-      "market_cap": 688.0
+      "price": 7895,
+      "market_cap": 695.0
     },
     {
       "symbol": "0000D0",
-      "price": 7175,
-      "market_cap": 459.0
+      "price": 7190,
+      "market_cap": 460.0
     },
     {
       "symbol": "228800",
-      "price": 2535,
-      "market_cap": 644.0
+      "price": 2560,
+      "market_cap": 650.0
     },
     {
       "symbol": "227570",
-      "price": 19895,
+      "price": 19875,
       "market_cap": 54.0
     },
     {
       "symbol": "438330",
-      "price": 112930,
-      "market_cap": 4584.0
+      "price": 112885,
+      "market_cap": 4582.0
     },
     {
       "symbol": "261140",
-      "price": 19355,
-      "market_cap": 225.0
+      "price": 19550,
+      "market_cap": 227.0
     },
     {
       "symbol": "130680",
-      "price": 7085,
-      "market_cap": 120.0
+      "price": 7120,
+      "market_cap": 121.0
     },
     {
       "symbol": "217770",
-      "price": 1174,
-      "market_cap": 299.0
+      "price": 1170,
+      "market_cap": 298.0
     },
     {
       "symbol": "195930",
-      "price": 22925,
-      "market_cap": 367.0
+      "price": 22855,
+      "market_cap": 366.0
     },
     {
       "symbol": "225050",
-      "price": 15075,
+      "price": 15145,
       "market_cap": 68.0
     },
     {
       "symbol": "245350",
-      "price": 17625,
-      "market_cap": 247.0
+      "price": 17680,
+      "market_cap": 248.0
     },
     {
       "symbol": "0189B0",
-      "price": 5520,
-      "market_cap": 306.0
+      "price": 5545,
+      "market_cap": 308.0
     },
     {
       "symbol": "091220",
-      "price": 15780,
+      "price": 15710,
       "market_cap": 167.0
     },
     {
       "symbol": "466940",
-      "price": 24060,
-      "market_cap": 8938.0
+      "price": 23915,
+      "market_cap": 8884.0
     },
     {
       "symbol": "307510",
-      "price": 10875,
-      "market_cap": 54.0
+      "price": 11150,
+      "market_cap": 56.0
     },
     {
       "symbol": "225060",
@@ -5306,83 +5306,83 @@
     },
     {
       "symbol": "453870",
-      "price": 11995,
-      "market_cap": 2975.0
+      "price": 12170,
+      "market_cap": 3018.0
     },
     {
       "symbol": "236350",
-      "price": 29700,
-      "market_cap": 160.0
+      "price": 30465,
+      "market_cap": 165.0
     },
     {
       "symbol": "479730",
-      "price": 9970,
-      "market_cap": 568.0
+      "price": 10170,
+      "market_cap": 580.0
     },
     {
       "symbol": "123310",
-      "price": 1401,
-      "market_cap": 514.0
+      "price": 1378,
+      "market_cap": 506.0
     },
     {
       "symbol": "365000",
-      "price": 3250,
-      "market_cap": 322.0
+      "price": 3335,
+      "market_cap": 330.0
     },
     {
       "symbol": "195920",
-      "price": 33505,
+      "price": 33660,
       "market_cap": 168.0
     },
     {
       "symbol": "241180",
-      "price": 29640,
-      "market_cap": 2804.0
+      "price": 29815,
+      "market_cap": 2820.0
     },
     {
       "symbol": "465660",
-      "price": 17605,
-      "market_cap": 370.0
+      "price": 17995,
+      "market_cap": 378.0
     },
     {
       "symbol": "292560",
-      "price": 7580,
-      "market_cap": 470.0
+      "price": 7595,
+      "market_cap": 471.0
     },
     {
       "symbol": "494670",
-      "price": 14590,
-      "market_cap": 3523.0
+      "price": 14895,
+      "market_cap": 3597.0
     },
     {
       "symbol": "451540",
-      "price": 53150,
-      "market_cap": 10311.0
+      "price": 53110,
+      "market_cap": 10303.0
     },
     {
       "symbol": "150460",
-      "price": 7015,
-      "market_cap": 503.0
+      "price": 7030,
+      "market_cap": 504.0
     },
     {
       "symbol": "0192Z0",
-      "price": 100335,
+      "price": 100390,
       "market_cap": 1459.0
     },
     {
       "symbol": "302190",
-      "price": 50150,
-      "market_cap": 1956.0
+      "price": 50100,
+      "market_cap": 1954.0
     },
     {
       "symbol": "157500",
-      "price": 10345,
-      "market_cap": 1411.0
+      "price": 10480,
+      "market_cap": 1429.0
     },
     {
       "symbol": "307520",
-      "price": 19980,
-      "market_cap": 2268.0
+      "price": 20200,
+      "market_cap": 2293.0
     },
     {
       "symbol": "0067Y0",
@@ -5391,387 +5391,387 @@
     },
     {
       "symbol": "192090",
-      "price": 10485,
-      "market_cap": 1153.0
+      "price": 10520,
+      "market_cap": 1157.0
     },
     {
       "symbol": "204480",
-      "price": 16360,
-      "market_cap": 376.0
+      "price": 16695,
+      "market_cap": 384.0
     },
     {
       "symbol": "217780",
-      "price": 6505,
-      "market_cap": 98.0
+      "price": 6450,
+      "market_cap": 97.0
     },
     {
       "symbol": "245360",
-      "price": 10485,
-      "market_cap": 225.0
+      "price": 10540,
+      "market_cap": 227.0
     },
     {
       "symbol": "414780",
-      "price": 10815,
-      "market_cap": 1936.0
+      "price": 10940,
+      "market_cap": 1958.0
     },
     {
       "symbol": "0067V0",
-      "price": 7665,
+      "price": 7680,
       "market_cap": 169.0
     },
     {
       "symbol": "371470",
-      "price": 7940,
-      "market_cap": 419.0
+      "price": 7960,
+      "market_cap": 420.0
     },
     {
       "symbol": "396520",
-      "price": 10165,
-      "market_cap": 4143.0
+      "price": 10335,
+      "market_cap": 4213.0
     },
     {
       "symbol": "371460",
-      "price": 7550,
-      "market_cap": 5264.0
+      "price": 7555,
+      "market_cap": 5267.0
     },
     {
       "symbol": "456680",
-      "price": 3175,
-      "market_cap": 130.0
+      "price": 3165,
+      "market_cap": 129.0
     },
     {
       "symbol": "0133E0",
-      "price": 6830,
-      "market_cap": 72.0
+      "price": 6805,
+      "market_cap": 71.0
     },
     {
       "symbol": "396510",
-      "price": 5770,
+      "price": 5785,
       "market_cap": 102.0
     },
     {
       "symbol": "0047A0",
-      "price": 8670,
-      "market_cap": 1318.0
+      "price": 8725,
+      "market_cap": 1326.0
     },
     {
       "symbol": "117690",
-      "price": 16670,
-      "market_cap": 83.0
+      "price": 16715,
+      "market_cap": 84.0
     },
     {
       "symbol": "371160",
-      "price": 5080,
-      "market_cap": 3772.0
+      "price": 5105,
+      "market_cap": 3790.0
     },
     {
       "symbol": "438320",
-      "price": 2960,
-      "market_cap": 132.0
+      "price": 2975,
+      "market_cap": 133.0
     },
     {
       "symbol": "0053L0",
-      "price": 7990,
-      "market_cap": 2137.0
+      "price": 8085,
+      "market_cap": 2163.0
     },
     {
       "symbol": "0117V0",
-      "price": 14425,
-      "market_cap": 7609.0
+      "price": 14680,
+      "market_cap": 7744.0
     },
     {
       "symbol": "292150",
-      "price": 27770,
-      "market_cap": 13135.0
+      "price": 28130,
+      "market_cap": 13305.0
     },
     {
       "symbol": "0052D0",
-      "price": 14460,
-      "market_cap": 3174.0
+      "price": 14450,
+      "market_cap": 3172.0
     },
     {
       "symbol": "0104P0",
-      "price": 10060,
+      "price": 10075,
       "market_cap": 161.0
     },
     {
       "symbol": "496080",
-      "price": 25080,
-      "market_cap": 3687.0
+      "price": 25295,
+      "market_cap": 3718.0
     },
     {
       "symbol": "0091P0",
-      "price": 11195,
-      "market_cap": 4987.0
+      "price": 11355,
+      "market_cap": 5059.0
     },
     {
       "symbol": "471780",
-      "price": 25890,
-      "market_cap": 1991.0
+      "price": 26400,
+      "market_cap": 2030.0
     },
     {
       "symbol": "0148J0",
-      "price": 9095,
-      "market_cap": 7167.0
+      "price": 9415,
+      "market_cap": 7419.0
     },
     {
       "symbol": "232080",
-      "price": 11740,
-      "market_cap": 12254.0
+      "price": 12160,
+      "market_cap": 12693.0
     },
     {
       "symbol": "233160",
-      "price": 4665,
-      "market_cap": 1432.0
+      "price": 5000,
+      "market_cap": 1535.0
     },
     {
       "symbol": "261060",
-      "price": 19430,
-      "market_cap": 198.0
+      "price": 19750,
+      "market_cap": 201.0
     },
     {
       "symbol": "261070",
-      "price": 8980,
-      "market_cap": 426.0
+      "price": 9390,
+      "market_cap": 445.0
     },
     {
       "symbol": "250780",
-      "price": 2725,
-      "market_cap": 57.0
+      "price": 2630,
+      "market_cap": 55.0
     },
     {
       "symbol": "461580",
-      "price": 12315,
-      "market_cap": 86.0
+      "price": 12740,
+      "market_cap": 89.0
     },
     {
       "symbol": "0204S0",
-      "price": 6030,
-      "market_cap": 261.0
+      "price": 6200,
+      "market_cap": 268.0
     },
     {
       "symbol": "277630",
-      "price": 54990,
-      "market_cap": 4344.0
+      "price": 55725,
+      "market_cap": 4402.0
     },
     {
       "symbol": "210780",
-      "price": 21700,
-      "market_cap": 651.0
+      "price": 21750,
+      "market_cap": 653.0
     },
     {
       "symbol": "277640",
-      "price": 28405,
-      "market_cap": 497.0
+      "price": 28650,
+      "market_cap": 501.0
     },
     {
       "symbol": "277650",
-      "price": 19185,
+      "price": 19265,
       "market_cap": 67.0
     },
     {
       "symbol": "376410",
-      "price": 18740,
-      "market_cap": 150.0
+      "price": 18900,
+      "market_cap": 151.0
     },
     {
       "symbol": "447770",
-      "price": 14080,
-      "market_cap": 4323.0
+      "price": 14090,
+      "market_cap": 4326.0
     },
     {
       "symbol": "0060H0",
-      "price": 11275,
-      "market_cap": 3777.0
+      "price": 11310,
+      "market_cap": 3789.0
     },
     {
       "symbol": "387280",
-      "price": 9635,
-      "market_cap": 119.0
+      "price": 9785,
+      "market_cap": 121.0
     },
     {
       "symbol": "449690",
-      "price": 35115,
-      "market_cap": 263.0
+      "price": 36615,
+      "market_cap": 275.0
     },
     {
       "symbol": "449680",
-      "price": 7860,
-      "market_cap": 67.0
+      "price": 8025,
+      "market_cap": 68.0
     },
     {
       "symbol": "143860",
-      "price": 33620,
-      "market_cap": 1372.0
+      "price": 34580,
+      "market_cap": 1411.0
     },
     {
       "symbol": "0241R0",
-      "price": 8195,
-      "market_cap": 156.0
+      "price": 8340,
+      "market_cap": 158.0
     },
     {
       "symbol": "138540",
-      "price": 39890,
-      "market_cap": 4914.0
+      "price": 40220,
+      "market_cap": 4955.0
     },
     {
       "symbol": "228790",
-      "price": 3775,
-      "market_cap": 2101.0
+      "price": 3820,
+      "market_cap": 2126.0
     },
     {
       "symbol": "441800",
-      "price": 23260,
-      "market_cap": 6555.0
+      "price": 23480,
+      "market_cap": 6617.0
     },
     {
       "symbol": "463050",
-      "price": 10515,
-      "market_cap": 2135.0
+      "price": 10950,
+      "market_cap": 2223.0
     },
     {
       "symbol": "404120",
-      "price": 19510,
-      "market_cap": 156.0
+      "price": 20045,
+      "market_cap": 160.0
     },
     {
       "symbol": "385710",
-      "price": 9175,
-      "market_cap": 92.0
+      "price": 9425,
+      "market_cap": 94.0
     },
     {
       "symbol": "410870",
-      "price": 8490,
-      "market_cap": 119.0
+      "price": 8575,
+      "market_cap": 120.0
     },
     {
       "symbol": "456600",
-      "price": 42125,
-      "market_cap": 14188.0
+      "price": 42660,
+      "market_cap": 14368.0
     },
     {
       "symbol": "485810",
-      "price": 12360,
+      "price": 12435,
       "market_cap": 155.0
     },
     {
       "symbol": "494180",
-      "price": 11965,
+      "price": 12015,
       "market_cap": 84.0
     },
     {
       "symbol": "478150",
-      "price": 16680,
-      "market_cap": 1868.0
+      "price": 16760,
+      "market_cap": 1877.0
     },
     {
       "symbol": "0113D0",
-      "price": 10655,
-      "market_cap": 527.0
+      "price": 10695,
+      "market_cap": 529.0
     },
     {
       "symbol": "0185L0",
-      "price": 6095,
-      "market_cap": 411.0
+      "price": 6135,
+      "market_cap": 414.0
     },
     {
       "symbol": "426020",
-      "price": 27395,
-      "market_cap": 3545.0
+      "price": 27555,
+      "market_cap": 3566.0
     },
     {
       "symbol": "426030",
-      "price": 34490,
-      "market_cap": 19487.0
+      "price": 34830,
+      "market_cap": 19679.0
     },
     {
       "symbol": "0019K0",
-      "price": 11705,
-      "market_cap": 5185.0
+      "price": 11775,
+      "market_cap": 5216.0
     },
     {
       "symbol": "0043Y0",
-      "price": 12575,
-      "market_cap": 1792.0
+      "price": 12675,
+      "market_cap": 1806.0
     },
     {
       "symbol": "495060",
-      "price": 21285,
-      "market_cap": 1298.0
+      "price": 21475,
+      "market_cap": 1310.0
     },
     {
       "symbol": "0162Y0",
-      "price": 5465,
-      "market_cap": 1896.0
+      "price": 5640,
+      "market_cap": 1957.0
     },
     {
       "symbol": "385720",
-      "price": 18815,
-      "market_cap": 2390.0
+      "price": 19145,
+      "market_cap": 2431.0
     },
     {
       "symbol": "108590",
-      "price": 82350,
-      "market_cap": 165.0
+      "price": 82940,
+      "market_cap": 166.0
     },
     {
       "symbol": "145850",
-      "price": 97045,
-      "market_cap": 243.0
+      "price": 99270,
+      "market_cap": 248.0
     },
     {
       "symbol": "472720",
-      "price": 21560,
-      "market_cap": 112.0
-    },
-    {
-      "symbol": "496130",
-      "price": 20905,
+      "price": 21645,
       "market_cap": 113.0
     },
     {
+      "symbol": "496130",
+      "price": 21070,
+      "market_cap": 114.0
+    },
+    {
       "symbol": "0184V0",
-      "price": 5205,
-      "market_cap": 44.0
+      "price": 5510,
+      "market_cap": 47.0
     },
     {
       "symbol": "433250",
-      "price": 17825,
+      "price": 18120,
       "market_cap": 45.0
     },
     {
       "symbol": "494220",
-      "price": 34060,
-      "market_cap": 1107.0
+      "price": 34875,
+      "market_cap": 1133.0
     },
     {
       "symbol": "470310",
-      "price": 18670,
-      "market_cap": 37.0
+      "price": 18835,
+      "market_cap": 38.0
     },
     {
       "symbol": "476000",
-      "price": 3935,
+      "price": 4050,
       "market_cap": 22.0
     },
     {
       "symbol": "448100",
-      "price": 84295,
-      "market_cap": 801.0
+      "price": 85175,
+      "market_cap": 809.0
     },
     {
       "symbol": "413930",
-      "price": 21200,
-      "market_cap": 117.0
-    },
-    {
-      "symbol": "0088N0",
-      "price": 9415,
+      "price": 21460,
       "market_cap": 118.0
     },
     {
+      "symbol": "0088N0",
+      "price": 9530,
+      "market_cap": 119.0
+    },
+    {
       "symbol": "458030",
-      "price": 55570,
+      "price": 55560,
       "market_cap": 862.0
     },
     {
@@ -5781,38 +5781,38 @@
     },
     {
       "symbol": "0177A0",
-      "price": 6030,
-      "market_cap": 163.0
+      "price": 6145,
+      "market_cap": 166.0
     },
     {
       "symbol": "444490",
-      "price": 18000,
-      "market_cap": 819.0
+      "price": 18110,
+      "market_cap": 824.0
     },
     {
       "symbol": "489290",
-      "price": 13650,
-      "market_cap": 253.0
+      "price": 13800,
+      "market_cap": 255.0
     },
     {
       "symbol": "440910",
-      "price": 20540,
-      "market_cap": 462.0
+      "price": 20650,
+      "market_cap": 465.0
     },
     {
       "symbol": "474590",
-      "price": 32800,
-      "market_cap": 2427.0
+      "price": 33400,
+      "market_cap": 2472.0
     },
     {
       "symbol": "0203S0",
-      "price": 7400,
+      "price": 7402,
       "market_cap": 222.0
     },
     {
       "symbol": "496020",
-      "price": 52995,
-      "market_cap": 9152.0
+      "price": 52990,
+      "market_cap": 9151.0
     },
     {
       "symbol": "488720",
@@ -5821,33 +5821,33 @@
     },
     {
       "symbol": "0203R0",
-      "price": 50995,
+      "price": 51010,
       "market_cap": 405.0
     },
     {
       "symbol": "0154F0",
-      "price": 11095,
-      "market_cap": 288.0
+      "price": 11100,
+      "market_cap": 289.0
     },
     {
       "symbol": "0226G0",
-      "price": 9040,
-      "market_cap": 45.0
+      "price": 9130,
+      "market_cap": 46.0
     },
     {
       "symbol": "480460",
-      "price": 8220,
-      "market_cap": 70.0
+      "price": 8090,
+      "market_cap": 69.0
     },
     {
       "symbol": "0053M0",
-      "price": 10670,
-      "market_cap": 48.0
+      "price": 10835,
+      "market_cap": 49.0
     },
     {
       "symbol": "0112X0",
-      "price": 30780,
-      "market_cap": 354.0
+      "price": 31500,
+      "market_cap": 362.0
     },
     {
       "symbol": "0191M0",
@@ -5856,93 +5856,93 @@
     },
     {
       "symbol": "0222F0",
-      "price": 9825,
-      "market_cap": 108.0
+      "price": 10080,
+      "market_cap": 111.0
     },
     {
       "symbol": "442260",
-      "price": 28370,
-      "market_cap": 340.0
+      "price": 28965,
+      "market_cap": 348.0
     },
     {
       "symbol": "0236J0",
-      "price": 8330,
-      "market_cap": 67.0
+      "price": 8200,
+      "market_cap": 66.0
     },
     {
       "symbol": "0001P0",
-      "price": 8105,
-      "market_cap": 91.0
+      "price": 8380,
+      "market_cap": 94.0
     },
     {
       "symbol": "0255G0",
-      "price": 7890,
-      "market_cap": 95.0
+      "price": 8015,
+      "market_cap": 96.0
     },
     {
       "symbol": "0229F0",
-      "price": 7865,
-      "market_cap": 55.0
+      "price": 8300,
+      "market_cap": 58.0
     },
     {
       "symbol": "159800",
-      "price": 64825,
-      "market_cap": 156.0
+      "price": 66170,
+      "market_cap": 159.0
     },
     {
       "symbol": "0007N0",
-      "price": 82100,
-      "market_cap": 657.0
+      "price": 83215,
+      "market_cap": 666.0
     },
     {
       "symbol": "462340",
-      "price": 15400,
-      "market_cap": 77.0
+      "price": 15210,
+      "market_cap": 76.0
     },
     {
       "symbol": "433220",
-      "price": 22520,
-      "market_cap": 167.0
+      "price": 22650,
+      "market_cap": 168.0
     },
     {
       "symbol": "451150",
-      "price": 16215,
-      "market_cap": 101.0
+      "price": 16145,
+      "market_cap": 100.0
     },
     {
       "symbol": "477490",
-      "price": 15735,
+      "price": 15765,
       "market_cap": 142.0
     },
     {
       "symbol": "407830",
-      "price": 12065,
-      "market_cap": 290.0
+      "price": 12005,
+      "market_cap": 288.0
     },
     {
       "symbol": "0002C0",
-      "price": 10755,
-      "market_cap": 116.0
+      "price": 10845,
+      "market_cap": 117.0
     },
     {
       "symbol": "474920",
-      "price": 14565,
-      "market_cap": 137.0
+      "price": 14660,
+      "market_cap": 138.0
     },
     {
       "symbol": "442090",
-      "price": 23480,
-      "market_cap": 352.0
+      "price": 23660,
+      "market_cap": 355.0
     },
     {
       "symbol": "407820",
-      "price": 5095,
+      "price": 5110,
       "market_cap": 97.0
     },
     {
       "symbol": "152870",
-      "price": 82570,
-      "market_cap": 1197.0
+      "price": 83345,
+      "market_cap": 1209.0
     },
     {
       "symbol": "491510",
@@ -5951,23 +5951,23 @@
     },
     {
       "symbol": "0242S0",
-      "price": 8175,
-      "market_cap": 143.0
+      "price": 8320,
+      "market_cap": 146.0
     },
     {
       "symbol": "192720",
-      "price": 54425,
+      "price": 54430,
       "market_cap": 278.0
     },
     {
       "symbol": "498180",
-      "price": 94130,
+      "price": 94250,
       "market_cap": 1381.0
     },
     {
       "symbol": "140950",
-      "price": 64315,
-      "market_cap": 334.0
+      "price": 64915,
+      "market_cap": 338.0
     }
   ]
 }
