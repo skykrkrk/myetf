@@ -5,6 +5,7 @@ import re
 import threading
 import time
 import xml.etree.ElementTree as ET
+import html as html_lib 
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta
@@ -89,6 +90,13 @@ def create_seibro_session():
         response.raise_for_status()
     return session
 
+def extract_notice_text(content):
+    text = content.decode("utf-8", errors="replace")
+    text = re.sub(r"(?is)<(style|script|head).*?</\1>", " ", text)
+    text = re.sub(r"(?s)<[^>]+>", " ", text)
+    text = html_lib.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()[:500]
+
 
 def post_seibro_xml(session, xml_payload, referer):
     host = "seibro.or.kr"
@@ -107,13 +115,11 @@ def post_seibro_xml(session, xml_payload, referer):
     response.raise_for_status()
 
     head = response.content[:300].lstrip()
-    if not head.startswith(b"<?xml") and not head.startswith(b"<vector") \
-            and not head.startswith(b"<result"):
+    if not head.startswith((b"<?xml", b"<vector", b"<result")):
         logging.error(
-            "XML이 아닌 응답: status=%s content-type=%s body=%r",
+            "XML이 아닌 응답: status=%s 공지내용=%s",
             response.status_code,
-            response.headers.get("Content-Type"),
-            response.text[:300],
+            extract_notice_text(response.content),
         )
         raise ValueError("SEIBro가 XML이 아닌 응답을 반환했습니다")
 
