@@ -20,6 +20,9 @@ from etf_common import (
     fetch_etf_listing,
 )
 
+import sys
+sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
 
 """
 과표액 = (결산과표기준가 - 분배락일 과표기준가)와 분배금을 비교해서 더 작은 액수. 음수는 0으로 보정.
