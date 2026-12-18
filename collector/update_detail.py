@@ -106,6 +106,17 @@ def post_seibro_xml(session, xml_payload, referer):
     )
     response.raise_for_status()
 
+    head = response.content[:300].lstrip()
+    if not head.startswith(b"<?xml") and not head.startswith(b"<vector") \
+            and not head.startswith(b"<result"):
+        logging.error(
+            "XML이 아닌 응답: status=%s content-type=%s body=%r",
+            response.status_code,
+            response.headers.get("Content-Type"),
+            response.text[:300],
+        )
+        raise ValueError("SEIBro가 XML이 아닌 응답을 반환했습니다")
+
     root = ET.fromstring(response.content)
     rows = []
     for result in root.findall(".//data/result"):
@@ -332,7 +343,7 @@ def fetch_fund_detail(row, start_date, end_date):
             start_date,
             end_date,
         )
-        time.sleep(0.25)
+        time.sleep(2)
         payment_records = fetch_seibro_payment_records(
             session,
             convert_ticker_to_isin(symbol),
