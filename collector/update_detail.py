@@ -38,7 +38,7 @@ OUTPUT = BASE_DIR / "site" / "data" / "etf-detail.json"
 KST = ZoneInfo("Asia/Seoul")
 NOW = datetime.now(KST)
 TODAY = NOW.date()
-MAX_WORKERS = 4
+MAX_WORKERS = 1
 SOURCE_TIMEOUT = 20
 SEIBRO_LOCAL = threading.local()
 
