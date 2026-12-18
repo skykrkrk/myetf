@@ -34,7 +34,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  update-and-deploy:
+  update:
     #runs-on: ubuntu-latest
     runs-on: self-hosted    #### fix for self-hosted
     timeout-minutes: 40
@@ -78,8 +78,14 @@ jobs:
           python collector/update_kfeargreed.py
           python collector/update_fedwatch.py
 
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+
+    steps:
       - name: Commit updated data
-        shell: powershell
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
