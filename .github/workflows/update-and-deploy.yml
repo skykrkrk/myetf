@@ -32,7 +32,7 @@ concurrency:
 jobs:
   update-and-deploy:
     #runs-on: ubuntu-latest
-    runs-on: self-hosted
+    runs-on: self-hosted    #### fix for self-hosted
     timeout-minutes: 40
 
     steps:
@@ -75,6 +75,7 @@ jobs:
           python collector/update_fedwatch.py
 
       - name: Commit updated data
+        shell: bash #### fix for self-hosted
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
