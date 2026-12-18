@@ -75,7 +75,7 @@ jobs:
           python collector/update_fedwatch.py
 
       - name: Commit updated data
-        shell: bash #### fix for self-hosted
+        shell: '"C:\Program Files\Git\bin\bash.exe" --noprofile --norc -eo pipefail {0}' #### fix for self-hosted
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
