@@ -1,6 +1,10 @@
 
 name: Update ETF Data and Deploy
 
+env:
+  PYTHONUTF8: "1"
+  PYTHONIOENCODING: "utf-8"
+
 on:
   schedule:
     # 가격: 한국시간 매일 오전 8시 1분, 오후 11시 1분
