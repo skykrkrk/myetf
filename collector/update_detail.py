@@ -39,7 +39,7 @@ OUTPUT = BASE_DIR / "site" / "data" / "etf-detail.json"
 KST = ZoneInfo("Asia/Seoul")
 NOW = datetime.now(KST)
 TODAY = NOW.date()
-MAX_WORKERS = 10
+MAX_WORKERS = 4
 SOURCE_TIMEOUT = 20
 SEIBRO_LOCAL = threading.local()
 
@@ -349,7 +349,7 @@ def fetch_fund_detail(row, start_date, end_date):
             start_date,
             end_date,
         )
-        time.sleep(0.25)
+        time.sleep(1)
         payment_records = fetch_seibro_payment_records(
             session,
             convert_ticker_to_isin(symbol),
