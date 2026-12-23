@@ -19,7 +19,6 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "site" / "data" / "fedwatch.json"
 YAHOO_CHART_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
@@ -45,6 +44,17 @@ MEETINGS = [
     date(2028, 1, 26),
 ]
 
+NYFED_URL = "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json"
+
+def latest_effr():
+    """Return (EFFR, [target_low, target_high]) from the New York Fed."""
+    response = SESSION.get(NYFED_URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=25)
+    response.raise_for_status()
+    rows = response.json().get("refRates") or []
+    if not rows:
+        raise RuntimeError("New York Fed returned no EFFR data")
+    row = rows[0]
+    return float(row["percentRate"]), [float(row["targetRateFrom"]), float(row["targetRateTo"])]
 
 def fetch_contract_prices(contract, end_day):
     year, month = contract
@@ -144,7 +154,7 @@ def month_add(year, month, offset):
     return value // 12, value % 12 + 1
 
 
-def build_data():
+def build_data_old():
     now = date.today()
     meeting = next((item for item in MEETINGS if item >= now), None)
     if meeting is None:
@@ -184,6 +194,81 @@ def build_data():
     if after_days <= 0:
         raise RuntimeError("Meeting date does not leave post-decision days in its month")
     end_rate = (days * average_rate - meeting.day * start_rate) / after_days
+    moves = (end_rate - start_rate) / 0.25
+    lower_moves = int(moves // 1)
+    fraction = moves - lower_moves
+    probability_by_move = {lower_moves: 1 - fraction, lower_moves + 1: fraction}
+
+    lower_bps = round(current_range[0] * 100)
+    outcomes = []
+    for move, probability in sorted(probability_by_move.items()):
+        if probability < 0.0005:
+            continue
+        outcome_lower = lower_bps + move * 25
+        outcomes.append({
+            "range": f"{outcome_lower / 100:.2f}%–{(outcome_lower + 25) / 100:.2f}%",
+            "probability": round(probability * 100, 1),
+            "move": move,
+            "type": "cut" if move < 0 else "hold" if move == 0 else "hike",
+        })
+    return {
+        "available": True,
+        "source": "Yahoo Finance daily 30-Day Federal Funds futures prices, methodology-based estimate",
+        "trade_date": trade_day.isoformat(),
+        "meeting_date": meeting.isoformat(),
+        "current_range": current_range,
+        "current_range_fetched_at": current_range_fetched_at,
+        "current_range_stale": current_range_stale,
+        "probabilities": outcomes,
+        "generated_at": datetime.now().astimezone().isoformat(timespec="minutes"),
+    }
+
+def build_data():
+    now = date.today()
+    meeting = next((item for item in MEETINGS if item >= now), None)
+    if meeting is None:
+        raise RuntimeError("No future FOMC meeting in the configured schedule")
+
+    effr = None
+    try:
+        effr, current_range = latest_effr()
+        current_range_fetched_at = datetime.now().astimezone().isoformat(timespec="minutes")
+        current_range_stale = False
+    except (requests.RequestException, RuntimeError, KeyError, ValueError) as exc:
+        previous_range = previous_current_range()
+        if previous_range is None:
+            raise
+        current_range, current_range_fetched_at = previous_range
+        current_range_stale = True
+        logging.warning("Using the previous target-rate range because the New York Fed is unavailable: %s", exc)
+
+    meeting_months = {(item.year, item.month) for item in MEETINGS}
+    current = (meeting.year, meeting.month)
+    following = month_add(*current, 1)
+    preceding = month_add(*current, -1)
+    days = (date(*following, 1) - timedelta(days=1)).day
+    after_days = days - meeting.day
+    if after_days <= 0:
+        raise RuntimeError("Meeting date does not leave post-decision days in its month")
+
+    if following not in meeting_months:
+        # The following month's average is the post-meeting rate.
+        trade_day, prices = latest_contract_prices((current, following), now)
+        average_rate = 100.0 - prices[current]
+        end_rate = 100.0 - prices[following]
+        start_rate = (days * average_rate - after_days * end_rate) / meeting.day
+    else:
+        if preceding >= (now.year, now.month):
+            trade_day, prices = latest_contract_prices((preceding, current), now)
+            start_rate = 100.0 - prices[preceding]
+        else:
+            # The preceding contract has expired, so use the actual rate.
+            if effr is None:
+                raise RuntimeError("EFFR is required but unavailable")
+            trade_day, prices = latest_contract_prices((current,), now)
+            start_rate = effr
+        average_rate = 100.0 - prices[current]
+        end_rate = (days * average_rate - meeting.day * start_rate) / after_days
     moves = (end_rate - start_rate) / 0.25
     lower_moves = int(moves // 1)
     fraction = moves - lower_moves
