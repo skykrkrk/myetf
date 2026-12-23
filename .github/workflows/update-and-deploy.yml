@@ -43,17 +43,11 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      #- uses: actions/setup-python@v5
-      #  with:
-      #    python-version: "3.12"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-      #- run: pip install -r requirements.txt
-      - name: Set up virtual environment
-        shell: powershell
-        run: |
-          & "C:\Program Files\Python312\python.exe" -m venv .venv
-          "$PWD\.venv\Scripts" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
-          pip install -r requirements.txt
+      - run: pip install -r requirements.txt
 
       - name: Collect ETF prices
       
