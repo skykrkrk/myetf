@@ -7,8 +7,8 @@ env:
 
 on:
   schedule:
-    # 가격: 한국시간 매일 오전 8시 1분, 오후 11시 1분
-    - cron: '1 23 * * *'
+    # 가격: 한국시간 매일 오전 9시 1분, 오후 11시 1분
+    - cron: '1 0 * * *'
     - cron: '1 14 * * *'
     # 상세: 한국시간 매월 1일과 15일 오전 9시 2분
     - cron: '2 0 1,15 * *'
@@ -51,24 +51,22 @@ jobs:
 
       - name: Collect ETF prices
       
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 23 * * *' || github.event.schedule == '1 14 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 * * * *'
         run: |
           python collector/update_data.py
 
       - name: Collect ETF details from Seibro
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '2 0 1,15 * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '2 * * * *'
         run: |
           python collector/update_detail.py
 
-      # Collect Korea Fear & Greed data every day at 9 AM KST (0 UTC)
       - name: Collect Fear & Greed data
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 23 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 * * * *'
         run: |
           python collector/update_feargreed.py
 
-      # Collect US time Fear and Greed and FedWatch data every day at 11 PM KST (14 UTC)
       - name: Collect FedWatch data
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 14 * * *'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 * * * *'
         run: |
           python collector/update_kfeargreed.py
           python collector/update_fedwatch.py
