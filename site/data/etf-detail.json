@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 22:11:02",
+  "updated_at": "2026-12-23 12:04:36",
   "source": {
     "distribution_details": "SEIBro ETF payment status for distribution amount and settlement tax standard price; daily standard-price history for ex-date tax standard price"
   },
-  "total_count": 1199,
+  "total_count": 1206,
   "monthly_count": 190,
-  "dividend_available_count": 973,
+  "dividend_available_count": 972,
   "classification_rule": "최근 12개월 분배월이 8개월 이상이거나, 상장 1년 미만이며 최근 3개 분배월 간격이 월 단위인 ETF",
   "funds": [
     {
@@ -9102,32 +9102,22 @@
       ]
     },
     {
-      "symbol": "0000Y0",
-      "name": "HK 26-12 회사채(AA-이상)액티브",
-      "dividend_12m": 3100.0,
-      "annual_yield": 3.0989,
-      "distribution_yield_12m": 3.0989,
-      "yield_event_count_12m": 1,
-      "yield_event_count_attempted_12m": 1,
-      "monthly_dividend_avg": 258.3333,
+      "symbol": "0288A0",
+      "name": "HK 28-12 회사채(AA-이상)액티브",
+      "dividend_12m": null,
+      "annual_yield": null,
+      "distribution_yield_12m": null,
+      "yield_event_count_12m": 0,
+      "yield_event_count_attempted_12m": 0,
+      "monthly_dividend_avg": null,
       "is_monthly": false,
       "category": "채권",
       "region": "혼합/미분류",
-      "dividend_status": "available",
-      "event_count_12m": 1,
-      "dividend_months_12m": 1,
-      "tax_base_event_count": 1,
-      "events": [
-        {
-          "ex_date": "2025-12-29",
-          "distribution_record_date": "2025-12-30",
-          "amount": 3100.0,
-          "ex_date_tax_standard_price": 100029.4,
-          "settlement_tax_standard_price": 103129.4,
-          "tax_base": 3100.0,
-          "distribution_yield": 3.0989
-        }
-      ]
+      "dividend_status": "unavailable",
+      "event_count_12m": 0,
+      "dividend_months_12m": 0,
+      "tax_base_event_count": 0,
+      "events": []
     },
     {
       "symbol": "215620",
@@ -9240,6 +9230,24 @@
           "distribution_yield": 7.2184
         }
       ]
+    },
+    {
+      "symbol": "0285K0",
+      "name": "IBK 12월만기자동연장은행채(AAA)액티브",
+      "dividend_12m": null,
+      "annual_yield": null,
+      "distribution_yield_12m": null,
+      "yield_event_count_12m": 0,
+      "yield_event_count_attempted_12m": 0,
+      "monthly_dividend_avg": null,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "혼합/미분류",
+      "dividend_status": "unavailable",
+      "event_count_12m": 0,
+      "dividend_months_12m": 0,
+      "tax_base_event_count": 0,
+      "events": []
     },
     {
       "symbol": "472840",
@@ -19263,19 +19271,19 @@
     {
       "symbol": "276970",
       "name": "KODEX 미국S&P500배당귀족커버드콜(합성 H)",
-      "dividend_12m": 463.0,
-      "annual_yield": 6.1145,
-      "distribution_yield_12m": 6.1145,
-      "yield_event_count_12m": 4,
-      "yield_event_count_attempted_12m": 4,
-      "monthly_dividend_avg": 38.5833,
+      "dividend_12m": 582.0,
+      "annual_yield": 7.6266,
+      "distribution_yield_12m": 7.6266,
+      "yield_event_count_12m": 5,
+      "yield_event_count_attempted_12m": 5,
+      "monthly_dividend_avg": 48.5,
       "is_monthly": false,
       "category": "커버드콜",
       "region": "해외",
       "dividend_status": "available",
-      "event_count_12m": 4,
-      "dividend_months_12m": 4,
-      "tax_base_event_count": 4,
+      "event_count_12m": 5,
+      "dividend_months_12m": 5,
+      "tax_base_event_count": 5,
       "events": [
         {
           "ex_date": "2025-12-23",
@@ -19312,6 +19320,15 @@
           "settlement_tax_standard_price": 9999.88,
           "tax_base": 0,
           "distribution_yield": 1.5351
+        },
+        {
+          "ex_date": "2026-12-22",
+          "distribution_record_date": "2026-12-23",
+          "amount": 119.0,
+          "ex_date_tax_standard_price": 10304.66,
+          "settlement_tax_standard_price": 10423.66,
+          "tax_base": 119.0,
+          "distribution_yield": 1.5121
         }
       ]
     },
@@ -25267,6 +25284,24 @@
       "events": []
     },
     {
+      "symbol": "0284X0",
+      "name": "KODEX 코스닥150커버드콜액티브",
+      "dividend_12m": null,
+      "annual_yield": null,
+      "distribution_yield_12m": null,
+      "yield_event_count_12m": 0,
+      "yield_event_count_attempted_12m": 0,
+      "monthly_dividend_avg": null,
+      "is_monthly": false,
+      "category": "커버드콜",
+      "region": "국내",
+      "dividend_status": "unavailable",
+      "event_count_12m": 0,
+      "dividend_months_12m": 0,
+      "tax_base_event_count": 0,
+      "events": []
+    },
+    {
       "symbol": "461450",
       "name": "KODEX 코스닥글로벌",
       "dividend_12m": 40.0,
@@ -26294,6 +26329,24 @@
     {
       "symbol": "475070",
       "name": "KoAct 글로벌친환경전력인프라액티브",
+      "dividend_12m": null,
+      "annual_yield": null,
+      "distribution_yield_12m": null,
+      "yield_event_count_12m": 0,
+      "yield_event_count_attempted_12m": 0,
+      "monthly_dividend_avg": null,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "해외",
+      "dividend_status": "unavailable",
+      "event_count_12m": 0,
+      "dividend_months_12m": 0,
+      "tax_base_event_count": 0,
+      "events": []
+    },
+    {
+      "symbol": "0278H0",
+      "name": "KoAct 미국S&P500액티브",
       "dividend_12m": null,
       "annual_yield": null,
       "distribution_yield_12m": null,
@@ -29347,6 +29400,24 @@
           "distribution_yield": 0.402
         }
       ]
+    },
+    {
+      "symbol": "0281D0",
+      "name": "PLUS 미국나스닥100",
+      "dividend_12m": null,
+      "annual_yield": null,
+      "distribution_yield_12m": null,
+      "yield_event_count_12m": 0,
+      "yield_event_count_attempted_12m": 0,
+      "monthly_dividend_avg": null,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "해외",
+      "dividend_status": "unavailable",
+      "event_count_12m": 0,
+      "dividend_months_12m": 0,
+      "tax_base_event_count": 0,
+      "events": []
     },
     {
       "symbol": "0089B0",
@@ -37211,6 +37282,24 @@
       ]
     },
     {
+      "symbol": "0286E0",
+      "name": "RISE 코리아AI데이터센터TOP10",
+      "dividend_12m": null,
+      "annual_yield": null,
+      "distribution_yield_12m": null,
+      "yield_event_count_12m": 0,
+      "yield_event_count_attempted_12m": 0,
+      "monthly_dividend_avg": null,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "국내",
+      "dividend_status": "unavailable",
+      "event_count_12m": 0,
+      "dividend_months_12m": 0,
+      "tax_base_event_count": 0,
+      "events": []
+    },
+    {
       "symbol": "498860",
       "name": "RISE 코리아금융고배당",
       "dividend_12m": 578.0,
@@ -38214,6 +38303,134 @@
           "settlement_tax_standard_price": 11743.0,
           "tax_base": 16.0,
           "distribution_yield": 0.3759
+        }
+      ]
+    },
+    {
+      "symbol": "108590",
+      "name": "SKY 200",
+      "dividend_12m": 970.0,
+      "annual_yield": 1.0321,
+      "distribution_yield_12m": 1.0321,
+      "yield_event_count_12m": 4,
+      "yield_event_count_attempted_12m": 4,
+      "monthly_dividend_avg": 80.8333,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "국내",
+      "dividend_status": "available",
+      "event_count_12m": 4,
+      "dividend_months_12m": 4,
+      "tax_base_event_count": 4,
+      "events": [
+        {
+          "ex_date": "2026-01-29",
+          "distribution_record_date": "2026-01-30",
+          "amount": 120.0,
+          "ex_date_tax_standard_price": 14551.14,
+          "settlement_tax_standard_price": 14671.14,
+          "tax_base": 120.0,
+          "distribution_yield": 0.1562
+        },
+        {
+          "ex_date": "2026-04-29",
+          "distribution_record_date": "2026-04-30",
+          "amount": 500.0,
+          "ex_date_tax_standard_price": 14511.55,
+          "settlement_tax_standard_price": 14926.55,
+          "tax_base": 415.0,
+          "distribution_yield": 0.4957
+        },
+        {
+          "ex_date": "2026-07-30",
+          "distribution_record_date": "2026-07-31",
+          "amount": 100.0,
+          "ex_date_tax_standard_price": 14511.77,
+          "settlement_tax_standard_price": 14555.77,
+          "tax_base": 44.0,
+          "distribution_yield": 0.1145
+        },
+        {
+          "ex_date": "2026-10-29",
+          "distribution_record_date": "2026-10-30",
+          "amount": 250.0,
+          "ex_date_tax_standard_price": 14847.23,
+          "settlement_tax_standard_price": 15097.23,
+          "tax_base": 250.0,
+          "distribution_yield": 0.2657
+        }
+      ]
+    },
+    {
+      "symbol": "0278L0",
+      "name": "SKY 미국코어반도체액티브",
+      "dividend_12m": null,
+      "annual_yield": null,
+      "distribution_yield_12m": null,
+      "yield_event_count_12m": 0,
+      "yield_event_count_attempted_12m": 0,
+      "monthly_dividend_avg": null,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "해외",
+      "dividend_status": "unavailable",
+      "event_count_12m": 0,
+      "dividend_months_12m": 0,
+      "tax_base_event_count": 0,
+      "events": []
+    },
+    {
+      "symbol": "145850",
+      "name": "SKY 펀더멘탈200",
+      "dividend_12m": 2070.0,
+      "annual_yield": 2.0244,
+      "distribution_yield_12m": 2.0244,
+      "yield_event_count_12m": 4,
+      "yield_event_count_attempted_12m": 4,
+      "monthly_dividend_avg": 172.5,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "혼합/미분류",
+      "dividend_status": "available",
+      "event_count_12m": 4,
+      "dividend_months_12m": 4,
+      "tax_base_event_count": 4,
+      "events": [
+        {
+          "ex_date": "2026-01-29",
+          "distribution_record_date": "2026-01-30",
+          "amount": 170.0,
+          "ex_date_tax_standard_price": 23044.35,
+          "settlement_tax_standard_price": 23214.35,
+          "tax_base": 170.0,
+          "distribution_yield": 0.2071
+        },
+        {
+          "ex_date": "2026-04-29",
+          "distribution_record_date": "2026-04-30",
+          "amount": 1000.0,
+          "ex_date_tax_standard_price": 22981.47,
+          "settlement_tax_standard_price": 23629.47,
+          "tax_base": 648.0,
+          "distribution_yield": 0.9424
+        },
+        {
+          "ex_date": "2026-07-30",
+          "distribution_record_date": "2026-07-31",
+          "amount": 500.0,
+          "ex_date_tax_standard_price": 22980.91,
+          "settlement_tax_standard_price": 23074.91,
+          "tax_base": 94.0,
+          "distribution_yield": 0.4865
+        },
+        {
+          "ex_date": "2026-10-29",
+          "distribution_record_date": "2026-10-30",
+          "amount": 400.0,
+          "ex_date_tax_standard_price": 23158.94,
+          "settlement_tax_standard_price": 23558.94,
+          "tax_base": 400.0,
+          "distribution_yield": 0.3884
         }
       ]
     },
@@ -45139,6 +45356,24 @@
           "distribution_yield": 0.4038
         }
       ]
+    },
+    {
+      "symbol": "0289C0",
+      "name": "TIGER 글로벌메모리반도체TOP10",
+      "dividend_12m": null,
+      "annual_yield": null,
+      "distribution_yield_12m": null,
+      "yield_event_count_12m": 0,
+      "yield_event_count_attempted_12m": 0,
+      "monthly_dividend_avg": null,
+      "is_monthly": false,
+      "category": "기타",
+      "region": "해외",
+      "dividend_status": "unavailable",
+      "event_count_12m": 0,
+      "dividend_months_12m": 0,
+      "tax_base_event_count": 0,
+      "events": []
     },
     {
       "symbol": "476690",
@@ -53767,116 +54002,6 @@
       "dividend_months_12m": 0,
       "tax_base_event_count": 0,
       "events": []
-    },
-    {
-      "symbol": "108590",
-      "name": "TREX 200",
-      "dividend_12m": 970.0,
-      "annual_yield": 1.0321,
-      "distribution_yield_12m": 1.0321,
-      "yield_event_count_12m": 4,
-      "yield_event_count_attempted_12m": 4,
-      "monthly_dividend_avg": 80.8333,
-      "is_monthly": false,
-      "category": "기타",
-      "region": "국내",
-      "dividend_status": "available",
-      "event_count_12m": 4,
-      "dividend_months_12m": 4,
-      "tax_base_event_count": 4,
-      "events": [
-        {
-          "ex_date": "2026-01-29",
-          "distribution_record_date": "2026-01-30",
-          "amount": 120.0,
-          "ex_date_tax_standard_price": 14551.14,
-          "settlement_tax_standard_price": 14671.14,
-          "tax_base": 120.0,
-          "distribution_yield": 0.1562
-        },
-        {
-          "ex_date": "2026-04-29",
-          "distribution_record_date": "2026-04-30",
-          "amount": 500.0,
-          "ex_date_tax_standard_price": 14511.55,
-          "settlement_tax_standard_price": 14926.55,
-          "tax_base": 415.0,
-          "distribution_yield": 0.4957
-        },
-        {
-          "ex_date": "2026-07-30",
-          "distribution_record_date": "2026-07-31",
-          "amount": 100.0,
-          "ex_date_tax_standard_price": 14511.77,
-          "settlement_tax_standard_price": 14555.77,
-          "tax_base": 44.0,
-          "distribution_yield": 0.1145
-        },
-        {
-          "ex_date": "2026-10-29",
-          "distribution_record_date": "2026-10-30",
-          "amount": 250.0,
-          "ex_date_tax_standard_price": 14847.23,
-          "settlement_tax_standard_price": 15097.23,
-          "tax_base": 250.0,
-          "distribution_yield": 0.2657
-        }
-      ]
-    },
-    {
-      "symbol": "145850",
-      "name": "TREX 펀더멘탈 200",
-      "dividend_12m": 2070.0,
-      "annual_yield": 2.0244,
-      "distribution_yield_12m": 2.0244,
-      "yield_event_count_12m": 4,
-      "yield_event_count_attempted_12m": 4,
-      "monthly_dividend_avg": 172.5,
-      "is_monthly": false,
-      "category": "기타",
-      "region": "국내",
-      "dividend_status": "available",
-      "event_count_12m": 4,
-      "dividend_months_12m": 4,
-      "tax_base_event_count": 4,
-      "events": [
-        {
-          "ex_date": "2026-01-29",
-          "distribution_record_date": "2026-01-30",
-          "amount": 170.0,
-          "ex_date_tax_standard_price": 23044.35,
-          "settlement_tax_standard_price": 23214.35,
-          "tax_base": 170.0,
-          "distribution_yield": 0.2071
-        },
-        {
-          "ex_date": "2026-04-29",
-          "distribution_record_date": "2026-04-30",
-          "amount": 1000.0,
-          "ex_date_tax_standard_price": 22981.47,
-          "settlement_tax_standard_price": 23629.47,
-          "tax_base": 648.0,
-          "distribution_yield": 0.9424
-        },
-        {
-          "ex_date": "2026-07-30",
-          "distribution_record_date": "2026-07-31",
-          "amount": 500.0,
-          "ex_date_tax_standard_price": 22980.91,
-          "settlement_tax_standard_price": 23074.91,
-          "tax_base": 94.0,
-          "distribution_yield": 0.4865
-        },
-        {
-          "ex_date": "2026-10-29",
-          "distribution_record_date": "2026-10-30",
-          "amount": 400.0,
-          "ex_date_tax_standard_price": 23158.94,
-          "settlement_tax_standard_price": 23558.94,
-          "tax_base": 400.0,
-          "distribution_yield": 0.3884
-        }
-      ]
     },
     {
       "symbol": "472720",

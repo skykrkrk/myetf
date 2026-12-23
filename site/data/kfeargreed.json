@@ -1,11 +1,11 @@
 {
   "available": true,
-  "score": 19.0,
-  "rating": "Extreme Fear",
-  "updated": "2026-12-18",
-  "previous_close": 17.0,
-  "previous_1_week": 24.0,
-  "previous_1_month": 16.0,
+  "score": 26.0,
+  "rating": "Fear",
+  "updated": "2026-12-22",
+  "previous_close": 28.0,
+  "previous_1_week": 18.0,
+  "previous_1_month": 13.0,
   "source": "KOSPI Fear & Greed Index",
-  "generated_at": "2026-12-18T22:18+09:00"
+  "generated_at": "2026-12-23T12:12+09:00"
 }
