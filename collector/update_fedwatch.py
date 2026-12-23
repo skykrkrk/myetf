@@ -44,6 +44,8 @@ MEETINGS = [
     date(2028, 1, 26),
 ]
 
+### You can then delete FRED_URL, build_data_old(), import csv and from io import StringIO.
+
 NYFED_URL = "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/1.json"
 
 def latest_effr():
