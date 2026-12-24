@@ -102,7 +102,7 @@ jobs:
           ref: chatgpt          # 방금 push한 최신 데이터를 받음
 
       - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
