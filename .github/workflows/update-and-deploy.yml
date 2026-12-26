@@ -51,22 +51,22 @@ jobs:
 
       - name: Collect ETF prices
       
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 * * * *'
+        if: github.event_name == 'workflow_dispatch' || startsWith(github.event.schedule == '1 ')
         run: |
           python collector/update_data.py
 
       - name: Collect ETF details from Seibro
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '2 * * * *'
+        if: github.event_name == 'workflow_dispatch' || startsWith(github.event.schedule == '2 ')
         run: |
           python collector/update_detail.py
 
       - name: Collect Fear & Greed data
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 * * * *'
+        if: github.event_name == 'workflow_dispatch' || startsWith(github.event.schedule == '1 ')
         run: |
           python collector/update_feargreed.py
 
       - name: Collect FedWatch data
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '1 * * * *'
+        if: github.event_name == 'workflow_dispatch' || startsWith(github.event.schedule == '1 ')
         run: |
           python collector/update_kfeargreed.py
           python collector/update_fedwatch.py
