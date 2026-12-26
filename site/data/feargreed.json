@@ -1,11 +1,11 @@
 {
   "available": true,
-  "score": 44.0,
-  "rating": "fear",
-  "timestamp": "2026-12-23T01:00:00+00:00",
-  "previous_close": 44.1,
-  "previous_1_week": 28.2,
-  "previous_1_month": 14.9,
+  "score": 54.3,
+  "rating": "neutral",
+  "timestamp": "2026-12-24T23:59:55+00:00",
+  "previous_close": 48.7,
+  "previous_1_week": 37.4,
+  "previous_1_month": 11.0,
   "source": "CNN Fear & Greed Index",
-  "generated_at": "2026-12-23T15:23+09:00"
+  "generated_at": "2026-12-26T23:41+09:00"
 }

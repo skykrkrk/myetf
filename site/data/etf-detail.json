@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:16:24",
+  "updated_at": "2026-12-26 23:33:49",
   "source": {
     "distribution_details": "SEIBro ETF payment status for distribution amount and settlement tax standard price; daily standard-price history for ex-date tax standard price"
   },
@@ -19271,29 +19271,20 @@
     {
       "symbol": "276970",
       "name": "KODEX 미국S&P500배당귀족커버드콜(합성 H)",
-      "dividend_12m": 582.0,
-      "annual_yield": 7.6266,
-      "distribution_yield_12m": 7.6266,
-      "yield_event_count_12m": 5,
-      "yield_event_count_attempted_12m": 5,
-      "monthly_dividend_avg": 48.5,
+      "dividend_12m": 465.0,
+      "annual_yield": 6.1104,
+      "distribution_yield_12m": 6.1104,
+      "yield_event_count_12m": 4,
+      "yield_event_count_attempted_12m": 4,
+      "monthly_dividend_avg": 38.75,
       "is_monthly": false,
       "category": "커버드콜",
       "region": "해외",
       "dividend_status": "available",
-      "event_count_12m": 5,
-      "dividend_months_12m": 5,
-      "tax_base_event_count": 5,
+      "event_count_12m": 4,
+      "dividend_months_12m": 4,
+      "tax_base_event_count": 4,
       "events": [
-        {
-          "ex_date": "2025-12-23",
-          "distribution_record_date": "2025-12-24",
-          "amount": 117.0,
-          "ex_date_tax_standard_price": 9760.29,
-          "settlement_tax_standard_price": 9760.29,
-          "tax_base": 0,
-          "distribution_yield": 1.5205
-        },
         {
           "ex_date": "2026-03-24",
           "distribution_record_date": "2026-03-25",
@@ -19328,7 +19319,7 @@
           "ex_date_tax_standard_price": 10304.66,
           "settlement_tax_standard_price": 10423.66,
           "tax_base": 119.0,
-          "distribution_yield": 1.5121
+          "distribution_yield": 1.5164
         }
       ]
     },
