@@ -1,13 +1,13 @@
 {
   "available": true,
   "source": "Yahoo Finance daily 30-Day Federal Funds futures prices, methodology-based estimate",
-  "trade_date": "2026-12-24",
+  "trade_date": "2026-12-28",
   "meeting_date": "2027-01-27",
   "current_range": [
     4.0,
     4.25
   ],
-  "current_range_fetched_at": "2026-12-28T10:15+09:00",
+  "current_range_fetched_at": "2026-12-28T13:50+09:00",
   "current_range_stale": false,
   "probabilities": [
     {
@@ -23,5 +23,5 @@
       "type": "hike"
     }
   ],
-  "generated_at": "2026-12-28T10:15+09:00"
+  "generated_at": "2026-12-28T13:50+09:00"
 }
